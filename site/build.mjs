@@ -356,7 +356,7 @@ function renderHeader({ homeHref, repoUrl, totalCount, isArticlePage = false, ar
         }
         <a class="ui-btn ui-btn-quiet" href="${escapeHtml(repoUrl)}" target="_blank" rel="noopener noreferrer" aria-label="GitHub 仓库">
           ${ICONS.github}
-          <span>GitHub</span>
+          <span class="github-label">GitHub</span>
         </a>
         <button type="button" class="ui-btn" data-theme-toggle aria-pressed="false">
           ${ICONS.moon}

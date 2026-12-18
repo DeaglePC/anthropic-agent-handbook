@@ -1842,8 +1842,31 @@ kbd {
     padding-right: 16px;
   }
 
+  .header-inner {
+    gap: 8px;
+  }
+
+  .header-actions {
+    gap: 6px;
+  }
+
+  .site-header .ui-btn {
+    padding: 0 8px;
+    font-size: 12px;
+    gap: 4px;
+  }
+
+  .site-header .github-label {
+    display: none;
+  }
+
   .header-progress {
     display: none;
+  }
+
+  .section-head > .mono {
+    white-space: nowrap;
+    flex-shrink: 0;
   }
 
   .masthead {
