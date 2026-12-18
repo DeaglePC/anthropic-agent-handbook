@@ -1,0 +1,23 @@
+{
+  "id": "23",
+  "slug": "infrastructure-noise",
+  "stage": 6,
+  "stageTitle": "评测与超大规模工程实战",
+  "titleEn": "Quantifying infrastructure noise in agentic coding evals",
+  "titleZh": "量化代理式编程评测中的基础设施噪声",
+  "publishedOn": "2026-02-05",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/infrastructure-noise",
+  "isNewlyAdded": false,
+  "readingTimeMin": 8,
+  "summaryZh": "用严谨对照实验揭开跑分榜单背后的隐形变量：容器 CPU/内存配额、超时上限与并行资源争用带来的分数波动，有时甚至超过排行榜头部模型之间的真实差距。",
+  "keyTakeawaysZh": [
+    "在 Terminal-Bench 2.0 等真实容器编码评测中，仅改变资源配额（如从 1x 升至 3x）或宽松超时设置，就能让同一模型分数产生数个百分点的显著漂移。",
+    "严格限制容器内存会导致编译或测试中途 OOM 崩溃，而过度宽松又会掩盖低效实现；基础设施故障常被错误记为「模型能力不足」。",
+    "对比两个模型或两次 Harness 改动时，必须锁定一致的容器资源配置、区分基建报错与模型失误，并用多次重复运行给出置信区间。"
+  ],
+  "practiceNoteZh": "以后看到只差 1–2 个百分点的 Agent 榜单营销图，先查双方容器配额、超时和重试次数是否一致，别为噪声买单。",
+  "stageDiagram": "assets/diagrams/06-evals-scale-compiler-scion.png",
+  "diagramCaptionZh": "阶段 6 工程图：CPU、内存、超时与并发争用如何引入基准评测波动。",
+  "wordCountEn": 1790
+}

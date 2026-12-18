@@ -1,0 +1,23 @@
+{
+  "id": "18",
+  "slug": "how-we-contain-claude",
+  "stage": 5,
+  "stageTitle": "安全隔离与防失控",
+  "titleEn": "How we contain Claude across products",
+  "titleZh": "我们如何在全线产品中约束 Claude 的影响边界",
+  "publishedOn": "2026-05-25",
+  "team": "Anthropic Security & Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/how-we-contain-claude",
+  "isNewlyAdded": false,
+  "readingTimeMin": 20,
+  "summaryZh": "全景复盘 Anthropic 在 claude.ai、Claude Code 与 Cowork 三条产品线上的纵深遏制架构：假定模型可能出错或遭遇提示词注入，通过边界分级与最小权限锁死单次出错的爆炸半径。",
+  "keyTakeawaysZh": [
+    "遏制（Containment）的核心原则不是假设模型永不犯错，而是确保一旦犯错或被劫持，破坏严格局限于可控爆炸半径内。",
+    "不同产品形态风险面迥异：云端沙箱（claude.ai）、本地终端（Claude Code）与桌面协作（Cowork）需分别匹配容器、VM、代理和凭据隔离策略。",
+    "将「凭据与执行环境分离」「高风险动作二次确认」「最小默认权限」组合成多层防线，而非押宝单一规则。"
+  ],
+  "practiceNoteZh": "在给任何 Agent 开放新工具前，先做一遍爆炸半径推演：如果下一次调用完全由攻击者控制，最坏能读到什么、改动什么、发往哪里。",
+  "stageDiagram": "assets/diagrams/05-safety-sandbox-automode-honeytoken.png",
+  "diagramCaptionZh": "阶段 5 防御纵深图：claude.ai、Claude Code 与 Cowork 跨产品爆炸半径约束分层矩阵。",
+  "wordCountEn": 4459
+}

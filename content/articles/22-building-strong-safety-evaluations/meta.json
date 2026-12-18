@@ -1,0 +1,23 @@
+{
+  "id": "22",
+  "slug": "building-strong-safety-evaluations",
+  "stage": 6,
+  "stageTitle": "评测与超大规模工程实战",
+  "titleEn": "Building strong safety evaluations",
+  "titleZh": "构建真正有效的 AI 安全评测",
+  "publishedOn": "2026-11-13",
+  "team": "Anthropic Safeguards & Alignment",
+  "canonicalUrl": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+  "isNewlyAdded": true,
+  "readingTimeMin": 24,
+  "summaryZh": "总结 Anthropic 一线设计、运行与披露安全评测的硬核经验：如何避免评测流于「跑出好看的假高分」，真实暴露模型能力边界、对抗风险倾向与评测环境偏差。",
+  "keyTakeawaysZh": [
+    "弱评测比没有评测更危险：过于人造的提示、过期基准或缺乏真实工具环境的玩具测试会给人虚假的安全感。",
+    "区分「拒绝率 / 能力上限 / 风险倾向」等不同评测目标，在逼真多步 Agent 环境里进行压力测试与红队对抗。",
+    "透明报告评测配置、基线对照、不确定性与已知局限，把安全评测与研发迭代而不是发布前走过场绑定在一起。"
+  ],
+  "practiceNoteZh": "任何内部安全评测只要长期稳定在 99%+ 却没发现新边缘案例，就该怀疑它已经饱和或失真，需要引入更贴近真实生产环境的对抗样本。",
+  "stageDiagram": "assets/diagrams/06-evals-scale-compiler-scion.png",
+  "diagramCaptionZh": "阶段 6 工程图：能力评测与对抗性安全评测双轨校验架构。",
+  "wordCountEn": 5475
+}

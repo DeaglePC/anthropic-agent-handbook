@@ -1,0 +1,23 @@
+{
+  "id": "21",
+  "slug": "demystifying-evals-for-ai-agents",
+  "stage": 6,
+  "stageTitle": "评测与超大规模工程实战",
+  "titleEn": "Demystifying evals for AI agents",
+  "titleZh": "揭秘 AI Agent 评测体系设计",
+  "publishedOn": "2026-01-09",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+  "isNewlyAdded": false,
+  "readingTimeMin": 27,
+  "summaryZh": "写给一线工程团队的 Agent 评测实操百科：拆解 Task、Trial、Transcript、Outcome 与 Grader 核心词汇，给出编码、对话、研究与计算机操作四大类 Agent 的评测蓝图及 pass@k / pass^k 指标选择。",
+  "keyTakeawaysZh": [
+    "优先评判最终产出结果（Outcome）而非死盯每一步轨迹，组合三类评分器：确定性代码校验（快而准）、模型裁判（处理开放维度）与人工抽检校准。",
+    "理解 pass@k（k 次里至少成功一次，衡量能力上限）与 pass^k（连续 k 次全成功，衡量生产可靠性）的本质差别。",
+    "不要等攒够上千条样本才开工：从真实线上失败案例里挑 20–50 个高价值任务，立刻搭起第一版自动化回归与能力评测集，并定期人工读轨迹。"
+  ],
+  "practiceNoteZh": "只要你还没亲自通读过最近 20 条失败评测的完整 Transcript，就先别急着改提示词——八成问题一眼就能在轨迹里看到。",
+  "stageDiagram": "assets/diagrams/06-evals-scale-compiler-scion.png",
+  "diagramCaptionZh": "阶段 6 工程图：Task → Trial → Transcript/Outcome → 三类 Grader（代码/模型/人工）的评测闭环。",
+  "wordCountEn": 6203
+}

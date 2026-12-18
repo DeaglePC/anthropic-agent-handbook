@@ -1,0 +1,23 @@
+{
+  "id": "10",
+  "slug": "advanced-tool-use",
+  "stage": 3,
+  "stageTitle": "工具、MCP 与 Skills",
+  "titleEn": "Introducing advanced tool use on the Claude Developer Platform",
+  "titleZh": "Claude 开发者平台高级工具调用机制",
+  "publishedOn": "2025-11-24",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/advanced-tool-use",
+  "isNewlyAdded": false,
+  "readingTimeMin": 15,
+  "summaryZh": "发布三大平台级工具能力——Tool Search Tool（动态检索工具）、Programmatic Tool Calling（代码编排批量调用）与 Tool Use Examples（调用示例），正面破解上千工具撑爆上下文与参数传错难题。",
+  "keyTakeawaysZh": [
+    "Tool Search Tool 支持延迟加载海量工具定义，按需检索后再注入上下文，大幅削减前期系统提示 Token 占用并提升选型准确率。",
+    "Programmatic Tool Calling 让 Claude 在代码沙箱内用循环与过滤编排多次工具调用，中间巨量原始数据不回流进主上下文窗口。",
+    "仅靠 JSON Schema 往往不足以表达业务惯例，补充 1–5 个真实 Tool Use Examples 能显著提升复杂嵌套参数的填写准确率。"
+  ],
+  "practiceNoteZh": "当单次会话挂载工具超过 20 个或定义超过 1 万 Token 时，立即启用延迟加载检索，并把最容易传错的工具补上具体调用示例。",
+  "stageDiagram": "assets/diagrams/03-mcp-code-execution-skills.png",
+  "diagramCaptionZh": "阶段 3 原理图：动态工具检索、沙箱代码编排调用与调用示例三件套协作机制。",
+  "wordCountEn": 3241
+}

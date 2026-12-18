@@ -1,0 +1,23 @@
+{
+  "id": "09",
+  "slug": "claude-think-tool",
+  "stage": 3,
+  "stageTitle": "工具、MCP 与 Skills",
+  "titleEn": "The \"think\" tool: Enabling Claude to stop and think in complex tool use situations",
+  "titleZh": "Think 工具：让 Claude 在复杂工具调用中停下来思考",
+  "publishedOn": "2025-03-20",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/claude-think-tool",
+  "isNewlyAdded": true,
+  "readingTimeMin": 11,
+  "summaryZh": "介绍在长链条工具调用与严苛政策约束场景中，提供一个无副作用的 think 工具作为草稿纸的原理与 τ-Bench 实测收益，并保留 2025 年 12 月官方改用 Extended Thinking 的最新指引。",
+  "keyTakeawaysZh": [
+    "2025.12.15 官方更新提示：随着 Extended Thinking 能力大幅增强，如今绝大多数场景应直接开启 Extended Thinking，不必再单独手写 think 工具。",
+    "核心洞见依然适用：在收到外部工具返回的新信息后、采取下一步不可逆动作前，模型需要显式推理空间来核对规则与状态。",
+    "在 τ-Bench 航空等高规则复杂度场景中，配合领域示例提示让模型核对政策清单，可显著抬升任务通过率。"
+  ],
+  "practiceNoteZh": "新项目直接优先开启 Extended Thinking；若受限于特定模型或 API 模式无法使用，再用 think 工具加规则核对清单作为兜底。",
+  "stageDiagram": "assets/diagrams/03-mcp-code-execution-skills.png",
+  "diagramCaptionZh": "阶段 3 原理图：工具返回结果后的推理校验节点与 Extended Thinking 的演进替代关系。",
+  "wordCountEn": 2422
+}

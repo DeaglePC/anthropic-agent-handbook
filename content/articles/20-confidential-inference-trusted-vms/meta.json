@@ -1,0 +1,23 @@
+{
+  "id": "20",
+  "slug": "confidential-inference-trusted-vms",
+  "stage": 5,
+  "stageTitle": "安全隔离与防失控",
+  "titleEn": "Confidential Inference via Trusted Virtual Machines",
+  "titleZh": "基于可信虚拟机的机密推理（Confidential Inference）",
+  "publishedOn": "2025-06-18",
+  "team": "Anthropic Security & Research",
+  "canonicalUrl": "https://www.anthropic.com/research/confidential-inference-trusted-vms",
+  "isNewlyAdded": false,
+  "readingTimeMin": 6,
+  "summaryZh": "介绍硬件级机密计算在 AI 推理基础设施上的落地：通过可信执行环境（TEE / Confidential VMs）与远程密码学证明，双向保护用户敏感提示词数据与平台核心模型权重。",
+  "keyTakeawaysZh": [
+    "传统云端推理要求用户信任运营商宿主机，也要求模型方信任底层算力环境；可信虚拟机（CVM）将信任根下沉到加密硬件与远程证明。",
+    "构建端到端加密通道直连受保护的推理飞地，使宿主机管理员在运行期同样无法窥探明文提示词与模型参数。",
+    "系统评估了硬件加密在大型模型推理吞吐与延迟上的真实开销，证明生产级机密推理在工程上已具可行性。"
+  ],
+  "practiceNoteZh": "面对金融、医疗或高密级企业落地 Agent 时，机密推理是从「合规纸面承诺」升级到「密码学可验证隔离」的关键底层拼图。",
+  "stageDiagram": "assets/diagrams/05-safety-sandbox-automode-honeytoken.png",
+  "diagramCaptionZh": "阶段 5 防御纵深图：硬件级可信虚拟机（TEE/CVM）远程证明与双向加密推理边界。",
+  "wordCountEn": 1332
+}

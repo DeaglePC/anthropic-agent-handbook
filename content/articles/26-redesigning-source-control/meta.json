@@ -1,0 +1,23 @@
+{
+  "id": "26",
+  "slug": "redesigning-source-control",
+  "stage": 6,
+  "stageTitle": "评测与超大规模工程实战",
+  "titleEn": "Redesigning source control at Anthropic",
+  "titleZh": "在 Anthropic 重构源代码版本控制",
+  "publishedOn": "2026-10-13",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/redesigning-source-control",
+  "isNewlyAdded": false,
+  "readingTimeMin": 17,
+  "summaryZh": "当 AI 编程把单仓日合并量从 2026 年 5 月的约 2,500 次推高到 9 月的超 30,000 次，传统 Git 彻底沦为最大研发瓶颈。Anthropic 分享如何在 5 个月内全仓平滑切换至自研版本控制系统 Scion。",
+  "keyTakeawaysZh": [
+    "Agent 编程爆发让代码变更吞吐呈十倍级跃升：单仓日合并量短短数月从约 2,500 次飙升至超 30,000 次，Git 的锁竞争、索引重建与提交队列全面承压。",
+    "围绕高并发人类 + Agent 协作需求自研 Scion，以虚拟工作区、无锁提交与极速元数据同步重新设计版本控制底座。",
+    "用 5 个月完成全公司主单仓无停机切换的关键在于保留开发者平滑迁移路径、双轨兼容期与持续压测验证。"
+  ],
+  "practiceNoteZh": "当团队全面引入编程 Agent 后，瓶颈很快会从「写代码速度」转移到「合并、CI、测试队列与代码审查基础设施」，提早为 10x 提交吞吐做规划。",
+  "stageDiagram": "assets/diagrams/06-evals-scale-compiler-scion.png",
+  "diagramCaptionZh": "阶段 6 工程图：日合并量跃升至 30,000+ 次后，版本控制从传统 Git 向自研 Scion 演进的吞吐架构。",
+  "wordCountEn": 3824
+}

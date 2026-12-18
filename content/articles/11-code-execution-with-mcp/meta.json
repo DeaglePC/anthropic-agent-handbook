@@ -1,0 +1,23 @@
+{
+  "id": "11",
+  "slug": "code-execution-with-mcp",
+  "stage": 3,
+  "stageTitle": "工具、MCP 与 Skills",
+  "titleEn": "Code execution with MCP: Building more efficient agents",
+  "titleZh": "用代码执行驾驭 MCP：构建更高效的 Agent",
+  "publishedOn": "2025-11-04",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/code-execution-with-mcp",
+  "isNewlyAdded": false,
+  "readingTimeMin": 9,
+  "summaryZh": "将 MCP 服务器封装为文件系统上的可导入代码模块，让 Agent 写代码按需读取接口、在执行环境内过滤与汇总数据，官方示例将上下文消耗从 150,000 Token 压低至 2,000 Token（节省 98.7%）。",
+  "keyTakeawaysZh": [
+    "传统 MCP 直连模式有两个瓶颈：所有工具定义提前塞满上下文，且每次调用的大段中间数据都要原封不动经过模型窗口中转。",
+    "把 MCP 工具暴露为目录树中的 TypeScript/Python API，Agent 像翻代码库一样按需探索，并用循环、条件与数据脱敏在沙箱内完成清洗。",
+    "官方示例显示该模式将 Token 开销从 150,000 降至 2,000（降低 98.7%），同时支持把 PII 敏感字段挡在模型上下文之外。"
+  ],
+  "practiceNoteZh": "只要工作流涉及跨多个 MCP 搬运大表格、长文档或批量轮询，优先改为代码执行模式，既省下绝大部分账单又降低延迟。",
+  "stageDiagram": "assets/diagrams/03-mcp-code-execution-skills.png",
+  "diagramCaptionZh": "阶段 3 原理图：MCP 文件树按需加载与沙箱内数据过滤，将 150k Token 压缩至 2k Token。",
+  "wordCountEn": 1996
+}

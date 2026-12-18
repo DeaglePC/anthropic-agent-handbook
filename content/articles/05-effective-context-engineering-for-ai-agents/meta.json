@@ -1,0 +1,23 @@
+{
+  "id": "05",
+  "slug": "effective-context-engineering-for-ai-agents",
+  "stage": 2,
+  "stageTitle": "上下文、检索与记忆",
+  "titleEn": "Effective context engineering for AI agents",
+  "titleZh": "AI Agent 的高效上下文工程",
+  "publishedOn": "2025-09-29",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+  "isNewlyAdded": false,
+  "readingTimeMin": 15,
+  "summaryZh": "从「提示词工程」升级到「上下文工程」：将有限注意力视作稀缺预算，用系统提示校准、即时检索、上下文压缩、结构化外部笔记与子 Agent 分治对抗上下文腐化。",
+  "keyTakeawaysZh": [
+    "上下文腐化（Context Rot）源于注意力机制的有限预算，目标是用尽可能少的最小高信号 Token 集合换取最高准确率。",
+    "改「事前全量塞入」为「即时按需加载（Just-in-Time）」：保留文件路径、查询句柄等轻量引用，需要时再调工具拉取。",
+    "针对长跨度任务组合三大招：会话压缩（Compaction）、持久化外部笔记（Structured Note-taking）与子 Agent 干净窗口分治。"
+  ],
+  "practiceNoteZh": "上下文变长后清理早期已完成的工具返回结果（Tool Result Clearing）是投入产出比最高的一步轻量压缩。",
+  "stageDiagram": "assets/diagrams/02-context-memory-dreaming.png",
+  "diagramCaptionZh": "阶段 2 原理图：上下文注意力预算分配与即时按需加载、压缩和外部笔记协同策略。",
+  "wordCountEn": 3232
+}

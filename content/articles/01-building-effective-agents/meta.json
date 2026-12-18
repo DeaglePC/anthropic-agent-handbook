@@ -1,0 +1,23 @@
+{
+  "id": "01",
+  "slug": "building-effective-agents",
+  "stage": 1,
+  "stageTitle": "基础架构与上手",
+  "titleEn": "Building effective agents",
+  "titleZh": "构建高效的 AI Agent",
+  "publishedOn": "2024-12-19",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/building-effective-agents",
+  "isNewlyAdded": false,
+  "readingTimeMin": 13,
+  "summaryZh": "Anthropic Agent 工程系列总纲：清晰划定确定性工作流（Workflows）与自主 Agent 的适用边界，系统拆解 5 种可组合基础模式与工具接口设计原则。",
+  "keyTakeawaysZh": [
+    "区分 Workflow（代码编排固定路径）与 Agent（模型自主决定流程与工具调用），永远从最简单的方案起步。",
+    "掌握 5 种核心组合模式：提示链、路由、并行化、编排器-工作者、评估器-优化器，覆盖绝大多数生产场景。",
+    "给模型设计工具的投入（ACI，Agent-Computer Interface）应当不亚于给人类设计 UI（HCI）。"
+  ],
+  "practiceNoteZh": "能用单次 LLM 调用加检索解决的问题，绝不要套一层重型 Agent 框架；框架隐藏了提示与响应细节，反而拖慢调试。",
+  "stageDiagram": "assets/diagrams/01-patterns-workflow-vs-agent.png",
+  "diagramCaptionZh": "阶段 1 架构图：5 种可组合工作流与自主 Agent 循环的演进边界。",
+  "wordCountEn": 2951
+}

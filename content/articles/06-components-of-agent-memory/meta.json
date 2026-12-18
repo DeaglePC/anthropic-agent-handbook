@@ -1,0 +1,23 @@
+{
+  "id": "06",
+  "slug": "components-of-agent-memory",
+  "stage": 2,
+  "stageTitle": "上下文、检索与记忆",
+  "titleEn": "The components of agent memory",
+  "titleZh": "Agent 记忆的核心组件",
+  "publishedOn": "2026-11-06",
+  "team": "Anthropic Research & Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/components-of-agent-memory",
+  "isNewlyAdded": true,
+  "readingTimeMin": 23,
+  "summaryZh": "系统拆解让 Agent 真正「从经验中学习」的记忆架构，借鉴神经科学离线巩固机制，让模型在后台通过「做梦（Dreaming）」归纳记忆、合并冗余并纠正错误信念。",
+  "keyTakeawaysZh": [
+    "记忆的核心难点在于「前瞻性筛选」：在还不知道未来会遇到什么任务前，就得决定当下哪些信息值得写入长期记忆。",
+    "把记忆拆为可组合组件（检索、写入、索引结构、遗忘与巩固），避免把所有历史聊天无脑堆进向量库。",
+    "引入后台离线巩固（「做梦」阶段）：跨会话回看轨迹、提炼通用模式并修正此前误记的规则，让长期记忆越用越准。"
+  ],
+  "practiceNoteZh": "千万别只做「不断追加写入」的记忆系统，缺乏定时合并与纠错淘汰的长期记忆很快就会变成污染当前任务的噪声库。",
+  "stageDiagram": "assets/diagrams/02-context-memory-dreaming.png",
+  "diagramCaptionZh": "阶段 2 原理图：工作记忆、长期记忆写入与后台离线「做梦」巩固纠错回路。",
+  "wordCountEn": 5256
+}

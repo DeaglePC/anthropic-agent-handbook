@@ -1,0 +1,23 @@
+{
+  "id": "17",
+  "slug": "claude-code-auto-mode",
+  "stage": 5,
+  "stageTitle": "安全隔离与防失控",
+  "titleEn": "How we built Claude Code auto mode: a safer way to skip permissions",
+  "titleZh": "我们如何构建 Claude Code 自动模式（Auto Mode）",
+  "publishedOn": "2026-03-25",
+  "team": "Anthropic Engineering & Safeguards",
+  "canonicalUrl": "https://www.anthropic.com/research/claude-code-auto-mode",
+  "isNewlyAdded": false,
+  "readingTimeMin": 16,
+  "summaryZh": "直面「用户直接通过 93% 权限弹窗」的审批疲劳现实，拆解 Auto Mode 如何用独立两阶段分类器结合上下文裁剪与阻断反馈，在几乎不打断开发者的同时拦截越权与注入攻击。",
+  "keyTakeawaysZh": [
+    "数据显示用户盲目批准了 93% 的权限提示——高频弹窗不仅拖慢节奏，还会让人在真正危险的操作上失去警觉。",
+    "Auto Mode 在工具执行前引入独立分类器（两阶段快审 + 深度推理复核），刻意剥离工具输出中的不可信文本以防分类器本身被注入。",
+    "除输入审批外，还在工具输出回流时检测潜在提示词注入，并将拒绝对话反馈给主 Agent 引导其寻找安全替代路径。"
+  ],
+  "practiceNoteZh": "做自动审批分类器时，只喂「用户原始意图 + 即将执行的动作」，绝不能把网页或日志等不可信工具输出原样混入审批依据。",
+  "stageDiagram": "assets/diagrams/05-safety-sandbox-automode-honeytoken.png",
+  "diagramCaptionZh": "阶段 5 防御纵深图：两阶段独立风险分类器与上下文隔离防注入审批链路。",
+  "wordCountEn": 3603
+}

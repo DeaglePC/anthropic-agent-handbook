@@ -1,0 +1,23 @@
+{
+  "id": "24",
+  "slug": "building-c-compiler",
+  "stage": 6,
+  "stageTitle": "评测与超大规模工程实战",
+  "titleEn": "Building a C compiler with a team of parallel Claudes",
+  "titleZh": "用 16 个并行 Claude 从零写出 C 编译器",
+  "publishedOn": "2026-02-05",
+  "team": "Anthropic Safeguards",
+  "canonicalUrl": "https://www.anthropic.com/research/building-c-compiler",
+  "isNewlyAdded": false,
+  "readingTimeMin": 11,
+  "summaryZh": "Nicholas Carlini 震撼实战复盘：16 个无人工干预的并行 Claude Agent 在独立容器中协作近 2,000 次会话、消耗约 2 万美元 API 成本，从零用 Rust 写出 10 万行能编译 Linux 6.9 内核与多款大型开源软件的 C 编译器。",
+  "keyTakeawaysZh": [
+    "极简并行协同机制：每个 Agent 在独立容器里拉取同一共享 Git 仓库，通过文件锁认领未解决模块、本地写代码跑测试、解决冲突并推送合并。",
+    "高质量自动化测试集是无人值守长跑的生命线：特意精简测试输出避免刷爆上下文，并在遇到 Linux 内核大整体任务时用 GCC 当「神谕（Oracle）」做二分定位实现并行拆解。",
+    "清晰呈现当前自主 Agent 的能力边界与代价：极速产出可运行大型系统，但代码结构维护、长尾边界修复与工程审查仍需谨慎设计护栏。"
+  ],
+  "practiceNoteZh": "并行多 Agent 最怕「全员挤在同一个大失败用例上互相覆盖」——先找到能把大问题切成独立子任务的自动化裁判（Oracle），并行度才能真正跑起来。",
+  "stageDiagram": "assets/diagrams/06-evals-scale-compiler-scion.png",
+  "diagramCaptionZh": "阶段 6 工程图：16 个并行 Agent 基于共享 Git 仓库、文件锁与 GCC 差分神谕的协同架构。",
+  "wordCountEn": 2495
+}

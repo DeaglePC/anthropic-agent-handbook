@@ -1,0 +1,23 @@
+{
+  "id": "07",
+  "slug": "contextual-retrieval",
+  "stage": 2,
+  "stageTitle": "上下文、检索与记忆",
+  "titleEn": "Introducing Contextual Retrieval",
+  "titleZh": "语境增强检索（Contextual Retrieval）实践",
+  "publishedOn": "2024-09-19",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/contextual-retrieval",
+  "isNewlyAdded": false,
+  "readingTimeMin": 11,
+  "summaryZh": "解决传统 RAG 切块丢失文档语境的痛点：在建索引前用模型给每个文本块补一段简短全局语境说明，再融合 Contextual Embeddings、Contextual BM25 与重排，将检索失败率最高降低 67%。",
+  "keyTakeawaysZh": [
+    "单靠文本切块常丢失主语、时间与所属文档，导致向量检索与关键词检索双双失准。",
+    "利用 Prompt Caching 批量为每个切块生成 50–100 Token 的上下文前缀，建索引成本低至约每百万文档 Token 1.02 美元。",
+    "组合「语境向量检索 + 语境 BM25」可将前 20 召回失败率降低 49%，叠加 Reranking 后可降至最高降低 67%。"
+  ],
+  "practiceNoteZh": "知识库总量不到 20 万 Token 时，直接利用 Prompt Caching 把全文塞进上下文往往比搭整套 RAG 管线更准也更省事。",
+  "stageDiagram": "assets/diagrams/02-context-memory-dreaming.png",
+  "diagramCaptionZh": "阶段 2 原理图：Contextual Retrieval 切块补语境、双路召回（Embedding + BM25）与重排漏斗。",
+  "wordCountEn": 2463
+}

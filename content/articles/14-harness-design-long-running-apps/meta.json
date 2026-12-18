@@ -1,0 +1,23 @@
+{
+  "id": "14",
+  "slug": "harness-design-long-running-apps",
+  "stage": 4,
+  "stageTitle": "长跑运行框架 Harness",
+  "titleEn": "Harness design for long-running application development",
+  "titleZh": "面向长时应用开发的 Harness 架构演进",
+  "publishedOn": "2026-03-24",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/harness-design-long-running-apps",
+  "isNewlyAdded": false,
+  "readingTimeMin": 23,
+  "summaryZh": "借鉴 GAN 生成器与判别器思路，拆解 Planner、Generator 与独立 Evaluator 三角色运行框架，展示如何让 Agent 持续数小时构建高质量全栈应用，并随新模型演进不断做减法。",
+  "keyTakeawaysZh": [
+    "模型自我评价普遍过于宽容；把实现（Generator）与验收（Evaluator）拆成独立角色，并让验收者真实操作运行中的应用，能显著拔高完成度与设计质感。",
+    "用 Planner 将简短想法扩写为可验收的产品规格，再通过 Sprint 合约对齐每轮交付边界，把几小时长跑拆成可控检查点。",
+    "Harness 的每个组件都对应某一代模型的短板假设；每逢底层模型升级，应重新压测并大胆拆掉不再必要的脚手架。"
+  ],
+  "practiceNoteZh": "给独立 Evaluator 写具体、带扣分标准的评分准则（如真实交互、布局层级、边界态），远比一句「请严格审查」有效。",
+  "stageDiagram": "assets/diagrams/04-long-running-harness-decoupling.png",
+  "diagramCaptionZh": "阶段 4 架构图：Planner—Generator—Evaluator 三角色 Sprint 闭环与随模型升级做减法的演进策略。",
+  "wordCountEn": 5281
+}

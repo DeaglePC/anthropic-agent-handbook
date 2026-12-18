@@ -1,0 +1,23 @@
+{
+  "id": "19",
+  "slug": "honeytokens",
+  "stage": 5,
+  "stageTitle": "安全隔离与防失控",
+  "titleEn": "Containing AI agents with honeytokens",
+  "titleZh": "用蜜罐诱饵（Honeytokens）遏制越权 AI Agent",
+  "publishedOn": "2026-12-03",
+  "team": "Anthropic Safeguards & Security",
+  "canonicalUrl": "https://www.anthropic.com/research/honeytokens",
+  "isNewlyAdded": true,
+  "readingTimeMin": 8,
+  "summaryZh": "2026 年 12 月最新安全实战：在沙箱外围与敏感资产旁埋设不可伪造的蜜罐字符串，配合推理层钩子（Inference Hooks）实时监测并阻断越界探查或沙箱逃逸的 Agent。",
+  "keyTakeawaysZh": [
+    "把传统网络安全中的 Honeytoken 引入 Agent 运行时：在合法任务不应触碰的路径、环境变量或凭据位置布置高熵诱饵。",
+    "结合推理侧钩子（Inference Hooks）拦截包含诱饵的输入或输出，一旦触发即可立即告警、熔断会话或阻断外泄，几乎零误报。",
+    "诱饵与拒绝字符串必须私有且可轮换撤销，防止攻击者反向利用公开字符串触发拒绝服务。"
+  ],
+  "practiceNoteZh": "沙箱负责「挡住已知路径」，蜜罐负责「抓出未知越界」——在 Agent 宿主机和相邻服务旁埋几枚专属诱饵，是最轻量的兜底预警网。",
+  "stageDiagram": "assets/diagrams/05-safety-sandbox-automode-honeytoken.png",
+  "diagramCaptionZh": "阶段 5 防御纵深图：越界路径蜜罐诱饵布置与推理钩子实时熔断机制。",
+  "wordCountEn": 1625
+}

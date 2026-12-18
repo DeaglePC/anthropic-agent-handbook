@@ -1,0 +1,23 @@
+{
+  "id": "15",
+  "slug": "managed-agents",
+  "stage": 4,
+  "stageTitle": "长跑运行框架 Harness",
+  "titleEn": "Scaling Managed Agents: Decoupling the brain from the hands",
+  "titleZh": "扩展 Managed Agents：用稳定接口解耦「大脑」与「手」",
+  "publishedOn": "2026-04-08",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/managed-agents",
+  "isNewlyAdded": false,
+  "readingTimeMin": 10,
+  "summaryZh": "深入剖析 Anthropic 托管 Agent 运行时的虚拟化架构：将 Session（持久化事件日志）、Harness（推理编排大脑）与 Sandbox（执行容器之手）彻底解耦，以稳定接口穿越模型代际演进。",
+  "keyTakeawaysZh": [
+    "传统把推理循环、状态与容器绑死在一起的架构难以应对容器崩溃、安全隔离与模型迭代；虚拟化抽象把「会话」「大脑」「手」清晰分开。",
+    "Session 作为独立于上下文窗口的只追加事件日志，可按需切分与重放，彻底摆脱单次上下文窗口即全部状态的枷锁。",
+    "凭据留在安全代理外侧不进容器，即使执行沙箱被提示词注入攻破，攻击者也拿不到上游 OAuth 密钥。"
+  ],
+  "practiceNoteZh": "自建 Agent 平台时，把会话日志、推理循环和执行沙箱拆成三个可独立重启的组件，是未来能平滑换模型而不重写底座的关键。",
+  "stageDiagram": "assets/diagrams/04-long-running-harness-decoupling.png",
+  "diagramCaptionZh": "阶段 4 架构图：Managed Agents 将 Session 事件日志、Brain 推理编排与 Hands 执行沙箱通过稳定接口解耦。",
+  "wordCountEn": 2173
+}

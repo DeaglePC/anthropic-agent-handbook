@@ -1,0 +1,23 @@
+{
+  "id": "25",
+  "slug": "migrating-api-to-rust",
+  "stage": 6,
+  "stageTitle": "评测与超大规模工程实战",
+  "titleEn": "Migrating our Messages API to Rust",
+  "titleZh": "用 Agent 团队将 Messages API 迁移至 Rust",
+  "publishedOn": "2026-11-25",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/migrating-api-to-rust",
+  "isNewlyAdded": false,
+  "readingTimeMin": 25,
+  "summaryZh": "披露 Anthropic 如何借助多组 Claude Agent，以线上原 Python 版 Messages API 作为实时差分裁判（Differential Oracle），系统性排查并修复新旧实现间成百上千处微妙行为差异，平稳完成核心 API 迁往 Rust。",
+  "keyTakeawaysZh": [
+    "大规模语言迁移最难的不是翻译语法，而是保住多年积累的隐藏边缘行为、报错格式与兼容细节；把旧版线上系统当差分裁判是最可靠的验收真值源。",
+    "构建自动化影子流量 / 回放差分管线，将每一个响应差异自动派发给 Agent 团队定位根因、补齐最小复现测试并提交 Rust 修复。",
+    "人负责设定架构不变量、安全边界与最终上线灰度策略，Agent 团队负责消化海量重复的差异追踪与回归验证。"
+  ],
+  "practiceNoteZh": "只要你能给老系统重构搭出一套「同输入比对输出」的差分裁判，Agent 的迁移效率和可靠性就会立刻跨上一个数量级。",
+  "stageDiagram": "assets/diagrams/06-evals-scale-compiler-scion.png",
+  "diagramCaptionZh": "阶段 6 工程图：旧 Python API 差分裁判驱动 Agent 团队逐项对齐 Rust 新实现的迁移流水线。",
+  "wordCountEn": 5730
+}

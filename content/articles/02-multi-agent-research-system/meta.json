@@ -1,0 +1,23 @@
+{
+  "id": "02",
+  "slug": "multi-agent-research-system",
+  "stage": 1,
+  "stageTitle": "基础架构与上手",
+  "titleEn": "How we built our multi-agent research system",
+  "titleZh": "我们如何构建多 Agent 研究系统",
+  "publishedOn": "2025-06-13",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/multi-agent-research-system",
+  "isNewlyAdded": false,
+  "readingTimeMin": 17,
+  "summaryZh": "完整复盘 Claude Research 多 Agent 系统的架构设计与工程踩坑：主控 Agent 拆解任务、并行派发子 Agent 探索，以及多 Agent 带来的 15 倍 Token 成本账本。",
+  "keyTakeawaysZh": [
+    "采用 Orchestrator-Worker 模式：主 Agent（Opus）负责规划与综合，并行子 Agent（Sonnet）各自独占上下文窗口探索子问题。",
+    "开放式广度检索是多 Agent 最划算的场景，评测中显著超越单 Agent，但 Token 消耗可达普通聊天的约 15 倍。",
+    "给主控 Agent 写清任务规模与子 Agent 数量预算规则，避免简单查询也盲目拉起几十个子 Agent。"
+  ],
+  "practiceNoteZh": "如果子任务之间高度共享上下文或强串行依赖，拆成多 Agent 只会增加交接失真和成本，优先留在单 Agent 内完成。",
+  "stageDiagram": "assets/diagrams/01-patterns-workflow-vs-agent.png",
+  "diagramCaptionZh": "阶段 1 架构图：主控 Agent 编排并行子 Agent 并在独立窗口汇总结果的工作拓扑。",
+  "wordCountEn": 3836
+}

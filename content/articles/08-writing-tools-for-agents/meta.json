@@ -1,0 +1,23 @@
+{
+  "id": "08",
+  "slug": "writing-tools-for-agents",
+  "stage": 3,
+  "stageTitle": "工具、MCP 与 Skills",
+  "titleEn": "Writing effective tools for agents — with agents",
+  "titleZh": "为 Agent 编写高效工具——并用 Agent 迭代优化工具",
+  "publishedOn": "2025-09-11",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/writing-tools-for-agents",
+  "isNewlyAdded": false,
+  "readingTimeMin": 16,
+  "summaryZh": "工具设计的实战指南：摒弃直接把底层 CRUD API 一一暴露给模型的做法，合并为贴合任务语义的高阶工具，并用评测轨迹驱动 Claude Code 自动打磨工具描述与返回格式。",
+  "keyTakeawaysZh": [
+    "不要照搬给后端工程师用的细粒度接口，把高频组合动作合并成少量面向任务意图的高阶工具，减少模型来回拼接。",
+    "工具返回值要对 Token 友好且具可读性：优先返回自然语义字段名而非晦涩 UUID，提供 concise/detailed 粒度开关与分页截断。",
+    "把工具评测轨迹喂给 Claude Code 分析失败原因并自动改写工具描述与参数命名，迭代效果常超过人工手调。"
+  ],
+  "practiceNoteZh": "工具报错信息不是给日志系统看的，而是给模型下一步纠错看的：返回具体可操作的修复提示，而非笼统的 400 Invalid Input。",
+  "stageDiagram": "assets/diagrams/03-mcp-code-execution-skills.png",
+  "diagramCaptionZh": "阶段 3 原理图：粗粒度任务工具抽象、Token 高效返回设计与评测驱动工具自迭代循环。",
+  "wordCountEn": 3540
+}

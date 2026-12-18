@@ -1,0 +1,23 @@
+{
+  "id": "03",
+  "slug": "claude-code-best-practices",
+  "stage": 1,
+  "stageTitle": "基础架构与上手",
+  "titleEn": "Claude Code: Best practices for agentic coding",
+  "titleZh": "Claude Code 代理式编程最佳实践",
+  "publishedOn": "2025-04-18",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/claude-code-best-practices",
+  "isNewlyAdded": true,
+  "readingTimeMin": 20,
+  "summaryZh": "Anthropic 官方写给开发者的 Claude Code 实操手册，涵盖 CLAUDE.md 配置技巧、探索-规划-编码-提交工作流、TDD 自动验证及多实例并行开发。",
+  "keyTakeawaysZh": [
+    "用精炼的 CLAUDE.md 沉淀仓库常用命令、代码规范与架构约定，并像迭代提示词一样持续精简它。",
+    "强制执行「先阅读探索、再制定计划、最后写代码验证」节奏，避免一上来就盲目改文件。",
+    "给 Agent 提供测试、截图或 linter 等明确验证目标，并善用 /clear 保持上下文聚焦。"
+  ],
+  "practiceNoteZh": "不要把 CLAUDE.md 写成几千行的大百科全书，规则越冗长模型越容易忽略关键约束，保持短小、可执行并定期修剪。",
+  "stageDiagram": "assets/diagrams/01-patterns-workflow-vs-agent.png",
+  "diagramCaptionZh": "阶段 1 架构图：基于终端工具与测试反馈闭环的单 Agent 编码工作流。",
+  "wordCountEn": 4545
+}

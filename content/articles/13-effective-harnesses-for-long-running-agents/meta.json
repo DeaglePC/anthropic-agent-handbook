@@ -1,0 +1,23 @@
+{
+  "id": "13",
+  "slug": "effective-harnesses-for-long-running-agents",
+  "stage": 4,
+  "stageTitle": "长跑运行框架 Harness",
+  "titleEn": "Effective harnesses for long-running agents",
+  "titleZh": "长时运行 Agent 的高效 Harness 设计",
+  "publishedOn": "2025-11-26",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+  "isNewlyAdded": false,
+  "readingTimeMin": 10,
+  "summaryZh": "直击跨多轮上下文窗口开发时 Agent 容易「一口气贪多烂尾」或「草率宣布完工」的顽疾，给出「初始化 Agent + 增量编码 Agent」双阶段交接框架。",
+  "keyTakeawaysZh": [
+    "长时任务主要有两大失败模式：试图在单个窗口内做完所有功能导致上下文耗尽留下半成品，或看到已有代码就过早误判项目已完成。",
+    "拆分为 Initializer Agent（生成结构化功能清单 JSON、启动脚本、进度日志与初始 Git 提交）与 Coding Agent（每次只攻克一个未通过功能并留干净状态）。",
+    "强制端到端真实验证（如用浏览器自动化工具点测页面），把功能清单里的 passes 字段从 false 改为 true 必须基于实测结果。"
+  ],
+  "practiceNoteZh": "功能清单优先用结构化 JSON 而非纯 Markdown，模型更不容易手滑删改或篡改测试验收条目。",
+  "stageDiagram": "assets/diagrams/04-long-running-harness-decoupling.png",
+  "diagramCaptionZh": "阶段 4 架构图：初始化 Agent 建立项目基线与功能账本，增量编码 Agent 跨窗口接力推进。",
+  "wordCountEn": 2079
+}

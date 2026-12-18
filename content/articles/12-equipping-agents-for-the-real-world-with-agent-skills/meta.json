@@ -1,0 +1,23 @@
+{
+  "id": "12",
+  "slug": "equipping-agents-for-the-real-world-with-agent-skills",
+  "stage": 3,
+  "stageTitle": "工具、MCP 与 Skills",
+  "titleEn": "Equipping agents for the real world with Agent Skills",
+  "titleZh": "用 Agent Skills 武装面向真实世界的 Agent",
+  "publishedOn": "2025-10-16",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+  "isNewlyAdded": false,
+  "readingTimeMin": 8,
+  "summaryZh": "提出基于文件夹的 Agent Skills 规范：用「名称与简介 → SKILL.md 正文 → 附属参考与可执行脚本」三层渐进式披露，把通用 Agent 模块化地装配为领域专家。",
+  "keyTakeawaysZh": [
+    "一个 Skill 本质上是一个自包含文件夹：核心是带 YAML Frontmatter 的 SKILL.md，辅以按需查阅的参考文档与确定性脚本。",
+    "三层渐进式披露（Progressive Disclosure）：启动时仅载入几十 Token 的元数据索引，命中任务后再读正文与脚本，理论可扩展无限知识而不爆窗口。",
+    "将适合确定性计算的环节（如 PDF 表单解析、格式校验）打包成脚本由 Skill 调用，比纯靠模型 Token 推理更稳更便宜。"
+  ],
+  "practiceNoteZh": "写 Skill 的要诀是把「触发条件描述」写精准、把正文控制在精炼操作手册内，长参考材料拆到同目录子文件里按需读取。",
+  "stageDiagram": "assets/diagrams/03-mcp-code-execution-skills.png",
+  "diagramCaptionZh": "阶段 3 原理图：Agent Skills 三层渐进式披露架构（元数据索引 → SKILL.md → 参考文件与脚本）。",
+  "wordCountEn": 1672
+}

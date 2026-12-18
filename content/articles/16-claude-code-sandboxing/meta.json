@@ -1,0 +1,23 @@
+{
+  "id": "16",
+  "slug": "claude-code-sandboxing",
+  "stage": 5,
+  "stageTitle": "安全隔离与防失控",
+  "titleEn": "Beyond permission prompts: making Claude Code more secure and autonomous",
+  "titleZh": "超越权限弹窗：用沙箱让 Claude Code 更安全也更自主",
+  "publishedOn": "2025-10-20",
+  "team": "Anthropic Engineering",
+  "canonicalUrl": "https://www.anthropic.com/research/claude-code-sandboxing",
+  "isNewlyAdded": false,
+  "readingTimeMin": 6,
+  "summaryZh": "详解 Claude Code 基于操作系统原语（macOS Seatbelt / Linux bubblewrap）的文件系统与网络双隔离沙箱：同时堵住越权修改与数据外泄通道，内部实测减少 84% 的权限打断弹窗。",
+  "keyTakeawaysZh": [
+    "文件系统隔离与网络隔离缺一不可：没有网络限制，被注入的 Agent 可直接外传敏感文件；没有文件限制，则可能篡改配置文件逃逸网络代理。",
+    "利用内核级沙箱强制覆盖所有子进程，只允许写入工作目录、经由受控 Unix Socket 代理访问白名单域名。",
+    "划定明确边界后安全与效率不再对立：沙箱内操作免于反复人工确认，内部实测减少约 84% 的权限弹窗。"
+  ],
+  "practiceNoteZh": "千万别只靠解析 Bash 命令字符串做黑名单拦截——子脚本和变量展开分分钟绕过，必须把边界下沉到操作系统级沙箱。",
+  "stageDiagram": "assets/diagrams/05-safety-sandbox-automode-honeytoken.png",
+  "diagramCaptionZh": "阶段 5 防御纵深图：OS 内核级文件系统与网络代理双隔离沙箱。",
+  "wordCountEn": 1226
+}
