@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <clipPath id="clip-bar-1">
+      <rect x="68" y="172" width="1064" height="84" rx="8"/>
+    </clipPath>
+    <clipPath id="clip-bar-2">
+      <rect x="68" y="458" width="1064" height="84" rx="8"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1200" height="675" rx="12" fill="#FDFBF7" stroke="#EAE5DC" stroke-width="1"/>
+
+  <!-- Main Title -->
+  <text x="600" y="64" text-anchor="middle" class="sans" font-size="30" font-weight="700" fill="#1F1B16">上下文占用对比：传统方案 vs. Tool Search Tool</text>
+
+  <!-- Top Card: Traditional Approach -->
+  <rect x="36" y="100" width="1128" height="264" rx="16" fill="#F5F2EB" stroke="#E2DCD0" stroke-width="1.2"/>
+  <text x="68" y="146" class="sans" font-size="22" font-weight="600" fill="#4A453F">传统方案</text>
+
+  <!-- Stacked Bar 1 (Total = 200,000 tokens = 1064px) -->
+  <g clip-path="url(#clip-bar-1)">
+    <!-- Free space base (122,800) -->
+    <rect x="68" y="172" width="1064" height="84" fill="#FFFFFF"/>
+    <!-- System prompt: 3,000 (16.0px) -->
+    <rect x="68" y="172" width="16" height="84" fill="#8F8B85"/>
+    <!-- Custom tools: 2,000 (10.6px) -->
+    <rect x="84" y="172" width="10.6" height="84" fill="#C4C0B8"/>
+    <!-- MCP tools: 72,000 (383.0px) -->
+    <rect x="94.6" y="172" width="383" height="84" fill="#B8D6F3"/>
+    <!-- Messages: 200 (3.0px visible sliver) -->
+    <rect x="477.6" y="172" width="3.4" height="84" fill="#F2C66D"/>
+    <!-- Segment separators -->
+    <line x1="84" y1="172" x2="84" y2="256" stroke="#6B655D" stroke-width="1"/>
+    <line x1="94.6" y1="172" x2="94.6" y2="256" stroke="#6B655D" stroke-width="1"/>
+    <line x1="477.6" y1="172" x2="477.6" y2="256" stroke="#6B655D" stroke-width="1"/>
+    <line x1="481" y1="172" x2="481" y2="256" stroke="#6B655D" stroke-width="1"/>
+  </g>
+  <rect x="68" y="172" width="1064" height="84" rx="8" fill="none" stroke="#6B655D" stroke-width="1.5"/>
+
+  <!-- Bar 1 Free Space Label -->
+  <text x="508" y="223" class="sans" font-size="24" font-weight="600" fill="#5E554A">61.4% 可用空间</text>
+
+  <!-- Bar 1 Summary Metric -->
+  <text x="68" y="294" class="sans" font-size="18" font-weight="600" fill="#5E554A">77.2k / 200k tokens</text>
+
+  <!-- Bar 1 Legend -->
+  <g class="sans" font-size="14" fill="#4A453F">
+    <!-- Col 1 -->
+    <rect x="616" y="274" width="13" height="13" rx="3" fill="#8F8B85" stroke="#6B655D" stroke-width="1"/>
+    <text x="638" y="286">系统提示词：3,000</text>
+
+    <rect x="616" y="300" width="13" height="13" rx="3" fill="#C4C0B8" stroke="#6B655D" stroke-width="1"/>
+    <text x="638" y="312">自定义工具：2,000</text>
+
+    <rect x="616" y="326" width="13" height="13" rx="3" fill="#B8D6F3" stroke="#5B7FA3" stroke-width="1"/>
+    <text x="638" y="338">MCP 工具：72,000</text>
+
+    <!-- Col 2 -->
+    <rect x="854" y="274" width="13" height="13" rx="3" fill="#F2C66D" stroke="#B88B36" stroke-width="1"/>
+    <text x="876" y="286">对话消息：200</text>
+
+    <rect x="854" y="300" width="13" height="13" rx="3" fill="#FFFFFF" stroke="#6B655D" stroke-width="1"/>
+    <text x="876" y="312">可用空间：122,800 <tspan fill="#78716C" font-size="13">(tokens)</tspan></text>
+  </g>
+
+  <!-- Bottom Card: Tool Search Tool -->
+  <rect x="36" y="386" width="1128" height="264" rx="16" fill="#F5F2EB" stroke="#E2DCD0" stroke-width="1.2"/>
+  <text x="68" y="432" class="sans" font-size="22" font-weight="600" fill="#4A453F">Tool Search Tool（工具检索工具）</text>
+
+  <!-- Stacked Bar 2 (Total = 200,000 tokens = 1064px) -->
+  <g clip-path="url(#clip-bar-2)">
+    <!-- Free space base (191,300) -->
+    <rect x="68" y="458" width="1064" height="84" fill="#FFFFFF"/>
+    <!-- System prompt: 3,000 (16.0px) -->
+    <rect x="68" y="458" width="16" height="84" fill="#8F8B85"/>
+    <!-- System tools: 2,000 (10.6px) -->
+    <rect x="84" y="458" width="10.6" height="84" fill="#C4C0B8"/>
+    <!-- Tool Search Tool: 500 (4.0px visible sliver) -->
+    <rect x="94.6" y="458" width="4.4" height="84" fill="#67C194"/>
+    <!-- Discovered MCP tools: 3,000 (16.0px) -->
+    <rect x="99" y="458" width="16" height="84" fill="#5B97D1"/>
+    <!-- Messages: 200 (3.0px visible sliver) -->
+    <rect x="115" y="458" width="3.4" height="84" fill="#F2C66D"/>
+    <!-- Segment separators -->
+    <line x1="84" y1="458" x2="84" y2="542" stroke="#6B655D" stroke-width="1"/>
+    <line x1="94.6" y1="458" x2="94.6" y2="542" stroke="#6B655D" stroke-width="1"/>
+    <line x1="99" y1="458" x2="99" y2="542" stroke="#6B655D" stroke-width="1"/>
+    <line x1="115" y1="458" x2="115" y2="542" stroke="#6B655D" stroke-width="1"/>
+    <line x1="118.4" y1="458" x2="118.4" y2="542" stroke="#6B655D" stroke-width="1"/>
+  </g>
+  <rect x="68" y="458" width="1064" height="84" rx="8" fill="none" stroke="#6B655D" stroke-width="1.5"/>
+
+  <!-- Bar 2 Free Space Label -->
+  <text x="148" y="509" class="sans" font-size="24" font-weight="600" fill="#5E554A">95.65% 可用空间</text>
+
+  <!-- Bar 2 Summary Metric -->
+  <text x="68" y="580" class="sans" font-size="18" font-weight="600" fill="#5E554A">8.7k / 200k tokens</text>
+
+  <!-- Bar 2 Legend -->
+  <g class="sans" font-size="14" fill="#4A453F">
+    <!-- Col 1 -->
+    <rect x="616" y="560" width="13" height="13" rx="3" fill="#8F8B85" stroke="#6B655D" stroke-width="1"/>
+    <text x="638" y="572">系统提示词：3,000</text>
+
+    <rect x="616" y="586" width="13" height="13" rx="3" fill="#C4C0B8" stroke="#6B655D" stroke-width="1"/>
+    <text x="638" y="598">系统工具：2,000</text>
+
+    <rect x="616" y="612" width="13" height="13" rx="3" fill="#67C194" stroke="#3F8F67" stroke-width="1"/>
+    <text x="638" y="624">Tool Search Tool：500</text>
+
+    <!-- Col 2 -->
+    <rect x="854" y="560" width="13" height="13" rx="3" fill="#5B97D1" stroke="#3B6790" stroke-width="1"/>
+    <text x="876" y="572">按需发现的 MCP 工具：3,000</text>
+
+    <rect x="854" y="586" width="13" height="13" rx="3" fill="#F2C66D" stroke="#B88B36" stroke-width="1"/>
+    <text x="876" y="598">对话消息：200</text>
+
+    <rect x="854" y="612" width="13" height="13" rx="3" fill="#FFFFFF" stroke="#6B655D" stroke-width="1"/>
+    <text x="876" y="624">可用空间：191,300 <tspan fill="#78716C" font-size="13">(tokens)</tspan></text>
+  </g>
+</svg>

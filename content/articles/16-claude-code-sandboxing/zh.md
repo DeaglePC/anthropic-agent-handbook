@@ -44,7 +44,7 @@ Claude Code 采用基于权限的安全模型：默认处于只读状态，这�
 
 这两大组件均高度可配置：你可以轻松指定允许或禁止访问的特定文件路径与域名。
 
-![此图展示 Claude Code 中沙箱隔离的工作原理。](https://assets.claude.com/0d1c612947c798aef48e6ab4beb7e8544da9d41a.png?w=2560&q=70&fm=webp&fit=max)
+![Claude Code 本地沙箱隔离架构图（文件系统隔离、Unix 域套接字与 SOCKS/HTTP 代理控制）](../../assets/figures/16-claude-code-sandboxing/fig-01-zh.svg)
 
 图注：Claude Code 的沙箱架构通过文件系统与网络双重控制隔离代码执行，自动放行安全操作、拦截恶意行为，仅在必要时请求人工授权。
 
@@ -60,7 +60,7 @@ Claude Code 采用基于权限的安全模型：默认处于只读状态，这�
 
 Claude Code 网页版通过一套定制代理服务透明地处理所有 Git 交互。在沙箱内部，Git 客户端使用定制的作用域受限凭据（scoped credential）向该代理进行身份认证。代理服务会校验该凭据以及本次 Git 交互的具体内容（例如确认仅推送到预先配置的分支），随后再附加真实的认证令牌并将请求发送至 GitHub。
 
-![此图展示 Claude Code 网页版如何通过定制代理处理所有 Git 交互。](https://assets.claude.com/e8f66bcf73d9d23cae67e67776b2d31373c13050.png?w=2560&q=70&fm=webp&fit=max)
+![Claude.com/code 网页版架构图（gVisor 沙箱、Git 代理三重校验与 GitHub.com 交互）](../../assets/figures/16-claude-code-sandboxing/fig-02-zh.svg)
 
 图注：Claude Code 的 Git 集成通过安全代理路由所有命令，逐一校验认证令牌、分支名称与目标仓库——在保障版本控制工作流顺畅的同时，有效防止未授权推送。
 

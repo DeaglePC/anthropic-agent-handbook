@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Full warm-white canvas -->
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#FDFBF7" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Main Title -->
+  <text x="600" y="68" text-anchor="middle" class="sans" font-size="34" font-weight="700" fill="#1F1B16">任务成功率与基础设施错误率对比</text>
+
+  <!-- Inner White Card -->
+  <rect x="28" y="108" width="1144" height="538" rx="16" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+
+  <!-- Left Y-Axis Label (Blue) -->
+  <text x="74" y="360" text-anchor="middle" transform="rotate(-90 74 360)" class="sans" font-size="18" font-weight="600" fill="#5C8EC4">平均奖励得分 (%)</text>
+
+  <!-- Right Y-Axis Label (Red) -->
+  <text x="1126" y="360" text-anchor="middle" transform="rotate(90 1126 360)" class="sans" font-size="18" font-weight="600" fill="#C45652">基础设施错误率 (%)</text>
+
+  <!-- Left Y-Axis Ticks & Labels (20% to 80%, y=556 to y=163) -->
+  <g stroke="#5E5850" stroke-width="1.5">
+    <line x1="128" y1="163" x2="140" y2="163"/>
+    <line x1="128" y1="228.5" x2="140" y2="228.5"/>
+    <line x1="128" y1="294" x2="140" y2="294"/>
+    <line x1="128" y1="359.5" x2="140" y2="359.5"/>
+    <line x1="128" y1="425" x2="140" y2="425"/>
+    <line x1="128" y1="490.5" x2="140" y2="490.5"/>
+    <line x1="128" y1="556" x2="140" y2="556"/>
+  </g>
+  <g class="mono" font-size="14" fill="#5E554A" text-anchor="end">
+    <text x="120" y="168">80</text>
+    <text x="120" y="233.5">70</text>
+    <text x="120" y="299">60</text>
+    <text x="120" y="364.5">50</text>
+    <text x="120" y="430">40</text>
+    <text x="120" y="495.5">30</text>
+    <text x="120" y="561">20</text>
+  </g>
+
+  <!-- Right Y-Axis Ticks & Labels (0% to 7%, y=556 to y=184) -->
+  <g stroke="#5E5850" stroke-width="1.5">
+    <line x1="1064" y1="184" x2="1076" y2="184"/>
+    <line x1="1064" y1="237.1" x2="1076" y2="237.1"/>
+    <line x1="1064" y1="290.3" x2="1076" y2="290.3"/>
+    <line x1="1064" y1="343.4" x2="1076" y2="343.4"/>
+    <line x1="1064" y1="396.6" x2="1076" y2="396.6"/>
+    <line x1="1064" y1="449.7" x2="1076" y2="449.7"/>
+    <line x1="1064" y1="502.9" x2="1076" y2="502.9"/>
+    <line x1="1064" y1="556" x2="1076" y2="556"/>
+  </g>
+  <g class="mono" font-size="14" fill="#5E554A" text-anchor="start">
+    <text x="1084" y="189">7</text>
+    <text x="1084" y="242.1">6</text>
+    <text x="1084" y="295.3">5</text>
+    <text x="1084" y="348.4">4</text>
+    <text x="1084" y="401.6">3</text>
+    <text x="1084" y="454.7">2</text>
+    <text x="1084" y="507.9">1</text>
+    <text x="1084" y="561">0</text>
+  </g>
+
+  <!-- Grouped Bars (flat bottom on y=556, rounded top corners r=6) -->
+  <!-- Group 1: 1x (blue 64.21% -> y=266.4, red 5.85% -> y=245.1) -->
+  <path d="M 177 556 L 177 272.4 Q 177 266.4 183 266.4 L 229 266.4 Q 235 266.4 235 272.4 L 235 556 Z" fill="#74A3D8"/>
+  <path d="M 235 556 L 235 251.1 Q 235 245.1 241 245.1 L 287 245.1 Q 293 245.1 293 251.1 L 293 556 Z" fill="#D45B57"/>
+
+  <!-- Group 2: 1.5x (blue 65.84% -> y=255.7, red 3.36% -> y=377.4) -->
+  <path d="M 324 556 L 324 261.7 Q 324 255.7 330 255.7 L 376 255.7 Q 382 255.7 382 261.7 L 382 556 Z" fill="#74A3D8"/>
+  <path d="M 382 556 L 382 383.4 Q 382 377.4 388 377.4 L 434 377.4 Q 440 377.4 440 383.4 L 440 556 Z" fill="#D45B57"/>
+
+  <!-- Group 3: 2x (blue 65.84% -> y=255.7, red 3.04% -> y=394.4) -->
+  <path d="M 471 556 L 471 261.7 Q 471 255.7 477 255.7 L 523 255.7 Q 529 255.7 529 261.7 L 529 556 Z" fill="#74A3D8"/>
+  <path d="M 529 556 L 529 400.4 Q 529 394.4 535 394.4 L 581 394.4 Q 587 394.4 587 400.4 L 587 556 Z" fill="#D45B57"/>
+
+  <!-- Group 4: 3x (blue 67.47% -> y=245.1, red 2.01% -> y=449.2) -->
+  <path d="M 618 556 L 618 251.1 Q 618 245.1 624 245.1 L 670 245.1 Q 676 245.1 676 251.1 L 676 556 Z" fill="#74A3D8"/>
+  <path d="M 676 556 L 676 455.2 Q 676 449.2 682 449.2 L 728 449.2 Q 734 449.2 734 455.2 L 734 556 Z" fill="#D45B57"/>
+
+  <!-- Group 5: 4x (blue 67.47% -> y=245.1, red 1.63% -> y=469.4) -->
+  <path d="M 765 556 L 765 251.1 Q 765 245.1 771 245.1 L 817 245.1 Q 823 245.1 823 251.1 L 823 556 Z" fill="#74A3D8"/>
+  <path d="M 823 556 L 823 475.4 Q 823 469.4 829 469.4 L 875 469.4 Q 881 469.4 881 475.4 L 881 556 Z" fill="#D45B57"/>
+
+  <!-- Group 6: Uncapped (blue 69.10% -> y=234.4, red 0.63% -> y=522.5) -->
+  <path d="M 912 556 L 912 240.4 Q 912 234.4 918 234.4 L 964 234.4 Q 970 234.4 970 240.4 L 970 556 Z" fill="#74A3D8"/>
+  <path d="M 970 556 L 970 528.5 Q 970 522.5 976 522.5 L 1022 522.5 Q 1028 522.5 1028 528.5 L 1028 556 Z" fill="#D45B57"/>
+
+  <!-- Axes Lines (drawn cleanly over bar bottoms) -->
+  <line x1="140" y1="163" x2="140" y2="556" stroke="#5E5850" stroke-width="1.6"/>
+  <line x1="1064" y1="163" x2="1064" y2="556" stroke="#5E5850" stroke-width="1.6"/>
+  <line x1="140" y1="556" x2="1064" y2="556" stroke="#5E5850" stroke-width="1.6"/>
+
+  <!-- X-Axis Category Labels -->
+  <g font-size="16" fill="#5E554A" text-anchor="middle">
+    <text x="235" y="584" class="mono">1x</text>
+    <text x="382" y="584" class="mono">1.5x</text>
+    <text x="529" y="584" class="mono">2x</text>
+    <text x="676" y="584" class="mono">3x</text>
+    <text x="823" y="584" class="mono">4x</text>
+    <text x="970" y="584" class="sans" font-weight="500">无上限</text>
+  </g>
+
+  <!-- X-Axis Title -->
+  <text x="602" y="622" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#1F1B16">资源余量约束</text>
+</svg>

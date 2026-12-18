@@ -10,7 +10,7 @@
 
 2026 年 5 月，Anthropic 日均合入代码变更约 2,500 次；而到了 9 月，日均合入量已突破 30,000 次。我们预计这一增速短期内不会放缓——代码合入的潜在需求几乎是无限的，每打通一处基础设施瓶颈，都会立刻释放出新一轮的代码产出激增。
 
-![2026 年 1 月至 9 月每日合入 Monorepo 的变更次数趋势图](https://assets.claude.com/1e2a750dba61db4a76b72eec5b0cf50b8a7f878c.png?w=2560&q=70&fm=webp&fit=max)
+![2026 年 1 月至 9 月 Anthropic Monorepo 每日合入变更次数趋势图](../../assets/figures/26-redesigning-source-control/fig-01-zh.svg)
 
 > 图注：2026 年 1 月至 9 月期间，每日合入我们 Monorepo 的变更次数趋势。
 
@@ -26,7 +26,7 @@ Git 本质上是一套去中心化系统：每一次克隆（clone）都会拉�
 
 Git 确实提供了一些用于局部操作的工具，例如浅克隆（shallow clones）、稀疏检出（sparse checkouts）和延迟对象拉取远端（promisor remotes）。除此之外，大型 Monorepo 还有若干行业常规权宜之计，比如内部 Git 镜像集群以及存放在对象存储中的仓库快照种子（seeds）。这些手段我们全都用过——峰值时期，我们维护了数百台内部 Git 镜像服务器来分摊负载。这确实为我们争取了喘息空间，但随着合入频率飙升，运维难度越来越大：两次快照刷新之间，种子与主分支最新提交的差距越拉越大；在部分克隆（partial clones）之上维持依赖历史记录的操作（如 Diff 和 blame）正常运转，也需要投入越来越多精力。
 
-![扩展 Git 检出能力的典型架构方案示意图](https://assets.claude.com/ff019752973f6d83d2f6ba3bf56636aced3ea82c.png?w=2560&q=70&fm=webp&fit=max)
+![扩展 Git 代码检出能力的典型镜像与种子缓存架构示意图](../../assets/figures/26-redesigning-source-control/fig-02-zh.svg)
 
 > 图注：扩展 Git 检出能力的典型架构方案。
 
@@ -56,7 +56,7 @@ Git 确实提供了一些用于局部操作的工具，例如浅克隆（shallow
 
 在 Scion 中，基本工作单元是「变更集（changeset）」，本质上是预写日志（write-ahead log）中的一条记录。一个 changeset 保存了你在 Git commit 里熟悉的大部分信息，但区别在于：Git commit 存的是指向整棵目录树（tree）的指针，而 changeset 存储的是相对于其第一父提交（first parent）发生变动的文件列表，[^1] 以及指向对象存储中压缩文件内容的内容寻址指针（content-addressed pointers）。Changeset 在服务端直接创建，一经生成即刻全局可见。
 
-![Scion 中 Changeset 的数据结构形态示意图](https://assets.claude.com/71c83868210b4b571abb068ea4cd76de749566b1.png?w=2560&q=70&fm=webp&fit=max)
+![Scion 变更集（Changeset）在 Spanner 与 Cloud Storage 中的数据结构示意图](../../assets/figures/26-redesigning-source-control/fig-03-zh.svg)
 
 > 图注：Scion 中 Changeset 的数据结构形态。
 
@@ -78,7 +78,7 @@ Scion 的 `scn` 客户端在拉取协议上与 Git 有几处关键差异，也�
 
 这套协议中，`scion-daemon`、`scion-cache` 和 `scion-server` 实现的是完全相同的 RPC 接口，因此客户端根本无需感知背后的缓存拓扑结构。理论上任意层级都可以直接互相通信，但我们严格强制逐层访问，以此实现故障域隔离——我们绝不希望某个区域的 `scion-cache` 故障直接击穿流量、把上游 `scion-server` 冲垮进而拖垮全盘系统。
 
-![Scion 的代码检出多级缓存架构示意图](https://assets.claude.com/cba1eaaa67385fd00f210badaacd147de480120b.png?w=2560&q=70&fm=webp&fit=max)
+![Scion 控制面与多级缓存对象面的代码检出架构示意图](../../assets/figures/26-redesigning-source-control/fig-04-zh.svg)
 
 > 图注：Scion 的代码检出架构。
 
@@ -90,7 +90,7 @@ Scion 的 `scn` 客户端在拉取协议上与 Git 有几处关键差异，也�
 
 这里有一个格外震撼的例子。今年早些时候，我们基本靠纯手写完成了第一版 Git 到 Scion 的数据导入流水线原型。原本我们觉得写得挺不错——直到拿到了 Claude Mythos Preview 的早期内部快照。我们让它把整套流水线重写一遍，在没有给出任何额外指令的情况下，它交出的新版本内存占用暴降 20 倍、运行速度提升 4 倍，并且丝毫不差地守住了关于导入顺序和数据结构的所有隐式不变量。
 
-![2026 年 1 月至 9 月每周合入 Scion 与 Antique 代码库的变更数趋势图](https://assets.claude.com/dd91296719203f38229824bb9bc9e9a61c76ed67.png?w=2560&q=70&fm=webp&fit=max)
+![2026 年 1 月至 9 月每周合入 Scion 与 Antique 代码库的变更数趋势图](../../assets/figures/26-redesigning-source-control/fig-05-zh.svg)
 
 > 图注：2026 年 1 月至 9 月期间，每周合入 Scion 与 Antique 代码库的变更数量。
 
@@ -102,7 +102,7 @@ Scion 的 `scn` 客户端在拉取协议上与 Git 有几处关键差异，也�
 
 **我们得以大幅拉高系统优化深度与工程质量。**凭借 Claude 远超人类手写速度的庞大代码产出能力，Scion 成了我们经手过的测试最完备、防御最严密的代码库之一。即便工期极度紧张，我们依然把历史上遇到过的每一种非平凡基础设施交互与源码控制场景都写进了确定性封闭仿真测试（hermetic simulations），同时配齐了模糊测试（fuzzing）和精密的限流保护。Claude 还常常信手拈来式地挖出重大性能优化——例如针对某条绕过了索引的祖先查询提出算法级优化——换作专家通常得花上几天甚至几周分析调优，而它随手搞定之后，第二天又能再挖出一个。
 
-![原生 Scion 仓库上观测到的性能提升对比图表](https://assets.claude.com/c706fa6efb4b9e5cd2566cb080acbfce7218042d.png?w=2560&q=70&fm=webp&fit=max)
+![Monorepo 日常源代码管理命令在 git 与 scn 上的中位耗时及提速倍数对比图](../../assets/figures/26-redesigning-source-control/fig-06-zh.svg)
 
 > 图注：原生 Scion 仓库上观测到的性能提升数据。
 

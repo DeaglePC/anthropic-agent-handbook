@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1464" width="1200" height="1464">
+  <defs><style>.sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; } .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }</style></defs>
+  <rect width="1200" height="1464" rx="12" fill="#FDFBF7" stroke="#EAE5DC" stroke-width="1.5"/>
+  <text x="600" y="66" class="sans" font-size="34" font-weight="700" fill="#141413" text-anchor="middle">Monorepo 日常源代码管理命令耗时对比</text>
+  <rect x="28" y="102" width="1144" height="1334" rx="16" fill="#FFFFFF" stroke="#E6E0D6" stroke-width="1.5"/>
+  <rect x="646" y="138" width="144" height="36" rx="8" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.5"/>
+  <rect x="659" y="147" width="18" height="18" rx="4" fill="#7A7873"/>
+  <text x="684" y="161" class="mono" font-size="14.5" font-weight="600" fill="#4A453F">git</text>
+  <rect x="723" y="147" width="18" height="18" rx="4" fill="#DC7652"/>
+  <text x="748" y="161" class="mono" font-size="14.5" font-weight="600" fill="#4A453F">scn</text>
+  <text x="856" y="162" class="sans" font-size="15" font-weight="600" fill="#6B655D">提速倍数</text>
+  <text x="296" y="162" class="sans" font-size="20" font-weight="700" fill="#1F1B16">开发者环境</text>
+  <line x1="296.0" y1="380" x2="296.0" y2="387" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="296.0" y="405" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">0 s</text>
+  <line x1="394.0" y1="188" x2="394.0" y2="380" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="394.0" y1="380" x2="394.0" y2="387" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="394.0" y="405" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">20 s</text>
+  <line x1="492.0" y1="188" x2="492.0" y2="380" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="492.0" y1="380" x2="492.0" y2="387" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="492.0" y="405" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">40 s</text>
+  <line x1="590.0" y1="188" x2="590.0" y2="380" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="590.0" y1="380" x2="590.0" y2="387" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="590.0" y="405" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">60 s</text>
+  <line x1="688.0" y1="188" x2="688.0" y2="380" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="688.0" y1="380" x2="688.0" y2="387" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="688.0" y="405" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">80 s</text>
+  <line x1="786.0" y1="188" x2="786.0" y2="380" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="786.0" y1="380" x2="786.0" y2="387" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="786.0" y="405" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">100 s</text>
+  <line x1="296" y1="188" x2="296" y2="380" stroke="#5E554A" stroke-width="1.5"/>
+  <line x1="296" y1="380" x2="786" y2="380" stroke="#5E554A" stroke-width="1.5"/>
+  <text x="278" y="224.0" class="sans" font-size="15" font-weight="500" fill="#4A453F" text-anchor="end">拉取最新代码</text>
+  <path d="M 296.0,198.0 H 718.3 Q 722.3,198.0 722.3,202.0 V 214.0 Q 722.3,218.0 718.3,218.0 H 296.0 Z" fill="#7A7873"/>
+  <text x="730.3" y="213.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">87 s</text>
+  <path d="M 296.0,220.0 H 309.1 Q 313.1,220.0 313.1,224.0 V 236.0 Q 313.1,240.0 309.1,240.0 H 296.0 Z" fill="#DC7652"/>
+  <text x="321.1" y="235.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">3.5 s</text>
+  <text x="856" y="224.0" class="sans" font-size="15" font-weight="700" fill="#262422">×25</text>
+  <text x="278" y="286.0" class="sans" font-size="15" font-weight="500" fill="#4A453F" text-anchor="end">检出分支（Checkout）</text>
+  <path d="M 296.0,260.0 H 365.5 Q 369.5,260.0 369.5,264.0 V 276.0 Q 369.5,280.0 365.5,280.0 H 296.0 Z" fill="#7A7873"/>
+  <text x="377.5" y="275.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">15 s</text>
+  <path d="M 296.0,282.0 H 298.7 Q 301.4,282.0 301.4,284.7 V 299.3 Q 301.4,302.0 298.7,302.0 H 296.0 Z" fill="#DC7652"/>
+  <text x="309.4" y="297.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">1.1 s</text>
+  <text x="856" y="286.0" class="sans" font-size="15" font-weight="700" fill="#262422">×14</text>
+  <text x="278" y="348.0" class="sans" font-size="15" font-weight="500" fill="#4A453F" text-anchor="end">变基（Rebase）</text>
+  <path d="M 296.0,322.0 H 355.7 Q 359.7,322.0 359.7,326.0 V 338.0 Q 359.7,342.0 355.7,342.0 H 296.0 Z" fill="#7A7873"/>
+  <text x="367.7" y="337.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">13 s</text>
+  <path d="M 296.0,344.0 H 305.2 Q 309.2,344.0 309.2,348.0 V 360.0 Q 309.2,364.0 305.2,364.0 H 296.0 Z" fill="#DC7652"/>
+  <text x="317.2" y="359.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">2.7 s</text>
+  <text x="856" y="348.0" class="sans" font-size="15" font-weight="700" fill="#262422">×4.8</text>
+  <line x1="296.0" y1="614" x2="296.0" y2="621" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="296.0" y="639" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">0 s</text>
+  <line x1="418.5" y1="422" x2="418.5" y2="614" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="418.5" y1="614" x2="418.5" y2="621" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="418.5" y="639" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">1 s</text>
+  <line x1="541.0" y1="422" x2="541.0" y2="614" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="541.0" y1="614" x2="541.0" y2="621" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="541.0" y="639" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">2 s</text>
+  <line x1="663.5" y1="422" x2="663.5" y2="614" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="663.5" y1="614" x2="663.5" y2="621" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="663.5" y="639" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">3 s</text>
+  <line x1="786.0" y1="422" x2="786.0" y2="614" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="786.0" y1="614" x2="786.0" y2="621" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="786.0" y="639" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">4 s</text>
+  <line x1="296" y1="422" x2="296" y2="614" stroke="#5E554A" stroke-width="1.5"/>
+  <line x1="296" y1="614" x2="786" y2="614" stroke="#5E554A" stroke-width="1.5"/>
+  <text x="278" y="458.0" class="sans" font-size="15" font-weight="500" fill="#4A453F" text-anchor="end">查看状态（Status）</text>
+  <path d="M 296.0,432.0 H 769.8 Q 773.8,432.0 773.8,436.0 V 448.0 Q 773.8,452.0 769.8,452.0 H 296.0 Z" fill="#7A7873"/>
+  <text x="781.8" y="447.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">3.9 s</text>
+  <path d="M 296.0,454.0 H 297.2 Q 298.5,454.0 298.5,455.2 V 472.8 Q 298.5,474.0 297.2,474.0 H 296.0 Z" fill="#DC7652"/>
+  <text x="306.5" y="469.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">19 ms</text>
+  <text x="856" y="458.0" class="sans" font-size="15" font-weight="700" fill="#262422">×207</text>
+  <text x="278" y="520.0" class="sans" font-size="15" font-weight="500" fill="#4A453F" text-anchor="end">提交（Commit）</text>
+  <path d="M 296.0,494.0 H 463.5 Q 467.5,494.0 467.5,498.0 V 510.0 Q 467.5,514.0 463.5,514.0 H 296.0 Z" fill="#7A7873"/>
+  <text x="475.5" y="509.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">1.4 s</text>
+  <path d="M 296.0,516.0 H 426.8 Q 430.8,516.0 430.8,520.0 V 532.0 Q 430.8,536.0 426.8,536.0 H 296.0 Z" fill="#DC7652"/>
+  <text x="438.8" y="531.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">1.1 s</text>
+  <text x="856" y="520.0" class="sans" font-size="15" font-weight="700" fill="#262422">×1.3</text>
+  <text x="278" y="582.0" class="sans" font-size="15" font-weight="500" fill="#4A453F" text-anchor="end">查看差异（Diff）</text>
+  <path d="M 296.0,556.0 H 341.9 Q 345.9,556.0 345.9,560.0 V 572.0 Q 345.9,576.0 341.9,576.0 H 296.0 Z" fill="#7A7873"/>
+  <text x="353.9" y="571.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">407 ms</text>
+  <path d="M 296.0,578.0 H 300.2 Q 304.2,578.0 304.2,582.0 V 594.0 Q 304.2,598.0 300.2,598.0 H 296.0 Z" fill="#DC7652"/>
+  <text x="312.2" y="593.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">67 ms</text>
+  <text x="856" y="582.0" class="sans" font-size="15" font-weight="700" fill="#262422">×6.1</text>
+  <text x="296" y="686" class="sans" font-size="20" font-weight="700" fill="#1F1B16">Agent 运行环境</text>
+  <line x1="296.0" y1="966" x2="296.0" y2="973" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="296.0" y="991" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">0 min</text>
+  <line x1="418.5" y1="712" x2="418.5" y2="966" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="418.5" y1="966" x2="418.5" y2="973" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="418.5" y="991" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">2 min</text>
+  <line x1="541.0" y1="712" x2="541.0" y2="966" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="541.0" y1="966" x2="541.0" y2="973" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="541.0" y="991" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">4 min</text>
+  <line x1="663.5" y1="712" x2="663.5" y2="966" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="663.5" y1="966" x2="663.5" y2="973" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="663.5" y="991" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">6 min</text>
+  <line x1="786.0" y1="712" x2="786.0" y2="966" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="786.0" y1="966" x2="786.0" y2="973" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="786.0" y="991" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">8 min</text>
+  <line x1="296" y1="712" x2="296" y2="966" stroke="#5E554A" stroke-width="1.5"/>
+  <line x1="296" y1="966" x2="786" y2="966" stroke="#5E554A" stroke-width="1.5"/>
+  <text x="278" y="748.0" class="sans" font-size="15" font-weight="500" fill="#4A453F" text-anchor="end">新建工作树（Worktree）</text>
+  <path d="M 296.0,722.0 H 726.9 Q 730.9,722.0 730.9,726.0 V 738.0 Q 730.9,742.0 726.9,742.0 H 296.0 Z" fill="#7A7873"/>
+  <text x="738.9" y="737.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">7.1 min</text>
+  <path d="M 296.0,744.0 H 298.6 Q 301.2,744.0 301.2,746.6 V 761.4 Q 301.2,764.0 298.6,764.0 H 296.0 Z" fill="#DC7652"/>
+  <text x="309.2" y="759.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">5.1 s</text>
+  <text x="856" y="748.0" class="sans" font-size="15" font-weight="700" fill="#262422">×84</text>
+  <text x="278" y="810.0" class="sans" font-size="15" font-weight="500" fill="#4A453F" text-anchor="end">拉取最新代码</text>
+  <path d="M 296.0,784.0 H 475.8 Q 479.8,784.0 479.8,788.0 V 800.0 Q 479.8,804.0 475.8,804.0 H 296.0 Z" fill="#7A7873"/>
+  <text x="487.8" y="799.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">3.0 min</text>
+  <path d="M 296.0,806.0 H 301.2 Q 305.2,806.0 305.2,810.0 V 822.0 Q 305.2,826.0 301.2,826.0 H 296.0 Z" fill="#DC7652"/>
+  <text x="313.2" y="821.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">9.0 s</text>
+  <text x="856" y="810.0" class="sans" font-size="15" font-weight="700" fill="#262422">×20</text>
+  <text x="278" y="872.0" class="sans" font-size="15" font-weight="500" fill="#4A453F" text-anchor="end">提交（Commit）</text>
+  <path d="M 296.0,846.0 H 310.4 Q 314.4,846.0 314.4,850.0 V 862.0 Q 314.4,866.0 310.4,866.0 H 296.0 Z" fill="#7A7873"/>
+  <text x="322.4" y="861.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">18 s</text>
+  <path d="M 296.0,868.0 H 297.2 Q 298.5,868.0 298.5,869.2 V 886.8 Q 298.5,888.0 297.2,888.0 H 296.0 Z" fill="#DC7652"/>
+  <text x="306.5" y="883.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">761 ms</text>
+  <text x="856" y="872.0" class="sans" font-size="15" font-weight="700" fill="#262422">×24</text>
+  <text x="278" y="934.0" class="sans" font-size="15" font-weight="500" fill="#4A453F" text-anchor="end">查看状态（Status）</text>
+  <path d="M 296.0,908.0 H 298.2 Q 300.4,908.0 300.4,910.2 V 925.8 Q 300.4,928.0 298.2,928.0 H 296.0 Z" fill="#7A7873"/>
+  <text x="308.4" y="923.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">4.3 s</text>
+  <path d="M 296.0,930.0 H 297.2 Q 298.5,930.0 298.5,931.2 V 948.8 Q 298.5,950.0 297.2,950.0 H 296.0 Z" fill="#DC7652"/>
+  <text x="306.5" y="945.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">&lt;0.2 s</text>
+  <text x="856" y="934.0" class="sans" font-size="15" font-weight="700" fill="#262422">×20+</text>
+  <text x="296" y="1038" class="sans" font-size="20" font-weight="700" fill="#1F1B16">单次变更请求的源码管理总耗时</text>
+  <line x1="296.0" y1="1132" x2="296.0" y2="1139" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="296.0" y="1157" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">0 min</text>
+  <line x1="418.5" y1="1064" x2="418.5" y2="1132" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="418.5" y1="1132" x2="418.5" y2="1139" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="418.5" y="1157" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">10 min</text>
+  <line x1="541.0" y1="1064" x2="541.0" y2="1132" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="541.0" y1="1132" x2="541.0" y2="1139" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="541.0" y="1157" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">20 min</text>
+  <line x1="663.5" y1="1064" x2="663.5" y2="1132" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="663.5" y1="1132" x2="663.5" y2="1139" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="663.5" y="1157" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">30 min</text>
+  <line x1="786.0" y1="1064" x2="786.0" y2="1132" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="786.0" y1="1132" x2="786.0" y2="1139" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="786.0" y="1157" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">40 min</text>
+  <line x1="296" y1="1064" x2="296" y2="1132" stroke="#5E554A" stroke-width="1.5"/>
+  <line x1="296" y1="1132" x2="786" y2="1132" stroke="#5E554A" stroke-width="1.5"/>
+  <text x="278" y="1100.0" class="sans" font-size="15" font-weight="500" fill="#4A453F" text-anchor="end">Agent 运行环境</text>
+  <path d="M 296.0,1074.0 H 708.5 Q 712.5,1074.0 712.5,1078.0 V 1090.0 Q 712.5,1094.0 708.5,1094.0 H 296.0 Z" fill="#7A7873"/>
+  <text x="720.5" y="1089.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">34 min</text>
+  <path d="M 296.0,1096.0 H 337.3 Q 341.3,1096.0 341.3,1100.0 V 1112.0 Q 341.3,1116.0 337.3,1116.0 H 296.0 Z" fill="#DC7652"/>
+  <text x="349.3" y="1111.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">3.7 min</text>
+  <text x="856" y="1100.0" class="sans" font-size="15" font-weight="700" fill="#262422">×9.2</text>
+  <text x="918" y="1100.0" class="sans" font-size="13.5" fill="#5E554A">≈ 每日节省 11,000 Agent 小时</text>
+  <text x="296" y="1204" class="sans" font-size="20" font-weight="700" fill="#1F1B16">CI 与计算任务</text>
+  <line x1="296.0" y1="1360" x2="296.0" y2="1367" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="296.0" y="1385" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">0 s</text>
+  <line x1="418.5" y1="1230" x2="418.5" y2="1360" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="418.5" y1="1360" x2="418.5" y2="1367" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="418.5" y="1385" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">50 s</text>
+  <line x1="541.0" y1="1230" x2="541.0" y2="1360" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="541.0" y1="1360" x2="541.0" y2="1367" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="541.0" y="1385" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">100 s</text>
+  <line x1="663.5" y1="1230" x2="663.5" y2="1360" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="663.5" y1="1360" x2="663.5" y2="1367" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="663.5" y="1385" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">150 s</text>
+  <line x1="786.0" y1="1230" x2="786.0" y2="1360" stroke="#ECE7DF" stroke-width="1.2"/>
+  <line x1="786.0" y1="1360" x2="786.0" y2="1367" stroke="#5E554A" stroke-width="1.4"/>
+  <text x="786.0" y="1385" class="sans" font-size="13.5" fill="#5E554A" text-anchor="middle">200 s</text>
+  <line x1="296" y1="1230" x2="296" y2="1360" stroke="#5E554A" stroke-width="1.5"/>
+  <line x1="296" y1="1360" x2="786" y2="1360" stroke="#5E554A" stroke-width="1.5"/>
+  <text x="278" y="1266.0" class="sans" font-size="15" font-weight="500" fill="#4A453F" text-anchor="end">计算任务启动检出</text>
+  <path d="M 296.0,1240.0 H 720.8 Q 724.8,1240.0 724.8,1244.0 V 1256.0 Q 724.8,1260.0 720.8,1260.0 H 296.0 Z" fill="#7A7873"/>
+  <text x="732.8" y="1255.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">175 s</text>
+  <path d="M 296.0,1262.0 H 345.9 Q 349.9,1262.0 349.9,1266.0 V 1278.0 Q 349.9,1282.0 345.9,1282.0 H 296.0 Z" fill="#DC7652"/>
+  <text x="357.9" y="1277.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">22 s</text>
+  <text x="856" y="1266.0" class="sans" font-size="15" font-weight="700" fill="#262422">×8.0</text>
+  <text x="918" y="1266.0" class="sans" font-size="13.5" fill="#5E554A">≈ 每日节省 85,000 机器小时</text>
+  <text x="278" y="1328.0" class="sans" font-size="15" font-weight="500" fill="#4A453F" text-anchor="end">CI 任务代码检出</text>
+  <path d="M 296.0,1302.0 H 367.9 Q 371.9,1302.0 371.9,1306.0 V 1318.0 Q 371.9,1322.0 367.9,1322.0 H 296.0 Z" fill="#7A7873"/>
+  <text x="379.9" y="1317.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">31 s</text>
+  <path d="M 296.0,1324.0 H 300.6 Q 304.6,1324.0 304.6,1328.0 V 1340.0 Q 304.6,1344.0 300.6,1344.0 H 296.0 Z" fill="#DC7652"/>
+  <text x="312.6" y="1339.0" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">3.5 s</text>
+  <text x="856" y="1328.0" class="sans" font-size="15" font-weight="700" fill="#262422">×8.8</text>
+  <text x="918" y="1328.0" class="sans" font-size="13.5" fill="#5E554A">≈ 每日节省 195,000 机器小时</text>
+  <text x="541.0" y="1408" class="sans" font-size="14.5" font-weight="600" fill="#5E554A" text-anchor="middle">中位耗时</text>
+</svg>

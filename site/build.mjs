@@ -170,9 +170,13 @@ function renderMarkdown(md, idPrefix) {
   };
 
   renderer.image = function ({ href, title, text }) {
+    const src = href || '';
     const alt = escapeHtml(text || '');
     const titleAttr = title ? ` title="${escapeHtml(title)}"` : '';
-    return `<img src="${escapeHtml(href || '')}" alt="${alt}"${titleAttr} loading="lazy" decoding="async" />`;
+    const isSvg = /\.svg(\?|$)/i.test(src);
+    const cls = isSvg ? 'inline-figure-img inline-figure-svg' : 'inline-figure-img';
+    const ariaLbl = alt ? `点击放大查看：${alt}` : '点击放大查看正文图解';
+    return `<span class="inline-figure-frame"><img class="${cls}" src="${escapeHtml(src)}" alt="${alt}"${titleAttr} loading="lazy" decoding="async" tabindex="0" role="button" aria-label="${ariaLbl}" /><span class="inline-figure-zoom-badge" aria-hidden="true">${ICONS.expand}<span>点击放大</span></span></span>`;
   };
 
   renderer.link = function ({ href, title, tokens }) {
@@ -297,9 +301,13 @@ function renderMarkdownWithCounter(md, idPrefix, startCounter) {
   };
 
   renderer.image = function ({ href, title, text }) {
+    const src = href || '';
     const alt = escapeHtml(text || '');
     const titleAttr = title ? ` title="${escapeHtml(title)}"` : '';
-    return `<img src="${escapeHtml(href || '')}" alt="${alt}"${titleAttr} loading="lazy" decoding="async" />`;
+    const isSvg = /\.svg(\?|$)/i.test(src);
+    const cls = isSvg ? 'inline-figure-img inline-figure-svg' : 'inline-figure-img';
+    const ariaLbl = alt ? `点击放大查看：${alt}` : '点击放大查看正文图解';
+    return `<span class="inline-figure-frame"><img class="${cls}" src="${escapeHtml(src)}" alt="${alt}"${titleAttr} loading="lazy" decoding="async" tabindex="0" role="button" aria-label="${ariaLbl}" /><span class="inline-figure-zoom-badge" aria-hidden="true">${ICONS.expand}<span>点击放大</span></span></span>`;
   };
 
   renderer.link = function ({ href, title, tokens }) {
@@ -326,6 +334,7 @@ function renderHead({ title, description, assetPrefix }) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23C84B28' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 3.25A1.25 1.25 0 0 1 3.75 2H7a2 2 0 0 1 1 .27A2 2 0 0 1 9 2h3.25a1.25 1.25 0 0 1 1.25 1.25v9.5a.75.75 0 0 1-.75.75H9.25A1.25 1.25 0 0 0 8 14.5a1.25 1.25 0 0 0-1.25-1H3.25a.75.75 0 0 1-.75-.75v-9.5Z'/%3E%3Cpath d='M8 2.5v11'/%3E%3C/svg%3E" />
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}" />
   ${THEME_BOOT_SCRIPT}
@@ -937,17 +946,34 @@ function main() {
   fs.writeFileSync(path.join(DIST_DIR, '404.html'), build404Page(manifest), 'utf8');
   fs.writeFileSync(path.join(DIST_DIR, '.nojekyll'), '', 'utf8');
 
-  // Report diagram assets copied
+  // Report diagram & inline figure assets copied
   const diagDir = path.join(DIST_DIR, 'assets', 'diagrams');
   const diagFiles = fs.existsSync(diagDir)
     ? fs.readdirSync(diagDir).filter((f) => /\.(png|webp|jpg|svg)$/i.test(f)).sort()
     : [];
+
+  const figDir = path.join(DIST_DIR, 'assets', 'figures');
+  let figTotal = 0;
+  let figZhSvg = 0;
+  if (fs.existsSync(figDir)) {
+    for (const sub of fs.readdirSync(figDir)) {
+      const sp = path.join(figDir, sub);
+      if (!fs.statSync(sp).isDirectory()) continue;
+      for (const f of fs.readdirSync(sp)) {
+        if (/\.(png|webp|jpg|jpeg|gif|svg)$/i.test(f)) {
+          figTotal += 1;
+          if (/-zh\.svg$/i.test(f)) figZhSvg += 1;
+        }
+      }
+    }
+  }
 
   console.log(`Built handbook site into ${DIST_DIR}`);
   console.log(`  Articles: ${loaded.length}`);
   console.log(`  English words: ${totalEnWords.toLocaleString()}`);
   console.log(`  Chinese Hanzi chars: ${totalZhChars.toLocaleString()}`);
   console.log(`  Diagram assets (${diagFiles.length}): ${diagFiles.join(', ')}`);
+  console.log(`  Inline figure assets: ${figTotal} total (${figZhSvg} Chinese SVGs)`);
 }
 
 main();

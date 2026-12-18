@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#6E685F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Warm white background -->
+  <rect width="1200" height="700" fill="#FDFBF7" rx="14"/>
+  <rect x="1" y="1" width="1198" height="698" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="14"/>
+
+  <!-- ==================== LEFT SIDE: A TYPICAL SERVICE ==================== -->
+  <text class="sans" x="80" y="92" font-size="20" font-weight="500" fill="#6B655D">典型服务</text>
+
+  <!-- Request box -->
+  <rect x="80" y="116" width="230" height="52" rx="10" fill="#E6E2D8" stroke="#8E887E" stroke-width="1.8"/>
+  <text class="mono" x="195" y="148" text-anchor="middle" font-size="17" font-weight="700" fill="#1F1B16">GET /orders/42</text>
+
+  <!-- Branching elbow connectors -->
+  <g fill="none" stroke="#6E685F" stroke-width="1.8">
+    <path d="M 100 168 L 100 436 Q 100 444 108 444 L 124 444" marker-end="url(#arrow)"/>
+    <path d="M 100 258 Q 100 266 108 266 L 124 266" marker-end="url(#arrow)"/>
+    <path d="M 100 347 Q 100 355 108 355 L 124 355" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- 3 Instance Boxes -->
+  <rect x="132" y="232" width="112" height="68" rx="10" fill="#FDFBF7" stroke="#8E887E" stroke-width="1.8"/>
+  <text class="sans" x="188" y="261" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">旧版</text>
+  <text class="sans" x="188" y="284" text-anchor="middle" font-size="14.5" fill="#4A453F">副本 1</text>
+
+  <rect x="132" y="321" width="112" height="68" rx="10" fill="#FDFBF7" stroke="#8E887E" stroke-width="1.8"/>
+  <text class="sans" x="188" y="350" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">旧版</text>
+  <text class="sans" x="188" y="373" text-anchor="middle" font-size="14.5" fill="#4A453F">副本 2</text>
+
+  <rect x="132" y="410" width="112" height="68" rx="10" fill="#FDFBF7" stroke="#8E887E" stroke-width="1.8"/>
+  <text class="sans" x="188" y="450" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">新版</text>
+
+  <!-- Dashed Noise Box around time column -->
+  <rect x="452" y="186" width="120" height="310" rx="12" fill="#E8E4DA" stroke="#8E887E" stroke-width="1.8" stroke-dasharray="5 5"/>
+
+  <!-- Column Headers -->
+  <text class="mono" x="294" y="216" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">id</text>
+  <text class="sans" x="390" y="216" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">总价</text>
+  <text class="sans" x="512" y="216" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">时间</text>
+
+  <!-- Row 1 Values -->
+  <text class="mono" x="294" y="273" text-anchor="middle" font-size="19" font-weight="600" fill="#1F1B16">42</text>
+  <text class="mono" x="390" y="273" text-anchor="middle" font-size="19" font-weight="600" fill="#1F1B16">19.90</text>
+  <text class="mono" x="512" y="273" text-anchor="middle" font-size="18" font-weight="600" fill="#1F1B16">9:01:07</text>
+
+  <!-- Row 2 Values -->
+  <text class="mono" x="294" y="362" text-anchor="middle" font-size="19" font-weight="600" fill="#1F1B16">42</text>
+  <text class="mono" x="390" y="362" text-anchor="middle" font-size="19" font-weight="600" fill="#1F1B16">19.90</text>
+  <text class="mono" x="512" y="362" text-anchor="middle" font-size="18" font-weight="600" fill="#1F1B16">9:01:08</text>
+
+  <!-- Row 3 Values -->
+  <text class="mono" x="294" y="451" text-anchor="middle" font-size="19" font-weight="600" fill="#1F1B16">42</text>
+  <text class="mono" x="390" y="451" text-anchor="middle" font-size="19" font-weight="600" fill="#1F1B16">19.9</text>
+  <line x1="364" y1="464" x2="416" y2="464" stroke="#B63232" stroke-width="4.5" stroke-linecap="round"/>
+  <text class="mono" x="512" y="451" text-anchor="middle" font-size="18" font-weight="600" fill="#1F1B16">9:01:09</text>
+
+  <!-- Verdicts (Left) -->
+  <!-- Match -->
+  <circle cx="294" cy="532" r="10.5" fill="#1E8A5B"/>
+  <text class="sans" x="294" y="570" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">一致</text>
+
+  <!-- Bug -->
+  <circle cx="390" cy="532" r="10.5" fill="#B63232"/>
+  <text class="sans" x="390" y="570" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">Bug</text>
+  <text class="sans" x="390" y="596" text-anchor="middle" font-size="14" fill="#4A453F">仅新版</text>
+  <text class="sans" x="390" y="616" text-anchor="middle" font-size="14" fill="#4A453F">有差异</text>
+
+  <!-- Noise -->
+  <circle cx="512" cy="532" r="10.5" fill="#E8E4DA" stroke="#8E887E" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <text class="sans" x="512" y="570" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">噪声</text>
+  <text class="sans" x="512" y="596" text-anchor="middle" font-size="14" fill="#4A453F">旧版副本间本身</text>
+  <text class="sans" x="512" y="616" text-anchor="middle" font-size="14" fill="#4A453F">不同：予以忽略</text>
+
+  <!-- ==================== RIGHT SIDE: AN INFERENCE API ==================== -->
+  <text class="sans" x="628" y="92" font-size="20" font-weight="500" fill="#6B655D">推理 API</text>
+
+  <!-- Prompt box -->
+  <rect x="628" y="116" width="230" height="52" rx="10" fill="#E6E2D8" stroke="#8E887E" stroke-width="1.8"/>
+  <text class="sans" x="743" y="148" text-anchor="middle" font-size="17" font-weight="700" fill="#1F1B16">“91 是质数吗？”</text>
+
+  <!-- Branching elbow connectors -->
+  <g fill="none" stroke="#6E685F" stroke-width="1.8">
+    <path d="M 648 168 L 648 436 Q 648 444 656 444 L 672 444" marker-end="url(#arrow)"/>
+    <path d="M 648 258 Q 648 266 656 266 L 672 266" marker-end="url(#arrow)"/>
+    <path d="M 648 347 Q 648 355 656 355 L 672 355" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- 3 Instance Boxes -->
+  <rect x="680" y="232" width="112" height="68" rx="10" fill="#FDFBF7" stroke="#8E887E" stroke-width="1.8"/>
+  <text class="sans" x="736" y="261" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">Python</text>
+  <text class="sans" x="736" y="284" text-anchor="middle" font-size="14.5" fill="#4A453F">副本 1</text>
+
+  <rect x="680" y="321" width="112" height="68" rx="10" fill="#FDFBF7" stroke="#8E887E" stroke-width="1.8"/>
+  <text class="sans" x="736" y="350" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">Python</text>
+  <text class="sans" x="736" y="373" text-anchor="middle" font-size="14.5" fill="#4A453F">副本 2</text>
+
+  <rect x="680" y="410" width="112" height="68" rx="10" fill="#E6EFFA" stroke="#2D74C4" stroke-width="2"/>
+  <text class="sans" x="736" y="450" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">Rust</text>
+
+  <!-- Large Dashed Noise Box around reply column -->
+  <rect x="812" y="186" width="308" height="310" rx="12" fill="#E8E4DA" stroke="#8E887E" stroke-width="1.8" stroke-dasharray="5 5"/>
+  <text class="sans" x="836" y="218" font-size="16" font-weight="700" fill="#1F1B16">回复（reply）</text>
+
+  <!-- 3 Different Natural-Language Replies -->
+  <text class="sans" x="836" y="262" font-size="16" font-weight="500" fill="#1F1B16">不是。91 等于 7 × 13，因此</text>
+  <text class="sans" x="836" y="286" font-size="16" font-weight="500" fill="#1F1B16">它是一个合数。</text>
+
+  <text class="sans" x="836" y="350" font-size="16" font-weight="500" fill="#1F1B16">不是：将 91 除以 7，</text>
+  <text class="sans" x="836" y="374" font-size="16" font-weight="500" fill="#1F1B16">恰好得到 13。</text>
+
+  <text class="sans" x="836" y="438" font-size="16" font-weight="500" fill="#1F1B16">91 有因数 7 和 13，</text>
+  <text class="sans" x="836" y="462" font-size="16" font-weight="500" fill="#1F1B16">所以它不是质数。</text>
+
+  <!-- Verdict (Right) -->
+  <circle cx="966" cy="532" r="10.5" fill="#E8E4DA" stroke="#8E887E" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <text class="sans" x="966" y="570" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">噪声</text>
+  <text class="sans" x="966" y="596" text-anchor="middle" font-size="14.5" fill="#4A453F">两份 Python 副本的回复也各不相同，</text>
+  <text class="sans" x="966" y="616" text-anchor="middle" font-size="14.5" fill="#4A453F">导致整条回复未经检查</text>
+</svg>

@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+    <marker id="arr" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2,1.5 L10,6 L2,10.5" fill="none" stroke="#5E554A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-sm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M2,1.5 L8,5 L2,8.5" fill="none" stroke="#5E554A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Warm white canvas -->
+  <rect x="0" y="0" width="1200" height="1200" rx="12" fill="#FDFBF7"/>
+
+  <!-- Title -->
+  <text x="600" y="64" text-anchor="middle" class="sans" font-size="34" font-weight="700" fill="#141413" letter-spacing="0.5">多 Agent 研究系统完整工作流程图</text>
+
+  <!-- Iterative Research Process Background Container (drawn behind lifelines for clean layering) -->
+  <rect x="378" y="268" width="576" height="546" rx="14" fill="#E6F6EE" stroke="#3D9F78" stroke-width="1.8"/>
+
+  <!-- Vertical Lifelines (7 actors) -->
+  <!-- Cols: 84, 246, 418, 584, 748, 912, 1090 -->
+  <g stroke="#D5D0C6" stroke-width="1.5">
+    <line x1="84" y1="170" x2="84" y2="1126"/>
+    <line x1="246" y1="170" x2="246" y2="1126"/>
+    <line x1="418" y1="170" x2="418" y2="1126"/>
+    <line x1="584" y1="170" x2="584" y2="1126"/>
+    <line x1="748" y1="170" x2="748" y2="1126"/>
+    <line x1="912" y1="170" x2="912" y2="1126"/>
+    <line x1="1090" y1="170" x2="1090" y2="1126"/>
+  </g>
+
+  <!-- Top Actor Row -->
+  <g>
+    <rect x="36" y="124" width="96" height="46" rx="8" fill="#EEF7F3" stroke="#7A8A82" stroke-width="1.4"/>
+    <text x="84" y="153" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#2A3B33">用户</text>
+
+    <rect x="194" y="124" width="104" height="46" rx="8" fill="#BBE6D3" stroke="#5F9E84" stroke-width="1.4"/>
+    <text x="246" y="153" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F3E30">系统</text>
+
+    <rect x="342" y="124" width="152" height="46" rx="8" fill="#7BD1AC" stroke="#479C79" stroke-width="1.4"/>
+    <text x="418" y="153" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#163B2B">主研究 Agent</text>
+
+    <rect x="518" y="124" width="132" height="46" rx="8" fill="#4FC090" stroke="#34966D" stroke-width="1.4"/>
+    <text x="584" y="153" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#133828">子 Agent 1</text>
+
+    <rect x="682" y="124" width="132" height="46" rx="8" fill="#3AB582" stroke="#288E64" stroke-width="1.4"/>
+    <text x="748" y="153" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#103324">子 Agent 2</text>
+
+    <rect x="846" y="124" width="132" height="46" rx="8" fill="#25A36F" stroke="#1B7E55" stroke-width="1.4"/>
+    <text x="912" y="153" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#FFFFFF">外部记忆</text>
+
+    <rect x="1012" y="124" width="156" height="46" rx="8" fill="#167B55" stroke="#105C3F" stroke-width="1.4"/>
+    <text x="1090" y="153" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#FFFFFF">引用标注 Agent</text>
+  </g>
+
+  <!-- Bottom Actor Row -->
+  <g>
+    <rect x="36" y="1126" width="96" height="46" rx="8" fill="#EEF7F3" stroke="#7A8A82" stroke-width="1.4"/>
+    <text x="84" y="1155" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#2A3B33">用户</text>
+
+    <rect x="194" y="1126" width="104" height="46" rx="8" fill="#BBE6D3" stroke="#5F9E84" stroke-width="1.4"/>
+    <text x="246" y="1155" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F3E30">系统</text>
+
+    <rect x="342" y="1126" width="152" height="46" rx="8" fill="#7BD1AC" stroke="#479C79" stroke-width="1.4"/>
+    <text x="418" y="1155" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#163B2B">主研究 Agent</text>
+
+    <rect x="518" y="1126" width="132" height="46" rx="8" fill="#4FC090" stroke="#34966D" stroke-width="1.4"/>
+    <text x="584" y="1155" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#133828">子 Agent 1</text>
+
+    <rect x="682" y="1126" width="132" height="46" rx="8" fill="#3AB582" stroke="#288E64" stroke-width="1.4"/>
+    <text x="748" y="1155" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#103324">子 Agent 2</text>
+
+    <rect x="846" y="1126" width="132" height="46" rx="8" fill="#25A36F" stroke="#1B7E55" stroke-width="1.4"/>
+    <text x="912" y="1155" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#FFFFFF">外部记忆</text>
+
+    <rect x="1012" y="1126" width="156" height="46" rx="8" fill="#167B55" stroke="#105C3F" stroke-width="1.4"/>
+    <text x="1090" y="1155" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#FFFFFF">引用标注 Agent</text>
+  </g>
+
+  <!-- Step 1: User -> System -->
+  <line x1="84" y1="204" x2="242" y2="204" stroke="#5E554A" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="163" y="195" text-anchor="middle" class="sans" font-size="14" font-weight="500" fill="#4A453F">发送用户查询</text>
+
+  <!-- Step 2: System -> LeadResearcher -->
+  <line x1="246" y1="246" x2="414" y2="246" stroke="#5E554A" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="330" y="237" text-anchor="middle" class="sans" font-size="14" font-weight="500" fill="#4A453F">创建主研究 Agent</text>
+
+  <!-- Floating Header Pill: Iterative Research Process -->
+  <rect x="536" y="238" width="260" height="54" rx="10" fill="#B5E4CE" stroke="#3D9F78" stroke-width="1.6"/>
+  <text x="666" y="271" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#1A4232">迭代式研究流程</text>
+
+  <!-- Inside Iterative Research Process -->
+  <!-- LeadResearcher: think (plan approach) -->
+  <rect x="394" y="299" width="156" height="20" rx="4" fill="#E6F6EE"/>
+  <text x="472" y="314" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#3C3833">思考（规划研究方案）</text>
+  <path d="M402,326 C402,318 440,318 440,328 C440,335 428,336 420,334" fill="none" stroke="#5E554A" stroke-width="1.5" marker-end="url(#arr-sm)"/>
+
+  <!-- LeadResearcher -> Memory: save plan -->
+  <line x1="418" y1="364" x2="908" y2="364" stroke="#5E554A" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="614" y="343" width="104" height="19" rx="3" fill="#E6F6EE"/>
+  <text x="666" y="357" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">保存研究计划</text>
+
+  <!-- Memory -> LeadResearcher: retrieve context -->
+  <line x1="912" y1="402" x2="422" y2="402" stroke="#5E554A" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="622" y="381" width="88" height="19" rx="3" fill="#E6F6EE"/>
+  <text x="666" y="395" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">检索上下文</text>
+
+  <!-- LeadResearcher -> Subagent1: create subagent for aspect A -->
+  <line x1="418" y1="444" x2="580" y2="444" stroke="#5E554A" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="424" y="422" width="150" height="19" rx="3" fill="#E6F6EE"/>
+  <text x="499" y="436" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">创建子 Agent（维度 A）</text>
+
+  <!-- LeadResearcher -> Subagent2: create subagent for aspect B -->
+  <line x1="418" y1="482" x2="744" y2="482" stroke="#5E554A" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="424" y="460" width="150" height="19" rx="3" fill="#E6F6EE"/>
+  <text x="499" y="474" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">创建子 Agent（维度 B）</text>
+
+  <!-- Subagent1: web_search -->
+  <rect x="524" y="497" width="120" height="19" rx="3" fill="#E6F6EE"/>
+  <text x="584" y="511" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#3C3833">网页搜索</text>
+  <path d="M568,523 C568,515 606,515 606,525 C606,532 594,533 586,531" fill="none" stroke="#5E554A" stroke-width="1.5" marker-end="url(#arr-sm)"/>
+
+  <!-- Subagent1: think (evaluate) -->
+  <rect x="524" y="544" width="120" height="19" rx="3" fill="#E6F6EE"/>
+  <text x="584" y="558" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#3C3833">思考（评估结果）</text>
+  <path d="M568,570 C568,562 606,562 606,572 C606,579 594,580 586,578" fill="none" stroke="#5E554A" stroke-width="1.5" marker-end="url(#arr-sm)"/>
+
+  <!-- Subagent1 -> LeadResearcher: complete_task -->
+  <line x1="584" y1="606" x2="422" y2="606" stroke="#5E554A" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="428" y="584" width="146" height="19" rx="3" fill="#E6F6EE"/>
+  <text x="501" y="598" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#4A453F">提交发现 (complete_task)</text>
+
+  <!-- Subagent2: web_search -->
+  <rect x="688" y="619" width="120" height="19" rx="3" fill="#E6F6EE"/>
+  <text x="748" y="633" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#3C3833">网页搜索</text>
+  <path d="M732,645 C732,637 770,637 770,647 C770,654 758,655 750,653" fill="none" stroke="#5E554A" stroke-width="1.5" marker-end="url(#arr-sm)"/>
+
+  <!-- Subagent2: think (evaluate) -->
+  <rect x="688" y="666" width="120" height="19" rx="3" fill="#E6F6EE"/>
+  <text x="748" y="680" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#3C3833">思考（评估结果）</text>
+  <path d="M732,692 C732,684 770,684 770,694 C770,701 758,702 750,700" fill="none" stroke="#5E554A" stroke-width="1.5" marker-end="url(#arr-sm)"/>
+
+  <!-- Subagent2 -> LeadResearcher: complete_task -->
+  <line x1="748" y1="728" x2="422" y2="728" stroke="#5E554A" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="428" y="706" width="146" height="19" rx="3" fill="#E6F6EE"/>
+  <text x="501" y="720" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#4A453F">提交发现 (complete_task)</text>
+
+  <!-- LeadResearcher: think (synthesize results) -->
+  <rect x="394" y="746" width="156" height="19" rx="3" fill="#E6F6EE"/>
+  <text x="472" y="760" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#3C3833">思考（综合分析结果）</text>
+  <path d="M402,772 C402,764 440,764 440,774 C440,781 428,782 420,780" fill="none" stroke="#5E554A" stroke-width="1.5" marker-end="url(#arr-sm)"/>
+
+  <!-- Decision Pill: More research needed? -->
+  <rect x="562" y="782" width="208" height="40" rx="8" fill="#B5E4CE" stroke="#3D9F78" stroke-width="1.6"/>
+  <text x="666" y="808" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#1A4232">是否需要继续研究？</text>
+
+  <!-- Stem to Exit / Continue card -->
+  <line x1="666" y1="822" x2="666" y2="836" stroke="#5E554A" stroke-width="1.5"/>
+
+  <!-- Exit loop / Continue loop Card -->
+  <rect x="580" y="836" width="172" height="92" rx="10" fill="#E6F6EE" stroke="#5A786A" stroke-width="1.5"/>
+  <!-- Row 1: Exit loop -->
+  <circle cx="614" cy="864" r="14" fill="#B5E4CE" stroke="#4D8069" stroke-width="1.4"/>
+  <path d="M609,859 L619,869 M619,859 L609,869" stroke="#3A6351" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="640" y="869" class="sans" font-size="15" font-weight="600" fill="#2E3D35">退出循环</text>
+  <!-- Row 2: Continue loop -->
+  <circle cx="614" cy="902" r="14" fill="#B5E4CE" stroke="#4D8069" stroke-width="1.4"/>
+  <path d="M608,902 L612.5,906.5 L620.5,897.5" fill="none" stroke="#3A6351" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="640" y="907" class="sans" font-size="15" font-weight="600" fill="#2E3D35">继续循环</text>
+
+  <!-- Post-loop steps -->
+  <!-- LeadResearcher -> System: complete_task (research result) -->
+  <line x1="418" y1="956" x2="250" y2="956" stroke="#5E554A" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="260" y="933" width="148" height="19" rx="3" fill="#FDFBF7"/>
+  <text x="334" y="947" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#4A453F">提交最终研究结果</text>
+
+  <!-- System -> CitationAgent: Process documents + research report -->
+  <line x1="246" y1="994" x2="1086" y2="994" stroke="#5E554A" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="520" y="971" width="320" height="19" rx="3" fill="#FDFBF7"/>
+  <text x="680" y="985" text-anchor="middle" class="sans" font-size="14" font-weight="500" fill="#4A453F">通读参考文档与研究报告，精准定位引用落点</text>
+
+  <!-- CitationAgent -> System: Return report with citations inserted -->
+  <line x1="1090" y1="1032" x2="250" y2="1032" stroke="#5E554A" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="560" y="1009" width="240" height="19" rx="3" fill="#FDFBF7"/>
+  <text x="680" y="1023" text-anchor="middle" class="sans" font-size="14" font-weight="500" fill="#4A453F">返回已插入完整引用的研究报告</text>
+
+  <!-- System: Persist results -->
+  <rect x="190" y="1047" width="112" height="19" rx="3" fill="#FDFBF7"/>
+  <text x="246" y="1061" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#4A453F">持久化保存结果</text>
+  <path d="M230,1073 C230,1065 268,1065 268,1075 C268,1082 256,1083 248,1081" fill="none" stroke="#5E554A" stroke-width="1.5" marker-end="url(#arr-sm)"/>
+
+  <!-- System -> User: Return research results with citations -->
+  <line x1="246" y1="1104" x2="88" y2="1104" stroke="#5E554A" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="92" y="1081" width="146" height="19" rx="3" fill="#FDFBF7"/>
+  <text x="165" y="1095" text-anchor="middle" class="sans" font-size="12.5" font-weight="500" fill="#4A453F">返回带引用的研究报告</text>
+</svg>

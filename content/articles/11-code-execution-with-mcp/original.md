@@ -69,7 +69,7 @@ Every intermediate result must pass through the model. In this example, the full
 
 With large documents or complex data structures, models may be more likely to make mistakes when copying data between tool calls.
 
-![Image of how the MCP client works with the MCP server and LLM.](https://assets.claude.com/9ecf165020005c09a22a9472cee6309555485619.png?w=2560&q=70&fm=webp&fit=max)
+![Image of how the MCP client works with the MCP server and LLM.](../../assets/figures/11-code-execution-with-mcp/fig-01-en.png)
 
 *The MCP client loads tool definitions into the model's context window and orchestrates a message loop where each tool call and result passes through the model between operations.*
 

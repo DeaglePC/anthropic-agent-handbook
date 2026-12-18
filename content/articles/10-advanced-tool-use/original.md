@@ -24,7 +24,7 @@ In internal testing, we’ve found these features have helped us build things th
 
 Based on our experience, we believe these features open up new possibilities for what you can build with Claude.
 
-![Video thumbnail](https://i.ytimg.com/vi/2MJDdzSXL74/maxresdefault.jpg)
+![Video thumbnail](../../assets/figures/10-advanced-tool-use/fig-01-en.jpg)
 
 ## Tool Search Tool
 
@@ -46,7 +46,7 @@ But token cost isn't the only issue. The most common failures are wrong tool sel
 
 Instead of loading all tool definitions upfront, the Tool Search Tool discovers tools on-demand. Claude only sees the tools it actually needs for the current task.
 
-![Tool Search Tool diagram](https://assets.claude.com/f359296f770706608901eadaffbff4ca0b67874c.png?w=2560&q=70&fm=webp&fit=max)
+![Tool Search Tool diagram](../../assets/figures/10-advanced-tool-use/fig-02-en.png)
 
 *Tool Search Tool preserves 191,300 tokens of context compared to 122,800 with Claude’s traditional approach.*
 
@@ -168,7 +168,7 @@ You have three tools available:
 
 Instead of each tool result returning to Claude, Claude writes a Python script that orchestrates the entire workflow. The script runs in the Code Execution tool (a sandboxed environment), pausing when it needs results from your tools. When you return tool results via the API, they're processed by the script rather than consumed by the model. The script continues executing, and Claude only sees the final output.
 
-![Programmatic tool calling flow](https://assets.claude.com/65737d69a3290ed5c1f3c3b8dc873645a9dcc2eb.png?w=2560&q=70&fm=webp&fit=max)
+![Programmatic tool calling flow](../../assets/figures/10-advanced-tool-use/fig-03-en.png)
 
 *Programmatic Tool Calling enables Claude to orchestrate tools through code rather than through individual API round-trips, allowing for parallel tool execution.*
 

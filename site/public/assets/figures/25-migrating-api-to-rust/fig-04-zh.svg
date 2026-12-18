@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 612" width="1200" height="612">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#6E685F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <!-- Reusable 7x7 muted dot grid for left boxes -->
+    <g id="dot-grid-7x7" fill="#9E988E">
+      <!-- Rows 0..6, y = 22 + r*22; Cols 0..6, x = 22 + c*22 -->
+      <circle cx="22" cy="22" r="2.2"/><circle cx="44" cy="22" r="2.2"/><circle cx="66" cy="22" r="2.2"/><circle cx="88" cy="22" r="2.2"/><circle cx="110" cy="22" r="2.2"/><circle cx="132" cy="22" r="2.2"/><circle cx="154" cy="22" r="2.2"/>
+      <circle cx="22" cy="44" r="2.2"/><circle cx="44" cy="44" r="2.2"/><circle cx="66" cy="44" r="2.2"/><circle cx="88" cy="44" r="2.2"/><circle cx="110" cy="44" r="2.2"/><circle cx="132" cy="44" r="2.2"/><circle cx="154" cy="44" r="2.2"/>
+      <circle cx="22" cy="66" r="2.2"/><circle cx="44" cy="66" r="2.2"/><circle cx="66" cy="66" r="2.2"/><circle cx="88" cy="66" r="2.2"/><circle cx="110" cy="66" r="2.2"/><circle cx="132" cy="66" r="2.2"/><circle cx="154" cy="66" r="2.2"/>
+      <circle cx="22" cy="88" r="2.2"/><circle cx="44" cy="88" r="2.2"/><circle cx="66" cy="88" r="2.2"/><circle cx="88" cy="88" r="2.2"/><circle cx="110" cy="88" r="2.2"/><circle cx="132" cy="88" r="2.2"/><circle cx="154" cy="88" r="2.2"/>
+      <circle cx="22" cy="110" r="2.2"/><circle cx="44" cy="110" r="2.2"/><circle cx="66" cy="110" r="2.2"/><circle cx="88" cy="110" r="2.2"/><circle cx="110" cy="110" r="2.2"/><circle cx="132" cy="110" r="2.2"/><circle cx="154" cy="110" r="2.2"/>
+      <circle cx="22" cy="132" r="2.2"/><circle cx="44" cy="132" r="2.2"/><circle cx="66" cy="132" r="2.2"/><circle cx="88" cy="132" r="2.2"/><circle cx="110" cy="132" r="2.2"/><circle cx="132" cy="132" r="2.2"/><circle cx="154" cy="132" r="2.2"/>
+      <circle cx="22" cy="154" r="2.2"/><circle cx="44" cy="154" r="2.2"/><circle cx="66" cy="154" r="2.2"/><circle cx="88" cy="154" r="2.2"/><circle cx="110" cy="154" r="2.2"/><circle cx="132" cy="154" r="2.2"/><circle cx="154" cy="154" r="2.2"/>
+      <circle cx="22" cy="176" r="2.2"/><circle cx="44" cy="176" r="2.2"/><circle cx="66" cy="176" r="2.2"/><circle cx="88" cy="176" r="2.2"/><circle cx="110" cy="176" r="2.2"/><circle cx="132" cy="176" r="2.2"/><circle cx="154" cy="176" r="2.2"/>
+      <circle cx="22" cy="198" r="2.2"/><circle cx="44" cy="198" r="2.2"/><circle cx="66" cy="198" r="2.2"/><circle cx="88" cy="198" r="2.2"/><circle cx="110" cy="198" r="2.2"/><circle cx="132" cy="198" r="2.2"/><circle cx="154" cy="198" r="2.2"/>
+    </g>
+    <g id="row24" fill="#9E988E">
+      <circle cx="605" cy="0" r="2.1"/><circle cx="627" cy="0" r="2.1"/><circle cx="649" cy="0" r="2.1"/><circle cx="671" cy="0" r="2.1"/><circle cx="693" cy="0" r="2.1"/><circle cx="715" cy="0" r="2.1"/>
+      <circle cx="737" cy="0" r="2.1"/><circle cx="759" cy="0" r="2.1"/><circle cx="781" cy="0" r="2.1"/><circle cx="803" cy="0" r="2.1"/><circle cx="825" cy="0" r="2.1"/><circle cx="847" cy="0" r="2.1"/>
+      <circle cx="869" cy="0" r="2.1"/><circle cx="891" cy="0" r="2.1"/><circle cx="913" cy="0" r="2.1"/><circle cx="935" cy="0" r="2.1"/><circle cx="957" cy="0" r="2.1"/><circle cx="979" cy="0" r="2.1"/>
+      <circle cx="1001" cy="0" r="2.1"/><circle cx="1023" cy="0" r="2.1"/><circle cx="1045" cy="0" r="2.1"/><circle cx="1067" cy="0" r="2.1"/><circle cx="1089" cy="0" r="2.1"/><circle cx="1111" cy="0" r="2.1"/>
+    </g>
+  </defs>
+
+  <!-- Warm white background -->
+  <rect width="1200" height="612" fill="#FDFBF7" rx="14"/>
+  <rect x="1" y="1" width="1198" height="610" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="14"/>
+
+  <!-- ==================== LEFT PANEL: COUPLED ==================== -->
+  <text class="sans" x="62" y="80" font-size="21" font-weight="700" fill="#1F1B16">与旧实现深度耦合</text>
+  <text class="sans" x="62" y="108" font-size="15.5" fill="#6B655D">大多数测试都深入了 Python 进程内部。</text>
+
+  <!-- Purple "Claude wrote both" wrapper -->
+  <rect x="300" y="138" width="236" height="412" rx="16" fill="#EFEBFB" stroke="#6754C8" stroke-width="2"/>
+  <text class="sans" x="418" y="172" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">两者均由 Claude 编写</text>
+
+  <!-- Python test box -->
+  <rect x="96" y="192" width="136" height="44" rx="10" fill="#FDFBF7" stroke="#8E887E" stroke-width="1.8"/>
+  <text class="sans" x="164" y="220" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">Python 测试</text>
+
+  <!-- Ported arrow -->
+  <text class="sans" x="266" y="204" text-anchor="middle" font-size="14.5" fill="#6B655D">移植</text>
+  <line x1="232" y1="214" x2="344" y2="214" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Rust test box -->
+  <rect x="352" y="192" width="132" height="44" rx="10" fill="#FDFBF7" stroke="#6754C8" stroke-width="1.8"/>
+  <text class="sans" x="418" y="220" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">Rust 测试</text>
+
+  <!-- Python system square -->
+  <rect x="64" y="272" width="202" height="224" rx="12" fill="#D3CEC4" stroke="#8E887E" stroke-width="1.8"/>
+  <g transform="translate(77, 274)">
+    <use href="#dot-grid-7x7"/>
+    <!-- 5x5 green checked box covering cols 1..5, rows 2..6 (x=44..132, y=66..154) -->
+    <rect x="30" y="52" width="116" height="116" rx="9" fill="#FDFBF7" stroke="#1E8A5B" stroke-width="2.2"/>
+    <g fill="#1E8A5B">
+      <circle cx="44" cy="66" r="4"/><circle cx="66" cy="66" r="4"/><circle cx="88" cy="66" r="4"/><circle cx="110" cy="66" r="4"/><circle cx="132" cy="66" r="4"/>
+      <circle cx="44" cy="88" r="4"/><circle cx="66" cy="88" r="4"/><circle cx="88" cy="88" r="4"/><circle cx="110" cy="88" r="4"/><circle cx="132" cy="88" r="4"/>
+      <circle cx="44" cy="110" r="4"/><circle cx="66" cy="110" r="4"/><circle cx="88" cy="110" r="4"/><circle cx="110" cy="110" r="4"/><circle cx="132" cy="110" r="4"/>
+      <circle cx="44" cy="132" r="4"/><circle cx="66" cy="132" r="4"/><circle cx="88" cy="132" r="4"/><circle cx="110" cy="132" r="4"/><circle cx="132" cy="132" r="4"/>
+      <circle cx="44" cy="154" r="4"/><circle cx="66" cy="154" r="4"/><circle cx="88" cy="154" r="4"/><circle cx="110" cy="154" r="4"/><circle cx="132" cy="154" r="4"/>
+    </g>
+  </g>
+  <!-- Arrow from Python test into 5x5 box -->
+  <line x1="164" y1="236" x2="164" y2="318" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text class="sans" x="165" y="530" text-anchor="middle" font-size="17" font-weight="700" fill="#1F1B16">Python</text>
+
+  <!-- Rust system square -->
+  <rect x="317" y="272" width="202" height="224" rx="12" fill="#D3CEC4" stroke="#2D74C4" stroke-width="2"/>
+  <g transform="translate(330, 274)">
+    <use href="#dot-grid-7x7"/>
+    <!-- Original 5x5 dashed outline -->
+    <rect x="30" y="52" width="116" height="116" rx="9" fill="none" stroke="#6E685F" stroke-width="1.8" stroke-dasharray="5 5"/>
+    <!-- Smaller 2x2 green checked box centered cleanly on x=88 (directly under Rust test arrow) -->
+    <rect x="63" y="52" width="50" height="50" rx="8" fill="#FDFBF7" stroke="#1E8A5B" stroke-width="2.2"/>
+    <g fill="#1E8A5B">
+      <circle cx="77" cy="66" r="4"/><circle cx="99" cy="66" r="4"/>
+      <circle cx="77" cy="88" r="4"/><circle cx="99" cy="88" r="4"/>
+    </g>
+    <!-- Two missed differences (red hollow circles) inside the dashed 5x5 -->
+    <circle cx="66" cy="132" r="6" fill="#D3CEC4" stroke="#B63232" stroke-width="2.6"/>
+    <circle cx="132" cy="110" r="6" fill="#D3CEC4" stroke="#B63232" stroke-width="2.6"/>
+  </g>
+  <!-- Arrow from Rust test into smaller 2x2 box -->
+  <line x1="418" y1="236" x2="418" y2="318" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text class="sans" x="418" y="530" text-anchor="middle" font-size="17" font-weight="700" fill="#1F1B16">Rust</text>
+
+  <!-- ==================== RIGHT PANEL: INCOMPLETE ==================== -->
+  <text class="sans" x="582" y="80" font-size="21" font-weight="700" fill="#1F1B16">覆盖不完备</text>
+  <text class="sans" x="582" y="108" font-size="15.5" fill="#6B655D">20 个特性开关可产生超百万种组合。</text>
+
+  <!-- Legend -->
+  <circle cx="994" cy="74" r="4.5" fill="#1E8A5B"/>
+  <text class="sans" x="1008" y="79" font-size="15" fill="#5E554A">已覆盖检查</text>
+  <circle cx="994" cy="99" r="5.5" fill="none" stroke="#B63232" stroke-width="2.4"/>
+  <text class="sans" x="1008" y="104" font-size="15" fill="#5E554A">漏检的差异</text>
+
+  <!-- Large Combination Grid Box -->
+  <rect x="582" y="138" width="554" height="358" rx="12" fill="#D3CEC4"/>
+
+  <!-- 24 cols x 15 rows dot matrix: x = 605 + c*22 (c=0..23 -> 605..1111), y = 162 + r*22 (r=0..14 -> 162..470) -->
+  <g>
+    <use href="#row24" y="162"/><use href="#row24" y="184"/><use href="#row24" y="206"/>
+    <use href="#row24" y="228"/><use href="#row24" y="250"/><use href="#row24" y="272"/>
+    <use href="#row24" y="294"/><use href="#row24" y="316"/><use href="#row24" y="338"/>
+    <use href="#row24" y="360"/><use href="#row24" y="382"/><use href="#row24" y="404"/>
+    <use href="#row24" y="426"/><use href="#row24" y="448"/><use href="#row24" y="470"/>
+  </g>
+
+  <!-- 4 small green checked clusters on the left -->
+  <!-- Cluster 1: 3x2 (cols 1..3, rows 1..2 -> x=627..671, y=184..206) -->
+  <rect x="615" y="172" width="68" height="46" rx="8" fill="#FDFBF7" stroke="#1E8A5B" stroke-width="2.2"/>
+  <g fill="#1E8A5B">
+    <circle cx="627" cy="184" r="3.8"/><circle cx="649" cy="184" r="3.8"/><circle cx="671" cy="184" r="3.8"/>
+    <circle cx="627" cy="206" r="3.8"/><circle cx="649" cy="206" r="3.8"/><circle cx="671" cy="206" r="3.8"/>
+  </g>
+
+  <!-- Cluster 2: 2x2 (cols 0..1, rows 5..6 -> x=605..627, y=272..294) -->
+  <rect x="593" y="260" width="46" height="46" rx="8" fill="#FDFBF7" stroke="#1E8A5B" stroke-width="2.2"/>
+  <g fill="#1E8A5B">
+    <circle cx="605" cy="272" r="3.8"/><circle cx="627" cy="272" r="3.8"/>
+    <circle cx="605" cy="294" r="3.8"/><circle cx="627" cy="294" r="3.8"/>
+  </g>
+
+  <!-- Cluster 3: 3x1 (cols 2..4, row 9 -> x=649..693, y=360) -->
+  <rect x="637" y="348" width="68" height="24" rx="8" fill="#FDFBF7" stroke="#1E8A5B" stroke-width="2.2"/>
+  <g fill="#1E8A5B">
+    <circle cx="649" cy="360" r="3.8"/><circle cx="671" cy="360" r="3.8"/><circle cx="693" cy="360" r="3.8"/>
+  </g>
+
+  <!-- Cluster 4: 1x3 (col 0, rows 11..13 -> x=605, y=404..448) -->
+  <rect x="593" y="392" width="24" height="68" rx="8" fill="#FDFBF7" stroke="#1E8A5B" stroke-width="2.2"/>
+  <g fill="#1E8A5B">
+    <circle cx="605" cy="404" r="3.8"/><circle cx="605" cy="426" r="3.8"/><circle cx="605" cy="448" r="3.8"/>
+  </g>
+
+  <!-- 26 Missed Differences (Red Hollow Circles matching original spatial distribution) -->
+  <g fill="#D3CEC4" stroke="#B63232" stroke-width="2.6">
+    <!-- Row 0 (y=162) -->
+    <circle cx="1089" cy="162" r="5.8"/>
+    <!-- Row 1 (y=184) -->
+    <circle cx="847" cy="184" r="5.8"/><circle cx="935" cy="184" r="5.8"/><circle cx="1023" cy="184" r="5.8"/>
+    <!-- Row 2 (y=206) -->
+    <circle cx="737" cy="206" r="5.8"/><circle cx="1067" cy="206" r="5.8"/>
+    <!-- Row 4 (y=250) -->
+    <circle cx="891" cy="250" r="5.8"/><circle cx="979" cy="250" r="5.8"/><circle cx="1111" cy="250" r="5.8"/>
+    <!-- Row 5 (y=272) -->
+    <circle cx="803" cy="272" r="5.8"/><circle cx="1045" cy="272" r="5.8"/>
+    <!-- Row 6 (y=294) -->
+    <circle cx="693" cy="294" r="5.8"/>
+    <!-- Row 7 (y=316) -->
+    <circle cx="935" cy="316" r="5.8"/><circle cx="1001" cy="316" r="5.8"/>
+    <!-- Row 8 (y=338) -->
+    <circle cx="847" cy="338" r="5.8"/><circle cx="1089" cy="338" r="5.8"/>
+    <!-- Row 10 (y=382) -->
+    <circle cx="759" cy="382" r="5.8"/><circle cx="957" cy="382" r="5.8"/><circle cx="1023" cy="382" r="5.8"/>
+    <!-- Row 11 (y=404) -->
+    <circle cx="869" cy="404" r="5.8"/>
+    <!-- Row 12 (y=426) -->
+    <circle cx="1067" cy="426" r="5.8"/>
+    <!-- Row 13 (y=448) -->
+    <circle cx="649" cy="448" r="5.8"/><circle cx="803" cy="448" r="5.8"/><circle cx="913" cy="448" r="5.8"/><circle cx="1001" cy="448" r="5.8"/><circle cx="1111" cy="448" r="5.8"/>
+  </g>
+
+  <!-- Bottom spectrum indicator -->
+  <text class="sans" x="586" y="534" font-size="16" fill="#6B655D">简单请求</text>
+  <line x1="688" y1="528" x2="878" y2="528" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text class="sans" x="900" y="534" font-size="16" fill="#6B655D">生产流量组合多种特性</text>
+</svg>

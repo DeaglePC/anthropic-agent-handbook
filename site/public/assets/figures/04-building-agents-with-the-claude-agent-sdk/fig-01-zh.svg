@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .title {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 36px;
+        font-weight: 700;
+        fill: #141413;
+      }
+      .node-title {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 27px;
+        font-weight: 600;
+        fill: #2A2520;
+      }
+      .node-sub {
+        font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+        font-size: 13.5px;
+        font-weight: 500;
+        fill: #4E4841;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer warm canvas -->
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#FDFBF7"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="673.5" rx="12" fill="none" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Top header area subtle band matching original feel -->
+  <text x="600" y="68" text-anchor="middle" class="title">Claude Agent SDK 核心循环</text>
+
+  <!-- Inner card -->
+  <rect x="28" y="106" width="1144" height="541" rx="20" fill="#FFFFFF" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Incoming arrow from left -->
+  <g stroke="#6B655D" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="72" y1="372" x2="191" y2="372"/>
+    <polyline points="181,363 192,372 181,381"/>
+  </g>
+
+  <!-- Node 1: Gather context -->
+  <g>
+    <rect x="198" y="306" width="220" height="132" rx="10" fill="#CBE0F5" stroke="#8EB5DC" stroke-width="1.5"/>
+    <text x="308" y="366" text-anchor="middle" class="node-title">收集上下文</text>
+    <text x="308" y="398" text-anchor="middle" class="node-sub">Gather context</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <g stroke="#6B655D" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="418" y1="372" x2="497" y2="372"/>
+    <polyline points="487,363 498,372 487,381"/>
+  </g>
+
+  <!-- Node 2: Take action -->
+  <g>
+    <rect x="504" y="306" width="220" height="132" rx="10" fill="#C2DD9F" stroke="#8EB368" stroke-width="1.5"/>
+    <text x="614" y="366" text-anchor="middle" class="node-title">采取行动</text>
+    <text x="614" y="398" text-anchor="middle" class="node-sub">Take action</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <g stroke="#6B655D" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="724" y1="372" x2="803" y2="372"/>
+    <polyline points="793,363 804,372 793,381"/>
+  </g>
+
+  <!-- Node 3: Verify work -->
+  <g>
+    <rect x="810" y="306" width="220" height="132" rx="10" fill="#F8C678" stroke="#D59A43" stroke-width="1.5"/>
+    <text x="920" y="366" text-anchor="middle" class="node-title">验证成果</text>
+    <text x="920" y="398" text-anchor="middle" class="node-sub">Verify work</text>
+  </g>
+
+  <!-- Return feedback loop arrow (right segment + midpoint chevron + left segment up to Node 1) -->
+  <g stroke="#6B655D" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- From bottom of Node 3 down and left to midpoint -->
+    <path d="M 920 438 L 920 508 Q 920 518 910 518 L 611 518"/>
+    <polyline points="621,509 610,518 621,527"/>
+
+    <!-- From midpoint left and up to bottom of Node 1 -->
+    <path d="M 594 518 L 318 518 Q 308 518 308 508 L 308 444"/>
+    <polyline points="299,454 308,443 317,454"/>
+  </g>
+</svg>

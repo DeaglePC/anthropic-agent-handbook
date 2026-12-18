@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .title {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 32px;
+        font-weight: 700;
+        fill: #141413;
+      }
+      .col-title {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+        fill: #5E554A;
+      }
+      .step-num {
+        font-family: 'JetBrains Mono', 'SF Mono', Menlo, sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        fill: #4A453F;
+      }
+      .step-text {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        fill: #2E2924;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Canvas Background -->
+  <rect width="1200" height="675" fill="#FDFBF7" rx="12"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="673.5" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="12"/>
+
+  <!-- Main Title -->
+  <text x="600" y="60" text-anchor="middle" class="title">打造高质量评测体系的路线图</text>
+
+  <!-- ==================== Three Phase Columns ==================== -->
+  <!-- Column 1: Evaluation suite development -->
+  <rect x="26" y="102" width="370" height="546" fill="#F5F2EB" stroke="#E5DFD4" stroke-width="1" rx="16"/>
+  <text x="211" y="148" text-anchor="middle" class="col-title">评测套件开发</text>
+
+  <!-- Column 2: Harness development -->
+  <rect x="415" y="102" width="370" height="546" fill="#F5F2EB" stroke="#E5DFD4" stroke-width="1" rx="16"/>
+  <text x="600" y="148" text-anchor="middle" class="col-title">评测框架开发</text>
+
+  <!-- Column 3: Eval maintenance -->
+  <rect x="804" y="102" width="370" height="546" fill="#F5F2EB" stroke="#E5DFD4" stroke-width="1" rx="16"/>
+  <text x="989" y="148" text-anchor="middle" class="col-title">评测持续维护</text>
+
+  <!-- ==================== Column 1 Steps (Mint Sage) ==================== -->
+  <!-- Step 0 -->
+  <rect x="91" y="206" width="240" height="64" fill="#E3F2EC" stroke="#6B655D" stroke-width="1.5" rx="8"/>
+  <text x="112" y="244" class="step-num">0.</text>
+  <text x="138" y="244" class="step-text">尽早启动，立刻动手</text>
+
+  <!-- Arrow 0 -> 1 -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="211" y1="270" x2="211" y2="306"/>
+    <path d="M 204 299 L 211 308 L 218 299"/>
+  </g>
+
+  <!-- Step 1 -->
+  <rect x="91" y="314" width="240" height="64" fill="#E3F2EC" stroke="#6B655D" stroke-width="1.5" rx="8"/>
+  <text x="112" y="352" class="step-num">1.</text>
+  <text x="138" y="352" class="step-text">从手动测试起步</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="211" y1="378" x2="211" y2="414"/>
+    <path d="M 204 407 L 211 416 L 218 407"/>
+  </g>
+
+  <!-- Step 2 -->
+  <rect x="91" y="422" width="240" height="64" fill="#E3F2EC" stroke="#6B655D" stroke-width="1.5" rx="8"/>
+  <text x="112" y="460" class="step-num">2.</text>
+  <text x="138" y="460" class="step-text">编写无歧义的任务</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="211" y1="486" x2="211" y2="522"/>
+    <path d="M 204 515 L 211 524 L 218 515"/>
+  </g>
+
+  <!-- Step 3 -->
+  <rect x="91" y="530" width="240" height="64" fill="#E3F2EC" stroke="#6B655D" stroke-width="1.5" rx="8"/>
+  <text x="112" y="568" class="step-num">3.</text>
+  <text x="138" y="568" class="step-text">覆盖正反两类用例</text>
+
+  <!-- ==================== Connector: Step 3 -> Step 4 ==================== -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 331 562 L 434 562 Q 446 562 446 550 L 446 250 Q 446 238 458 238 L 470 238"/>
+    <path d="M 463 231 L 472 238 L 463 245"/>
+  </g>
+
+  <!-- ==================== Column 2 Steps (Terracotta Peach) ==================== -->
+  <!-- Step 4 -->
+  <rect x="480" y="206" width="240" height="64" fill="#F3C9B7" stroke="#6B655D" stroke-width="1.5" rx="8"/>
+  <text x="501" y="244" class="step-num">4.</text>
+  <text x="527" y="244" class="step-text">构建健壮评测框架</text>
+
+  <!-- Arrow 4 -> 5 -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="600" y1="270" x2="600" y2="306"/>
+    <path d="M 593 299 L 600 308 L 607 299"/>
+  </g>
+
+  <!-- Step 5 -->
+  <rect x="480" y="314" width="240" height="64" fill="#F3C9B7" stroke="#6B655D" stroke-width="1.5" rx="8"/>
+  <text x="501" y="352" class="step-num">5.</text>
+  <text x="527" y="352" class="step-text">审慎设计评分器</text>
+
+  <!-- ==================== Connector: Step 5 -> Step 6 ==================== -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 720 346 L 823 346 Q 835 346 835 334 L 835 250 Q 835 238 847 238 L 859 238"/>
+    <path d="M 852 231 L 861 238 L 852 245"/>
+  </g>
+
+  <!-- ==================== Column 3 Steps (Soft Lavender) ==================== -->
+  <!-- Step 6 -->
+  <rect x="869" y="206" width="240" height="64" fill="#EEECFC" stroke="#6B655D" stroke-width="1.5" rx="8"/>
+  <text x="890" y="244" class="step-num">6.</text>
+  <text x="916" y="244" class="step-text">通读执行轨迹</text>
+
+  <!-- Arrow 6 -> 7 -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="989" y1="270" x2="989" y2="306"/>
+    <path d="M 982 299 L 989 308 L 996 299"/>
+  </g>
+
+  <!-- Step 7 -->
+  <rect x="869" y="314" width="240" height="64" fill="#EEECFC" stroke="#6B655D" stroke-width="1.5" rx="8"/>
+  <text x="890" y="352" class="step-num">7.</text>
+  <text x="916" y="352" class="step-text">监控评测饱和度</text>
+
+  <!-- Arrow 7 -> 8 -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="989" y1="378" x2="989" y2="414"/>
+    <path d="M 982 407 L 989 416 L 996 407"/>
+  </g>
+
+  <!-- Step 8 -->
+  <rect x="869" y="422" width="240" height="64" fill="#EEECFC" stroke="#6B655D" stroke-width="1.5" rx="8"/>
+  <text x="890" y="460" class="step-num">8.</text>
+  <text x="916" y="460" class="step-text">做好长期维护</text>
+</svg>

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 830" width="1280" height="830">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+    <clipPath id="left-card-clip">
+      <rect x="46" y="172" width="604" height="608" rx="10"/>
+    </clipPath>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#D99B26" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="1280" height="830" fill="#FDFBF7" rx="12"/>
+  <rect x="0.5" y="0.5" width="1279" height="829" fill="none" stroke="#EAE5DC" rx="12"/>
+
+  <!-- Main Title -->
+  <text x="640" y="70" text-anchor="middle" class="sans" font-size="38" font-weight="700" fill="#141413">打包附加内容</text>
+
+  <!-- Inner White Panel -->
+  <rect x="26" y="108" width="1228" height="696" rx="16" fill="#FFFFFF" stroke="#EDE8DF" stroke-width="1.2"/>
+
+  <!-- Left Column Label -->
+  <text x="46" y="154" class="mono" font-size="22" font-weight="600" fill="#3288C8">pdf/SKILL.md</text>
+
+  <!-- Left Card: pdf/SKILL.md -->
+  <g clip-path="url(#left-card-clip)">
+    <rect x="46" y="172" width="604" height="154" fill="#B6DBFA"/>
+    <rect x="46" y="326" width="604" height="454" fill="#ECF6FE"/>
+    <line x1="46" y1="326" x2="650" y2="326" stroke="#4A9AD4" stroke-width="1.6"/>
+  </g>
+  <rect x="46" y="172" width="604" height="608" rx="10" fill="none" stroke="#4A9AD4" stroke-width="1.8"/>
+
+  <!-- Left Card: YAML Frontmatter -->
+  <text x="72" y="208" class="sans" font-size="19" font-weight="700" fill="#2374B5">YAML Frontmatter（前置元数据）</text>
+  <text x="72" y="236" class="mono" font-size="13.5" fill="#3B4248">---</text>
+  <text x="72" y="256" class="mono" font-size="13.5" fill="#3B4248">name: pdf</text>
+  <text x="72" y="277" class="sans" font-size="13.5" fill="#3B4248"><tspan class="mono">description:</tspan> 全面的 PDF 工具包，用于提取文本和表格、</text>
+  <text x="72" y="297" class="sans" font-size="13.5" fill="#3B4248">合并/拆分文档以及填写交互式表单。</text>
+  <text x="72" y="316" class="mono" font-size="13.5" fill="#3B4248">---</text>
+
+  <!-- Left Card: Markdown Body -->
+  <text x="72" y="362" class="sans" font-size="19" font-weight="700" fill="#2374B5">Markdown 正文</text>
+  <text x="72" y="392" class="sans" font-size="15" font-weight="700" fill="#2F353B"><tspan class="mono">##</tspan> 概述</text>
+
+  <!-- Highlight Rects behind file references -->
+  <rect x="404" y="432" width="132" height="23" rx="4" fill="#FBE09F"/>
+  <rect x="260" y="462" width="96" height="23" rx="4" fill="#FBE09F"/>
+
+  <text x="72" y="422" class="sans" font-size="14.5" fill="#3B4248">本指南涵盖使用 Python 库和命令行工具完成核心 PDF 处理操作。</text>
+  <text x="72" y="448" class="sans" font-size="14.5" fill="#3B4248">如需高级功能、JavaScript 库与详细示例，请参阅 <tspan class="mono" font-size="14" x="410" fill="#8C5908">./reference.md</tspan><tspan x="538">。</tspan></text>
+  <text x="72" y="478" class="sans" font-size="14.5" fill="#3B4248">如需填写 PDF 表单，请阅读 <tspan class="mono" font-size="14" x="265" fill="#8C5908">./forms.md</tspan><tspan x="361"> 并遵循其中的操作指令。</tspan></text>
+
+  <text x="72" y="544" class="sans" font-size="15" font-weight="700" fill="#2F353B"><tspan class="mono">##</tspan> 快速开始</text>
+
+  <text x="72" y="574" class="mono" font-size="14" fill="#3B4248">```python</text>
+  <text x="72" y="596" class="mono" font-size="14" fill="#3B4248">from pypdf import PdfReader, PdfWriter</text>
+
+  <text x="72" y="628" class="sans" font-size="14" fill="#5A636C"><tspan class="mono">#</tspan> 读取 PDF 文件</text>
+  <text x="72" y="650" class="mono" font-size="14" fill="#3B4248">reader = PdfReader("document.pdf")</text>
+  <text x="72" y="672" class="mono" font-size="14" fill="#3B4248">print(f"Pages: {len(reader.pages)}")</text>
+
+  <text x="72" y="704" class="sans" font-size="14" fill="#5A636C"><tspan class="mono">#</tspan> 提取文本</text>
+  <text x="72" y="726" class="mono" font-size="14" fill="#3B4248">text = ""</text>
+  <text x="72" y="746" class="mono" font-size="14" fill="#3B4248">for page in reader.pages:</text>
+  <text x="72" y="766" class="mono" font-size="14" fill="#3B4248">    text += page.extract_text()  ...</text>
+
+  <!-- Right Column Top Card: pdf/reference.md -->
+  <text x="712" y="154" class="mono" font-size="22" font-weight="600" fill="#D29320">pdf/reference.md</text>
+  <rect x="712" y="172" width="520" height="242" rx="10" fill="#FEF9EE" stroke="#DCA132" stroke-width="1.8"/>
+
+  <text x="738" y="208" class="sans" font-size="15.5" font-weight="700" fill="#2F353B"><tspan class="mono">#</tspan> PDF 处理高级参考</text>
+  <text x="738" y="240" class="sans" font-size="14.5" fill="#4A453F">
+    <tspan x="738" dy="0">本文档包含主技能指令中未涵盖的高级 PDF 处理功能、</tspan>
+    <tspan x="738" dy="24">详细代码示例以及其他扩展库说明。</tspan>
+  </text>
+
+  <text x="738" y="302" class="sans" font-size="15" font-weight="700" fill="#2F353B"><tspan class="mono">##</tspan> <tspan class="mono">pypdfium2</tspan> 库（Apache/BSD 许可证）</text>
+  <text x="738" y="334" class="sans" font-size="14.5" font-weight="700" fill="#4A453F"><tspan class="mono">###</tspan> 概述</text>
+  <text x="738" y="360" class="sans" font-size="14.5" fill="#4A453F">
+    <tspan x="738" dy="0"><tspan class="mono" font-size="14">pypdfium2</tspan> 是 PDFium（Chromium 内置 PDF 库）的</tspan>
+    <tspan x="738" dy="24">Python 绑定，擅长高速渲染 PDF、生成图像，并作为 ...</tspan>
+  </text>
+
+  <!-- Right Column Bottom Card: pdf/forms.md -->
+  <text x="712" y="462" class="mono" font-size="22" font-weight="600" fill="#D29320">pdf/forms.md</text>
+  <rect x="712" y="480" width="520" height="300" rx="10" fill="#FEF9EE" stroke="#DCA132" stroke-width="1.8"/>
+
+  <text x="738" y="512" class="sans" font-size="14.5" fill="#4A453F">
+    <tspan x="738" dy="0">如需填写 PDF 表单，请先检查该 PDF 是否包含可填写字段。</tspan>
+    <tspan x="738" dy="23">在本文件所在目录下运行以下脚本：</tspan>
+    <tspan x="738" dy="23" class="mono" font-size="13.2" fill="#3B4248">`python scripts/check_fillable_fields &lt;file.pdf&gt;`</tspan>
+    <tspan x="738" dy="23">并根据输出结果跳转到“可填写字段”或“不可填写字段”章节，</tspan>
+    <tspan x="738" dy="23">按照对应指令继续执行。</tspan>
+  </text>
+
+  <text x="738" y="642" class="sans" font-size="15" font-weight="700" fill="#2F353B"><tspan class="mono">#</tspan> 可填写字段</text>
+  <text x="738" y="668" class="sans" font-size="14.5" fill="#4A453F">
+    <tspan x="738" dy="0">如果该 PDF 包含可填写的表单字段：</tspan>
+    <tspan x="738" dy="23">- 在本文件所在目录下运行以下脚本：</tspan>
+    <tspan x="738" dy="23" class="mono" font-size="12.5" fill="#3B4248">`python scripts/extract_form_field_info.py &lt;input.pdf&gt;</tspan>
+    <tspan x="738" dy="20" class="mono" font-size="12.5" fill="#3B4248"> &lt;fields.json&gt;`</tspan>
+    <tspan x="738" dy="22" class="mono" font-size="13" fill="#6B655D">...</tspan>
+  </text>
+
+  <!-- Connector Arrow 1: ./reference.md -> pdf/reference.md -->
+  <path d="M 554 443 L 672 443 Q 680 443 680 435 L 680 208 Q 680 200 688 200 L 702 200" fill="none" stroke="#D99B26" stroke-width="2" marker-end="url(#arrow-amber)"/>
+
+  <!-- Connector Arrow 2: ./forms.md -> pdf/forms.md -->
+  <path d="M 308 485 L 308 506 Q 308 514 316 514 L 702 514" fill="none" stroke="#D99B26" stroke-width="2" marker-end="url(#arrow-amber)"/>
+</svg>

@@ -20,7 +20,7 @@
 
 **单轮评测（Single-turn evaluations）**非常直观：一段提示词（Prompt）、一次回复，加上相应的评分逻辑。对于早期的 LLM，单轮、非代理式（non-agentic）评测是主要的评测手段。随着 AI 能力的演进，**多轮评测（Multi-turn evaluations）**变得越来越普遍。
 
-![](https://assets.claude.com/bd42e7b2f3e9bb5218142796d3ede4816588dec0.png?w=2560&q=70&fm=webp&fit=max)
+![单轮评测与 Agent 评测结构对比图](../../assets/figures/21-demystifying-evals-for-ai-agents/fig-01-zh.svg)
 
 > 图注：在简单评测中，Agent 处理一段提示词，Grader 检查输出是否符合预期。而在更复杂的多轮评测中，编码 Agent 会获得工具、任务（本例中是构建一个 MCP 服务器）以及运行环境，随后执行「Agent 循环」（工具调用与推理），并用实现代码更新环境。最后，评分阶段通过单元测试验证该 MCP 服务器是否能正常工作。
 
@@ -37,7 +37,7 @@
 - **Agent 框架（Agent harness）**（又称 **Scaffold**）是让模型能够作为 Agent 行动的系统：它处理输入、编排工具调用并返回结果。当我们评测「一个 Agent」时，我们实际上是在同时评测 Harness **与**模型协同工作的整体表现。例如，[Claude Code](https://claude.com/product/claude-code) 是一个灵活的 Agent harness，而我们正是通过 [Agent SDK](https://platform.claude.com/docs/en/agent-sdk/overview) 调用其核心原语，构建了我们的[长周期 Agent 框架](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)。
 - **评测套件（Evaluation suite）**是一组用于衡量特定能力或行为的 Task 集合。同一套件中的任务通常服务于一个共同的宽泛目标，例如客服评测套件可能会覆盖退款、取消订单和工单升级等场景。
 
-![](https://assets.claude.com/0205b36f9639fc27f2f6566f73cb56b06f59d555.png?w=2560&q=70&fm=webp&fit=max)
+![Agent 评测体系核心组成架构图（评测框架、评测套件、任务、评分器、试验与结果）](../../assets/figures/21-demystifying-evals-for-ai-agents/fig-02-zh.svg)
 
 > 图注：Agent 评测体系的核心组成要素。
 
@@ -211,7 +211,7 @@ tracked_metrics:
 
 [**pass^k**](https://arxiv.org/abs/2406.12045) 衡量的是**全部 k 次** Trial 都成功的概率。随着 k 增大，pass^k 会迅速下降，因为要求在更多次试验中保持完全一致的门槛要高得多。如果你的 Agent 单次试验成功率是 75%，连续跑 3 次全部通过的概率就是 (0.75)³ ≈ 42%。对于直接面向客户、用户期待每次都能稳定发挥的 Agent 来说，这一指标尤为关键。
 
-![](https://assets.claude.com/3ddac5be07a0773922ec9df06afec55922f8194a.png?w=2560&q=70&fm=webp&fit=max)
+![Pass@k 与 Pass^k 随试验次数 k 变化的成功率曲线对比图](../../assets/figures/21-demystifying-evals-for-ai-agents/fig-03-zh.svg)
 
 > 图注：随着试验次数增加，pass@k 与 pass^k 会走向截然相反的方向。在 k=1 时，两者完全相同（都等于单次试验成功率）；到 k=10 时，它们讲述的是完全相反的故事：pass@k 趋近于 100%，而 pass^k 则跌落至 0%。
 
@@ -287,7 +287,7 @@ tracked_metrics:
 
 离产品需求和真实用户最近的人，最有资格定义什么叫成功。以当前模型的能力，产品经理、客户成功经理乃至销售人员都可以借助 Claude Code 提交一个 PR 来贡献评测任务——放手让他们参与吧！甚至更好的是，主动为他们扫清参与障碍。
 
-![](https://assets.claude.com/0db40cc0e14402222a179fc6297b9c8818e97c8a.png?w=2560&q=70&fm=webp&fit=max)
+![打造高质量评测体系的 9 步路线图（套件开发、框架开发与持续维护）](../../assets/figures/21-demystifying-evals-for-ai-agents/fig-04-zh.svg)
 
 > 图注：打造高效评测体系的完整流程。
 
@@ -308,7 +308,7 @@ tracked_metrics:
 
 这些方法分别对应 Agent 开发的不同阶段。自动化评测在上线前和 CI/CD 流程中尤为得力，随每次 Agent 改动和模型升级自动运行，构成质量防线的第一道关卡。上线之后，线上监控随即接棒，负责捕捉分布漂移与未预见的现实故障。当你拥有足够流量时，A/B 测试可用于验证重大改动。用户反馈与人工轨迹审阅则是填补盲区的常态化动作：持续分诊用户反馈，每周抽样阅读轨迹，发现苗头及时深挖。至于系统化人工评估，则留给最需要它的地方——校准 LLM 评分器，或评估那些必须以人类共识为参照基准的主观输出。
 
-![](https://assets.claude.com/b77b8dbb7c2e57f063fbc8a087a853d5809b74b0.png?w=2560&q=70&fm=webp&fit=max)
+![质量保障“瑞士奶酪模型”示意图（自动化评测、人工审阅与线上监控多层防线）](../../assets/figures/21-demystifying-evals-for-ai-agents/fig-05-zh.svg)
 
 > 图注：就像安全工程中的「瑞士奶酪模型」，没有任何单一评测层能拦截所有问题。将多种方法叠加组合后，从某一道防线漏过去的缺陷会被下一道防线及时捕获。
 

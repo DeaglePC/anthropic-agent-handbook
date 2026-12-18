@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1200" height="675" fill="#FDFBF7" rx="12"/>
+  <rect x="0.5" y="0.5" width="1199" height="674" fill="none" stroke="#EAE5DC" rx="12"/>
+
+  <!-- Chart coordinate system:
+       x-axis baseline: y = 528
+       y-axis range: 0% to 6% -> scale = 74px per 1%
+       6% = 84, 5% = 158, 4% = 232, 3% = 306, 2% = 380, 1% = 454, 0% = 528
+       x-axis left: 196, right: 1128
+       vertical dashed divider: x = 662
+  -->
+
+  <!-- Horizontal grid lines -->
+  <g stroke="#EFE6E2" stroke-width="1.3">
+    <line x1="196" y1="84" x2="1128" y2="84"/>
+    <line x1="196" y1="158" x2="1128" y2="158"/>
+    <line x1="196" y1="232" x2="1128" y2="232"/>
+    <line x1="196" y1="306" x2="1128" y2="306"/>
+    <line x1="196" y1="380" x2="1128" y2="380"/>
+    <line x1="196" y1="454" x2="1128" y2="454"/>
+  </g>
+
+  <!-- Y-axis tick labels -->
+  <g class="sans" font-size="16" font-weight="500" fill="#4A453F" text-anchor="end">
+    <text x="184" y="90">6%</text>
+    <text x="184" y="164">5%</text>
+    <text x="184" y="238">4%</text>
+    <text x="184" y="312">3%</text>
+    <text x="184" y="386">2%</text>
+    <text x="184" y="460">1%</text>
+  </g>
+
+  <!-- Y-axis Title (rotated -90 deg) -->
+  <g transform="translate(86, 306) rotate(-90)" text-anchor="middle" class="sans">
+    <text x="0" y="0" font-size="21" font-weight="700" fill="#1F1B16" letter-spacing="1">平均检索失败率（%）</text>
+    <text x="0" y="30" font-size="16.5" font-weight="400" fill="#5E554A">Top-20 召回失败（1 - Recall@20）</text>
+  </g>
+
+  <!-- Vertical dashed divider between groups -->
+  <line x1="662" y1="54" x2="662" y2="626" stroke="#9C958B" stroke-width="1.4" stroke-dasharray="5 5"/>
+
+  <!-- Left Group: Standard Retrieval (3 bars, width=110 each, gap=30) -->
+  <!-- Bar 1: 5.7% -> h = 421.8, top y = 106.2, x = 240..350 (cx = 295) -->
+  <path d="M 240 528 L 240 113.2 Q 240 106.2 247 106.2 L 343 106.2 Q 350 106.2 350 113.2 L 350 528 Z" fill="#BFBEB6"/>
+  <text x="295" y="92" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#1F1B16">5.7%</text>
+
+  <!-- Bar 2: 5.0% -> h = 370.0, top y = 158.0, x = 380..490 (cx = 435) -->
+  <path d="M 380 528 L 380 165 Q 380 158 387 158 L 483 158 Q 490 158 490 165 L 490 528 Z" fill="#E8D7B8"/>
+  <text x="435" y="144" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#1F1B16">5.0%</text>
+
+  <!-- Bar 3: 3.5% -> h = 259.0, top y = 269.0, x = 520..630 (cx = 575) -->
+  <path d="M 520 528 L 520 276 Q 520 269 527 269 L 623 269 Q 630 269 630 276 L 630 528 Z" fill="#CF9472"/>
+  <text x="575" y="255" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#1F1B16">3.5%</text>
+
+  <!-- Right Group: Contextual Retrieval (3 bars, width=110 each, gap=30) -->
+  <!-- Bar 4: 3.7% -> h = 273.8, top y = 254.2, x = 694..804 (cx = 749) -->
+  <path d="M 694 528 L 694 261.2 Q 694 254.2 701 254.2 L 797 254.2 Q 804 254.2 804 261.2 L 804 528 Z" fill="#BFBEB6"/>
+  <text x="749" y="240" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#1F1B16">3.7%</text>
+
+  <!-- Bar 5: 2.9% -> h = 214.6, top y = 313.4, x = 834..944 (cx = 889) -->
+  <path d="M 834 528 L 834 320.4 Q 834 313.4 841 313.4 L 937 313.4 Q 944 313.4 944 320.4 L 944 528 Z" fill="#E8D7B8"/>
+  <text x="889" y="299" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#1F1B16">2.9%</text>
+
+  <!-- Bar 6: 1.9% -> h = 140.6, top y = 387.4, x = 974..1084 (cx = 1029) -->
+  <path d="M 974 528 L 974 394.4 Q 974 387.4 981 387.4 L 1077 387.4 Q 1084 387.4 1084 394.4 L 1084 528 Z" fill="#CF9472"/>
+  <text x="1029" y="373" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#1F1B16">1.9%</text>
+
+  <!-- Axes -->
+  <line x1="196" y1="54" x2="196" y2="528" stroke="#1F1B16" stroke-width="2.2" stroke-linecap="square"/>
+  <line x1="196" y1="528" x2="1128" y2="528" stroke="#1F1B16" stroke-width="2.2" stroke-linecap="square"/>
+
+  <!-- Bar X-axis Labels -->
+  <g class="sans" font-size="15" font-weight="500" fill="#1F1B16" text-anchor="middle">
+    <text x="295" y="556">向量检索</text>
+
+    <text x="435" y="554">向量检索</text>
+    <text x="435" y="575">+ BM25</text>
+
+    <text x="575" y="554">重排 + 向量检索</text>
+    <text x="575" y="575">+ BM25</text>
+
+    <text x="749" y="556">语境向量检索</text>
+
+    <text x="889" y="554">语境向量检索</text>
+    <text x="889" y="575">+ 语境 BM25</text>
+
+    <text x="1029" y="554">重排 + 语境向量</text>
+    <text x="1029" y="575">+ 语境 BM25</text>
+  </g>
+
+  <!-- Group Titles -->
+  <text x="435" y="628" text-anchor="middle" class="sans" font-size="22" font-weight="600" fill="#4A453F">标准检索</text>
+  <text x="889" y="628" text-anchor="middle" class="sans" font-size="22" font-weight="600" fill="#4A453F">语境增强检索</text>
+</svg>

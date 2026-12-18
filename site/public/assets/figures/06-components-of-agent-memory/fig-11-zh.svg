@@ -1,0 +1,418 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 1250" width="1300" height="1250">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1300" height="1250" fill="#EFECE6"/>
+  <rect x="22" y="22" width="1256" height="1206" rx="16" fill="#FDFBF7" stroke="#E5DFD5" stroke-width="1"/>
+
+  <!-- Panel Titles -->
+  <text x="52" y="76" class="sans" font-size="22" font-weight="700" fill="#4A453F">Wiki 收益显著的任务</text>
+  <text x="646" y="76" class="sans" font-size="22" font-weight="700" fill="#4A453F">Wiki 收益有限的任务</text>
+
+  <!-- Column headers -->
+  <text x="200.0" y="118" text-anchor="end" class="sans" font-size="14.5" font-weight="600" fill="#7D766D">评分标准</text>
+  <text x="398.0" y="118" text-anchor="start" class="sans" font-size="14.5" font-weight="600" fill="#7D766D">源文档</text>
+
+  <text x="810.0" y="118" text-anchor="end" class="sans" font-size="14.5" font-weight="600" fill="#7D766D">评分标准</text>
+  <text x="1006.0" y="118" text-anchor="start" class="sans" font-size="14.5" font-weight="600" fill="#7D766D">源文档</text>
+
+  <!-- ================= LEFT PANEL EDGES ================= -->
+  <path d="M 205.0 628.8 C 289.6 628.8, 308.4 639.5, 393.0 639.5" fill="none" stroke="#B8B4AC" stroke-width="1.2" opacity="0.62"/>
+  <path d="M 205.0 658.6 C 289.6 658.6, 308.4 639.5, 393.0 639.5" fill="none" stroke="#B8B4AC" stroke-width="1.2" opacity="0.62"/>
+  <path d="M 205.0 688.4 C 289.6 688.4, 308.4 639.5, 393.0 639.5" fill="none" stroke="#B8B4AC" stroke-width="1.2" opacity="0.62"/>
+  <path d="M 205.0 718.2 C 289.6 718.2, 308.4 639.5, 393.0 639.5" fill="none" stroke="#B8B4AC" stroke-width="1.2" opacity="0.62"/>
+  <path d="M 205.0 748.0 C 289.6 748.0, 308.4 639.5, 393.0 639.5" fill="none" stroke="#B8B4AC" stroke-width="1.2" opacity="0.62"/>
+  <path d="M 205.0 777.8 C 289.6 777.8, 308.4 639.5, 393.0 639.5" fill="none" stroke="#B8B4AC" stroke-width="1.2" opacity="0.62"/>
+  <path d="M 205.0 807.6 C 289.6 807.6, 308.4 737.0, 393.0 737.0" fill="none" stroke="#B8B4AC" stroke-width="1.2" opacity="0.62"/>
+  <path d="M 205.0 837.4 C 289.6 837.4, 308.4 444.5, 393.0 444.5" fill="none" stroke="#B8B4AC" stroke-width="1.2" opacity="0.62"/>
+  <path d="M 205.0 390.4 C 289.6 390.4, 308.4 152.0, 393.0 152.0" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 390.4 C 289.6 390.4, 308.4 249.5, 393.0 249.5" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 390.4 C 289.6 390.4, 308.4 347.0, 393.0 347.0" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 420.2 C 289.6 420.2, 308.4 152.0, 393.0 152.0" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 420.2 C 289.6 420.2, 308.4 249.5, 393.0 249.5" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 450.0 C 289.6 450.0, 308.4 152.0, 393.0 152.0" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 450.0 C 289.6 450.0, 308.4 347.0, 393.0 347.0" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 450.0 C 289.6 450.0, 308.4 639.5, 393.0 639.5" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 479.8 C 289.6 479.8, 308.4 542.0, 393.0 542.0" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 479.8 C 289.6 479.8, 308.4 639.5, 393.0 639.5" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 479.8 C 289.6 479.8, 308.4 834.5, 393.0 834.5" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 509.6 C 289.6 509.6, 308.4 542.0, 393.0 542.0" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 509.6 C 289.6 509.6, 308.4 737.0, 393.0 737.0" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 539.4 C 289.6 539.4, 308.4 152.0, 393.0 152.0" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 539.4 C 289.6 539.4, 308.4 249.5, 393.0 249.5" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 539.4 C 289.6 539.4, 308.4 834.5, 393.0 834.5" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 569.2 C 289.6 569.2, 308.4 542.0, 393.0 542.0" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 569.2 C 289.6 569.2, 308.4 834.5, 393.0 834.5" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 569.2 C 289.6 569.2, 308.4 1029.5, 393.0 1029.5" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 509.6 C 289.6 509.6, 308.4 347.0, 393.0 347.0" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.76"/>
+  <path d="M 205.0 152.0 C 289.6 152.0, 308.4 152.0, 393.0 152.0" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82" stroke-dasharray="5 4"/>
+  <path d="M 205.0 152.0 C 289.6 152.0, 308.4 249.5, 393.0 249.5" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82" stroke-dasharray="5 4"/>
+  <path d="M 205.0 152.0 C 289.6 152.0, 308.4 639.5, 393.0 639.5" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 181.8 C 289.6 181.8, 308.4 639.5, 393.0 639.5" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 181.8 C 289.6 181.8, 308.4 834.5, 393.0 834.5" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 211.6 C 289.6 211.6, 308.4 347.0, 393.0 347.0" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 211.6 C 289.6 211.6, 308.4 639.5, 393.0 639.5" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 241.4 C 289.6 241.4, 308.4 639.5, 393.0 639.5" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 241.4 C 289.6 241.4, 308.4 737.0, 393.0 737.0" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 271.2 C 289.6 271.2, 308.4 542.0, 393.0 542.0" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 271.2 C 289.6 271.2, 308.4 639.5, 393.0 639.5" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 301.0 C 289.6 301.0, 308.4 347.0, 393.0 347.0" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 301.0 C 289.6 301.0, 308.4 639.5, 393.0 639.5" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 330.8 C 289.6 330.8, 308.4 639.5, 393.0 639.5" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 330.8 C 289.6 330.8, 308.4 932.0, 393.0 932.0" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 360.6 C 289.6 360.6, 308.4 347.0, 393.0 347.0" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 360.6 C 289.6 360.6, 308.4 737.0, 393.0 737.0" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <path d="M 205.0 599.0 C 289.6 599.0, 308.4 639.5, 393.0 639.5" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.82"/>
+  <!-- ================= LEFT PANEL NODES & LABELS ================= -->
+  <circle cx="200.0" cy="152.0" r="3.8" fill="#9A343A" stroke="#9A343A" stroke-width="1.6"/>
+  <text x="162.0" y="156.5" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#9A343A">需推演，多文档</text>
+  <text x="190.0" y="156.5" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#9A343A">2</text>
+  <circle cx="200.0" cy="181.8" r="3.8" fill="#9A343A" stroke="#9A343A" stroke-width="1.6"/>
+  <text x="162.0" y="186.3" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#9A343A">需推演，多文档</text>
+  <text x="190.0" y="186.3" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#9A343A">4</text>
+  <circle cx="200.0" cy="211.6" r="3.8" fill="#9A343A" stroke="#9A343A" stroke-width="1.6"/>
+  <text x="162.0" y="216.1" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#9A343A">需推演，多文档</text>
+  <text x="190.0" y="216.1" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#9A343A">5</text>
+  <circle cx="200.0" cy="241.4" r="3.8" fill="#9A343A" stroke="#9A343A" stroke-width="1.6"/>
+  <text x="162.0" y="245.9" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#9A343A">需推演，多文档</text>
+  <text x="190.0" y="245.9" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#9A343A">h1</text>
+  <circle cx="200.0" cy="271.2" r="3.8" fill="#9A343A" stroke="#9A343A" stroke-width="1.6"/>
+  <text x="162.0" y="275.7" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#9A343A">需推演，多文档</text>
+  <text x="190.0" y="275.7" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#9A343A">h3</text>
+  <circle cx="200.0" cy="301.0" r="3.8" fill="#9A343A" stroke="#9A343A" stroke-width="1.6"/>
+  <text x="162.0" y="305.5" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#9A343A">需推演，多文档</text>
+  <text x="190.0" y="305.5" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#9A343A">x0</text>
+  <circle cx="200.0" cy="330.8" r="3.8" fill="#9A343A" stroke="#9A343A" stroke-width="1.6"/>
+  <text x="162.0" y="335.3" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#9A343A">需推演，多文档</text>
+  <text x="190.0" y="335.3" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#9A343A">x3</text>
+  <circle cx="200.0" cy="360.6" r="3.8" fill="#9A343A" stroke="#9A343A" stroke-width="1.6"/>
+  <text x="162.0" y="365.1" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#9A343A">需推演，多文档</text>
+  <text x="190.0" y="365.1" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#9A343A">x4</text>
+  <circle cx="200.0" cy="390.4" r="3.8" fill="#DAA248" stroke="#DAA248" stroke-width="1.6"/>
+  <text x="162.0" y="394.9" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#DAA248">可检索，多文档</text>
+  <text x="190.0" y="394.9" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">0</text>
+  <circle cx="200.0" cy="420.2" r="3.8" fill="#DAA248" stroke="#DAA248" stroke-width="1.6"/>
+  <text x="162.0" y="424.7" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#DAA248">可检索，多文档</text>
+  <text x="190.0" y="424.7" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">1</text>
+  <circle cx="200.0" cy="450.0" r="3.8" fill="#DAA248" stroke="#DAA248" stroke-width="1.6"/>
+  <text x="162.0" y="454.5" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#DAA248">可检索，多文档</text>
+  <text x="190.0" y="454.5" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">3</text>
+  <circle cx="200.0" cy="479.8" r="3.8" fill="#DAA248" stroke="#DAA248" stroke-width="1.6"/>
+  <text x="162.0" y="484.3" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#DAA248">可检索，多文档</text>
+  <text x="190.0" y="484.3" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">h2</text>
+  <circle cx="200.0" cy="509.6" r="3.8" fill="#DAA248" stroke="#DAA248" stroke-width="1.6"/>
+  <text x="162.0" y="514.1" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#DAA248">可检索，多文档</text>
+  <text x="190.0" y="514.1" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">h4</text>
+  <circle cx="200.0" cy="539.4" r="3.8" fill="#DAA248" stroke="#DAA248" stroke-width="1.6"/>
+  <text x="162.0" y="543.9" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#DAA248">可检索，多文档</text>
+  <text x="190.0" y="543.9" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">x1</text>
+  <circle cx="200.0" cy="569.2" r="3.8" fill="#DAA248" stroke="#DAA248" stroke-width="1.6"/>
+  <text x="162.0" y="573.7" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#DAA248">可检索，多文档</text>
+  <text x="190.0" y="573.7" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">x2</text>
+  <circle cx="200.0" cy="599.0" r="3.8" fill="#9A343A" stroke="#9A343A" stroke-width="1.6"/>
+  <text x="162.0" y="603.5" text-anchor="end" class="sans" font-size="13" font-weight="600" fill="#9A343A">需推演，单文档</text>
+  <text x="190.0" y="603.5" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#9A343A">t0</text>
+  <circle cx="200.0" cy="628.8" r="3.8" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.6"/>
+  <text x="162.0" y="633.3" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#7D766D">可检索，单文档</text>
+  <text x="190.0" y="633.3" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">h0</text>
+  <circle cx="200.0" cy="658.6" r="3.8" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.6"/>
+  <text x="162.0" y="663.1" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#7D766D">可检索，单文档</text>
+  <text x="190.0" y="663.1" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">p1</text>
+  <circle cx="200.0" cy="688.4" r="3.8" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.6"/>
+  <text x="162.0" y="692.9" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#7D766D">可检索，单文档</text>
+  <text x="190.0" y="692.9" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">p2</text>
+  <circle cx="200.0" cy="718.2" r="3.8" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.6"/>
+  <text x="162.0" y="722.7" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#7D766D">可检索，单文档</text>
+  <text x="190.0" y="722.7" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">p3</text>
+  <circle cx="200.0" cy="748.0" r="3.8" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.6"/>
+  <text x="162.0" y="752.5" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#7D766D">可检索，单文档</text>
+  <text x="190.0" y="752.5" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">p4</text>
+  <circle cx="200.0" cy="777.8" r="3.8" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.6"/>
+  <text x="162.0" y="782.3" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#7D766D">可检索，单文档</text>
+  <text x="190.0" y="782.3" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">p5</text>
+  <circle cx="200.0" cy="807.6" r="3.8" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.6"/>
+  <text x="162.0" y="812.1" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#7D766D">可检索，单文档</text>
+  <text x="190.0" y="812.1" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">p6</text>
+  <circle cx="200.0" cy="837.4" r="3.8" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.6"/>
+  <text x="162.0" y="841.9" text-anchor="end" class="sans" font-size="13" font-weight="500" fill="#7D766D">可检索，单文档</text>
+  <text x="190.0" y="841.9" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#5E554A">t1</text>
+  <circle cx="398.0" cy="152.0" r="3.8" fill="#6B655D"/>
+  <text x="408.0" y="156.5" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">FY2022 10-K 年报 (5)</text>
+  <circle cx="398.0" cy="249.5" r="3.8" fill="#6B655D"/>
+  <text x="408.0" y="254.0" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">FY2023 10-K 年报 (4)</text>
+  <circle cx="398.0" cy="347.0" r="3.8" fill="#6B655D"/>
+  <text x="408.0" y="351.5" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">2024 年度委托书 (DEF 14A) (6)</text>
+  <circle cx="398.0" cy="444.5" r="3.8" fill="#6B655D"/>
+  <text x="408.0" y="449.0" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Q1 2024 10-Q 季报 (1)</text>
+  <circle cx="398.0" cy="542.0" r="3.8" fill="#6B655D"/>
+  <text x="408.0" y="546.5" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">并购公告 (8-K) (4)</text>
+  <circle cx="398.0" cy="639.5" r="3.8" fill="#6B655D"/>
+  <text x="408.0" y="644.0" class="sans" font-size="13.5" font-weight="700" fill="#1F1B16">并购委托书 (DEFM14A) (16)</text>
+  <circle cx="398.0" cy="737.0" r="3.8" fill="#6B655D"/>
+  <text x="408.0" y="741.5" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">修订协议 (8-K) (4)</text>
+  <circle cx="398.0" cy="834.5" r="3.8" fill="#6B655D"/>
+  <text x="408.0" y="839.0" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">交割公告 (8-K) (4)</text>
+  <circle cx="398.0" cy="932.0" r="3.8" fill="#6B655D"/>
+  <text x="408.0" y="930.0" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">数据服务商摘录<tspan x="408.0" dy="17">（合成 CSV）(1)</tspan></text>
+  <circle cx="398.0" cy="1029.5" r="3.8" fill="#6B655D"/>
+  <text x="408.0" y="1034.0" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">分析师快评（合成）(1)</text>
+  <!-- ================= RIGHT PANEL EDGES ================= -->
+  <path d="M 815.0 245.9 C 898.7 245.9, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 261.6 C 898.7 261.6, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 277.2 C 898.7 277.2, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 292.9 C 898.7 292.9, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 308.5 C 898.7 308.5, 917.3 200.6, 1001.0 200.6" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 324.1 C 898.7 324.1, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 339.8 C 898.7 339.8, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 355.5 C 898.7 355.5, 917.3 249.2, 1001.0 249.2" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 371.1 C 898.7 371.1, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 386.8 C 898.7 386.8, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 402.4 C 898.7 402.4, 917.3 200.6, 1001.0 200.6" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 418.1 C 898.7 418.1, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 433.7 C 898.7 433.7, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 449.4 C 898.7 449.4, 917.3 297.8, 1001.0 297.8" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 465.0 C 898.7 465.0, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 480.7 C 898.7 480.7, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 496.3 C 898.7 496.3, 917.3 346.4, 1001.0 346.4" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 511.9 C 898.7 511.9, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 527.6 C 898.7 527.6, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 543.2 C 898.7 543.2, 917.3 395.0, 1001.0 395.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 558.9 C 898.7 558.9, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 574.5 C 898.7 574.5, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 590.2 C 898.7 590.2, 917.3 200.6, 1001.0 200.6" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 605.9 C 898.7 605.9, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 621.5 C 898.7 621.5, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 637.2 C 898.7 637.2, 917.3 443.6, 1001.0 443.6" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 652.8 C 898.7 652.8, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 668.5 C 898.7 668.5, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 684.1 C 898.7 684.1, 917.3 297.8, 1001.0 297.8" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 699.8 C 898.7 699.8, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 715.4 C 898.7 715.4, 917.3 249.2, 1001.0 249.2" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 731.1 C 898.7 731.1, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 746.7 C 898.7 746.7, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 762.4 C 898.7 762.4, 917.3 395.0, 1001.0 395.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 778.0 C 898.7 778.0, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 793.6 C 898.7 793.6, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 809.3 C 898.7 809.3, 917.3 443.6, 1001.0 443.6" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 825.0 C 898.7 825.0, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 840.6 C 898.7 840.6, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 856.2 C 898.7 856.2, 917.3 346.4, 1001.0 346.4" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 871.9 C 898.7 871.9, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 887.6 C 898.7 887.6, 917.3 200.6, 1001.0 200.6" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 903.2 C 898.7 903.2, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 918.9 C 898.7 918.9, 917.3 297.8, 1001.0 297.8" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 934.5 C 898.7 934.5, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 950.1 C 898.7 950.1, 917.3 395.0, 1001.0 395.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55" stroke-dasharray="5 4"/>
+  <path d="M 815.0 965.8 C 898.7 965.8, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55" stroke-dasharray="5 4"/>
+  <path d="M 815.0 981.5 C 898.7 981.5, 917.3 443.6, 1001.0 443.6" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 997.1 C 898.7 997.1, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 1012.8 C 898.7 1012.8, 917.3 492.2, 1001.0 492.2" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 1028.4 C 898.7 1028.4, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#B8B4AC" stroke-width="1.1" opacity="0.55"/>
+  <path d="M 815.0 214.6 C 898.7 214.6, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.78"/>
+  <path d="M 815.0 214.6 C 898.7 214.6, 917.3 297.8, 1001.0 297.8" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.78"/>
+  <path d="M 815.0 230.2 C 898.7 230.2, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.78"/>
+  <path d="M 815.0 230.2 C 898.7 230.2, 917.3 492.2, 1001.0 492.2" fill="none" stroke="#DAA248" stroke-width="1.45" opacity="0.78"/>
+  <path d="M 815.0 152.0 C 898.7 152.0, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.85"/>
+  <path d="M 815.0 152.0 C 898.7 152.0, 917.3 200.6, 1001.0 200.6" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.85"/>
+  <path d="M 815.0 152.0 C 898.7 152.0, 917.3 249.2, 1001.0 249.2" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.85"/>
+  <path d="M 815.0 167.7 C 898.7 167.7, 917.3 152.0, 1001.0 152.0" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.85"/>
+  <path d="M 815.0 167.7 C 898.7 167.7, 917.3 346.4, 1001.0 346.4" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.85"/>
+  <path d="M 815.0 183.3 C 898.7 183.3, 917.3 249.2, 1001.0 249.2" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.85"/>
+  <path d="M 815.0 183.3 C 898.7 183.3, 917.3 540.8, 1001.0 540.8" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.85"/>
+  <path d="M 815.0 198.9 C 898.7 198.9, 917.3 200.6, 1001.0 200.6" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.85"/>
+  <path d="M 815.0 198.9 C 898.7 198.9, 917.3 346.4, 1001.0 346.4" fill="none" stroke="#9A343A" stroke-width="1.65" opacity="0.85"/>
+  <!-- ================= RIGHT PANEL NODES & LABELS ================= -->
+  <circle cx="810.0" cy="152.0" r="3.4" fill="#9A343A" stroke="#9A343A" stroke-width="1.4"/>
+  <text x="750.0" y="156.0" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#9A343A">需推演，多文档</text>
+  <text x="801.0" y="156.0" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9A343A">C-001</text>
+  <circle cx="810.0" cy="167.7" r="3.4" fill="#9A343A" stroke="#9A343A" stroke-width="1.4"/>
+  <text x="750.0" y="171.7" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#9A343A">需推演，多文档</text>
+  <text x="801.0" y="171.7" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9A343A">C-002</text>
+  <circle cx="810.0" cy="183.3" r="3.4" fill="#9A343A" stroke="#9A343A" stroke-width="1.4"/>
+  <text x="750.0" y="187.3" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#9A343A">需推演，多文档</text>
+  <text x="801.0" y="187.3" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9A343A">C-033</text>
+  <circle cx="810.0" cy="198.9" r="3.4" fill="#9A343A" stroke="#9A343A" stroke-width="1.4"/>
+  <text x="750.0" y="202.9" text-anchor="end" class="sans" font-size="12.5" font-weight="600" fill="#9A343A">需推演，多文档</text>
+  <text x="801.0" y="202.9" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9A343A">C-036</text>
+  <circle cx="810.0" cy="214.6" r="3.4" fill="#DAA248" stroke="#DAA248" stroke-width="1.4"/>
+  <text x="750.0" y="218.6" text-anchor="end" class="sans" font-size="12.5" font-weight="500" fill="#DAA248">可检索，多文档</text>
+  <text x="801.0" y="218.6" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-011</text>
+  <circle cx="810.0" cy="230.2" r="3.4" fill="#DAA248" stroke="#DAA248" stroke-width="1.4"/>
+  <text x="750.0" y="234.2" text-anchor="end" class="sans" font-size="12.5" font-weight="500" fill="#DAA248">可检索，多文档</text>
+  <text x="801.0" y="234.2" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-024</text>
+  <circle cx="810.0" cy="245.9" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="249.9" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-003</text>
+  <circle cx="810.0" cy="261.6" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="265.6" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-004</text>
+  <circle cx="810.0" cy="277.2" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="281.2" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-005</text>
+  <circle cx="810.0" cy="292.9" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="296.9" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-006</text>
+  <circle cx="810.0" cy="308.5" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="312.5" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-007</text>
+  <circle cx="810.0" cy="324.1" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="328.1" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-008</text>
+  <circle cx="810.0" cy="339.8" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="343.8" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-009</text>
+  <circle cx="810.0" cy="355.5" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="359.5" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-010</text>
+  <circle cx="810.0" cy="371.1" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="375.1" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-012</text>
+  <circle cx="810.0" cy="386.8" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="390.8" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-013</text>
+  <circle cx="810.0" cy="402.4" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="406.4" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-014</text>
+  <circle cx="810.0" cy="418.1" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="422.1" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-015</text>
+  <circle cx="810.0" cy="433.7" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="437.7" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-016</text>
+  <circle cx="810.0" cy="449.4" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="453.4" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-017</text>
+  <circle cx="810.0" cy="465.0" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="469.0" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-018</text>
+  <circle cx="810.0" cy="480.7" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="484.7" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-019</text>
+  <circle cx="810.0" cy="496.3" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="500.3" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-020</text>
+  <circle cx="810.0" cy="511.9" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="516.0" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-021</text>
+  <circle cx="810.0" cy="527.6" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="531.6" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-022</text>
+  <circle cx="810.0" cy="543.2" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="547.2" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-023</text>
+  <circle cx="810.0" cy="558.9" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="562.9" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-025</text>
+  <circle cx="810.0" cy="574.5" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="578.5" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-026</text>
+  <circle cx="810.0" cy="590.2" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="594.2" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-027</text>
+  <circle cx="810.0" cy="605.9" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="609.9" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-028</text>
+  <circle cx="810.0" cy="621.5" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="625.5" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-029</text>
+  <circle cx="810.0" cy="637.2" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="641.2" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-030</text>
+  <circle cx="810.0" cy="652.8" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="656.8" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-031</text>
+  <circle cx="810.0" cy="668.5" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="672.5" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-032</text>
+  <circle cx="810.0" cy="684.1" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="688.1" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-034</text>
+  <circle cx="810.0" cy="699.8" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="703.8" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-035</text>
+  <circle cx="810.0" cy="715.4" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="719.4" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-037</text>
+  <circle cx="810.0" cy="731.1" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="735.1" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-038</text>
+  <circle cx="810.0" cy="746.7" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="750.7" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-039</text>
+  <circle cx="810.0" cy="762.4" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="766.4" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-040</text>
+  <circle cx="810.0" cy="778.0" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="782.0" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-041</text>
+  <circle cx="810.0" cy="793.6" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="797.6" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-042</text>
+  <circle cx="810.0" cy="809.3" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="813.3" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-043</text>
+  <circle cx="810.0" cy="825.0" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="829.0" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-044</text>
+  <circle cx="810.0" cy="840.6" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="844.6" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-045</text>
+  <circle cx="810.0" cy="856.2" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="860.2" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-046</text>
+  <circle cx="810.0" cy="871.9" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="875.9" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-047</text>
+  <circle cx="810.0" cy="887.6" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="891.6" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-048</text>
+  <circle cx="810.0" cy="903.2" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="907.2" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-049</text>
+  <circle cx="810.0" cy="918.9" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="922.9" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-050</text>
+  <circle cx="810.0" cy="934.5" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="938.5" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-051</text>
+  <circle cx="810.0" cy="950.1" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="954.1" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-052</text>
+  <circle cx="810.0" cy="965.8" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="969.8" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-053</text>
+  <circle cx="810.0" cy="981.5" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="985.5" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-054</text>
+  <circle cx="810.0" cy="997.1" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="1001.1" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-055</text>
+  <circle cx="810.0" cy="1012.8" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="1016.8" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-056</text>
+  <circle cx="810.0" cy="1028.4" r="3.4" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.4"/>
+  <text x="801.0" y="1032.4" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="#6B655D">C-057</text>
+  <circle cx="1006.0" cy="152.0" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="156.5" class="sans" font-size="13.5" font-weight="700" fill="#1F1B16">交易概览备忘录 (37)</text>
+  <circle cx="1006.0" cy="200.6" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="205.1" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Pinnacle 许可协议 (6)</text>
+  <circle cx="1006.0" cy="249.2" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="253.7" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Apex 主服务协议 (MSA) (4)</text>
+  <circle cx="1006.0" cy="297.8" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="302.3" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Meridian 数据处理协议 (DPA) (4)</text>
+  <circle cx="1006.0" cy="346.4" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="350.9" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Terranode 信息安全协议 (ISA) (4)</text>
+  <circle cx="1006.0" cy="395.0" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="399.5" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Novabridge 合作协议 (3)</text>
+  <circle cx="1006.0" cy="443.6" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="448.1" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Orion 订阅续约协议 (3)</text>
+  <circle cx="1006.0" cy="492.2" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="496.7" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">First Continental 信贷协议 (2)</text>
+  <circle cx="1006.0" cy="540.8" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="545.3" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Webb 雇佣协议 (1)</text>
+  <circle cx="1006.0" cy="589.4" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="593.9" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Apex 分销协议</text>
+  <circle cx="1006.0" cy="638.0" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="642.5" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">交易摘要备忘录</text>
+  <circle cx="1006.0" cy="686.6" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="691.1" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Great Lakes 信贷协议</text>
+  <circle cx="1006.0" cy="735.2" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="739.7" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Meridian 许可协议</text>
+  <circle cx="1006.0" cy="783.8" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="788.3" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Novabridge 供应协议</text>
+  <circle cx="1006.0" cy="832.4" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="836.9" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Pinnacle 电商协议</text>
+  <circle cx="1006.0" cy="881.0" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="885.5" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Ridgeline 10-K 摘录</text>
+  <circle cx="1006.0" cy="929.6" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="934.1" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Solara 递延薪酬计划</text>
+  <circle cx="1006.0" cy="978.2" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="982.7" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Terraverde 租赁协议</text>
+  <circle cx="1006.0" cy="1026.8" r="3.6" fill="#6B655D"/>
+  <text x="1016.0" y="1031.3" class="sans" font-size="13.5" font-weight="500" fill="#5E554A">Wellstone 制造协议</text>
+
+  <!-- ================= LEGEND BOX ================= -->
+  <rect x="218" y="1090" width="864" height="62" rx="10" fill="#FDFBF7" stroke="#6B655D" stroke-width="1.5"/>
+
+  <!-- Item 1 -->
+  <line x1="242" y1="1113" x2="274" y2="1113" stroke="#B8B4AC" stroke-width="2.8"/>
+  <text x="284" y="1116" class="sans" font-size="14" fill="#5E554A">文本搜索即可找到，</text>
+  <text x="284" y="1136" class="sans" font-size="14" fill="#5E554A">单文档</text>
+
+  <!-- Item 2 -->
+  <line x1="450" y1="1113" x2="482" y2="1113" stroke="#DAA248" stroke-width="3"/>
+  <text x="492" y="1116" class="sans" font-size="14" fill="#5E554A">文本搜索即可找到，</text>
+  <text x="492" y="1136" class="sans" font-size="14" fill="#5E554A">多文档</text>
+
+  <!-- Item 3 -->
+  <line x1="658" y1="1113" x2="690" y2="1113" stroke="#9A343A" stroke-width="3"/>
+  <text x="700" y="1116" class="sans" font-size="14" fill="#5E554A">需要综合研判</text>
+  <text x="700" y="1136" class="sans" font-size="14" fill="#5E554A">或算术计算</text>
+
+  <!-- Vertical separator -->
+  <line x1="836" y1="1100" x2="836" y2="1142" stroke="#D4CFC5" stroke-width="1.2"/>
+
+  <!-- Item 4 -->
+  <line x1="858" y1="1113" x2="892" y2="1113" stroke="#6B655D" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="902" y="1116" class="sans" font-size="14" fill="#5E554A">虚线：任一关联文档</text>
+  <text x="902" y="1136" class="sans" font-size="14" fill="#5E554A">即可满足该标准</text>
+
+  <!-- Footnotes -->
+  <text x="52" y="1182" class="sans" font-size="13.5" fill="#7D766D">分类标签由模型标注：请关注整体分布形态，而非单条连线。</text>
+  <text x="52" y="1204" class="sans" font-size="13.5" fill="#7D766D">文档后的数字表示连入数量；仅「交易概览备忘录」一份文档即可满足 57 条标准中的 31 条。</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500">
+  <defs>
+    <style>
+      text {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      }
+    </style>
+    <marker id="arrow-end" viewBox="0 0 14 14" refX="10" refY="7" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 3 2 L 10 7 L 3 12" fill="none" stroke="#8A847C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+    </marker>
+  </defs>
+
+  <!-- Warm white canvas -->
+  <rect x="0.5" y="0.5" width="1199" height="499" rx="12" fill="#FDFBF7" stroke="#EAE5DC" stroke-width="1"/>
+
+  <!-- Arrows (all solid) -->
+  <!-- In -> LLM Calls -->
+  <path d="M 304 198 Q 336 164 374 164" fill="none" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+  <line x1="304" y1="250" x2="374" y2="250" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+  <path d="M 304 302 Q 336 336 374 336" fill="none" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- LLM Calls -> Aggregator -->
+  <path d="M 552 164 Q 590 164 622 198" fill="none" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+  <line x1="552" y1="250" x2="622" y2="250" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+  <path d="M 552 336 Q 590 336 622 302" fill="none" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Aggregator -> Out -->
+  <line x1="802" y1="250" x2="874" y2="250" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Nodes -->
+  <!-- In -->
+  <rect x="212" y="220" width="78" height="60" rx="30" fill="#FBF0EB" stroke="#E2A48E" stroke-width="1.6"/>
+  <text x="251" y="250" text-anchor="middle" dominant-baseline="central" font-size="21" font-weight="600" fill="#B84F32">输入</text>
+
+  <!-- LLM Call 1 -->
+  <rect x="388" y="136" width="150" height="56" rx="4" fill="#EDF5E8" stroke="#B3CF9F" stroke-width="1.6"/>
+  <text x="463" y="164" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="600" fill="#4B7B32">大模型调用 1</text>
+
+  <!-- LLM Call 2 -->
+  <rect x="388" y="222" width="150" height="56" rx="4" fill="#EDF5E8" stroke="#B3CF9F" stroke-width="1.6"/>
+  <text x="463" y="250" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="600" fill="#4B7B32">大模型调用 2</text>
+
+  <!-- LLM Call 3 -->
+  <rect x="388" y="308" width="150" height="56" rx="4" fill="#EDF5E8" stroke="#B3CF9F" stroke-width="1.6"/>
+  <text x="463" y="336" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="600" fill="#4B7B32">大模型调用 3</text>
+
+  <!-- Aggregator -->
+  <rect x="638" y="222" width="150" height="56" rx="4" fill="#F2F0FA" stroke="#BBB2DA" stroke-width="1.6"/>
+  <text x="713" y="250" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="600" fill="#595092">聚合器</text>
+
+  <!-- Out -->
+  <rect x="888" y="220" width="82" height="60" rx="30" fill="#FBF0EB" stroke="#E2A48E" stroke-width="1.6"/>
+  <text x="929" y="250" text-anchor="middle" dominant-baseline="central" font-size="21" font-weight="600" fill="#B84F32">输出</text>
+</svg>

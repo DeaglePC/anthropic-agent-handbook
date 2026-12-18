@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Full warm-white canvas -->
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#FDFBF7" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Main Title -->
+  <text x="600" y="68" text-anchor="middle" class="sans" font-size="32" font-weight="700" fill="#1F1B16">攻击示例：借道白名单域名的数据外泄</text>
+
+  <!-- Inner White Card -->
+  <rect x="28" y="108" width="1144" height="538" rx="16" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+
+  <!-- ==================== Row 1: The attack ==================== -->
+  <text x="112" y="254" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#4A453F">攻击路径</text>
+
+  <!-- Dashed VM Container 1 -->
+  <rect x="184" y="160" width="654" height="146" rx="12" fill="none" stroke="#8C867C" stroke-width="2" stroke-dasharray="9 6"/>
+  <text x="204" y="193" text-anchor="start" class="sans" font-size="17" font-weight="600" fill="#4A453F">Cowork 虚拟机</text>
+
+  <!-- Malicious file (red) -->
+  <rect x="204" y="212" width="206" height="72" rx="10" fill="#FCEFEF" stroke="#CC5555" stroke-width="2"/>
+  <text x="307" y="243" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#C44848">恶意文件</text>
+  <text x="307" y="268" text-anchor="middle" class="sans" font-size="15" font-weight="400" fill="#C44848">含攻击者密钥</text>
+
+  <!-- Arrow 1 -->
+  <line x1="418" y1="248" x2="444" y2="248" stroke="#6B655D" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 437 240 L 445 248 L 437 256" fill="none" stroke="#6B655D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Claude injection -->
+  <rect x="454" y="212" width="146" height="72" rx="10" fill="#ECE8E0" stroke="#7A746B" stroke-width="2"/>
+  <text x="527" y="243" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#3F3A34">Claude</text>
+  <text x="527" y="268" text-anchor="middle" class="sans" font-size="15" font-weight="400" fill="#5E554A">遭提示词注入</text>
+
+  <!-- Arrow 2 -->
+  <line x1="608" y1="248" x2="634" y2="248" stroke="#6B655D" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 627 240 L 635 248 L 627 256" fill="none" stroke="#6B655D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Egress proxy -->
+  <rect x="644" y="212" width="150" height="72" rx="10" fill="#ECE8E0" stroke="#7A746B" stroke-width="2"/>
+  <text x="719" y="243" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#3F3A34">出站代理</text>
+  <text x="719" y="268" text-anchor="middle" class="sans" font-size="15" font-weight="400" fill="#5E554A">域名校验 ✓</text>
+
+  <!-- Red exfiltration arrow crossing VM boundary -->
+  <line x1="802" y1="248" x2="880" y2="248" stroke="#CC5555" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 872 240 L 881 248 L 872 256" fill="none" stroke="#CC5555" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- External endpoint (red) -->
+  <rect x="892" y="212" width="240" height="72" rx="10" fill="#FCEFEF" stroke="#CC5555" stroke-width="2"/>
+  <text x="1012" y="243" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#C44848">api.anthropic.com</text>
+  <text x="1012" y="268" text-anchor="middle" class="sans" font-size="15" font-weight="400" fill="#C44848">攻击者账号</text>
+
+  <!-- ==================== Row 2: The fix ==================== -->
+  <text x="112" y="446" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#4A453F">修复方案</text>
+
+  <!-- Dashed VM Container 2 (taller for blocked token) -->
+  <rect x="184" y="352" width="654" height="252" rx="12" fill="none" stroke="#8C867C" stroke-width="2" stroke-dasharray="9 6"/>
+  <text x="204" y="385" text-anchor="start" class="sans" font-size="17" font-weight="600" fill="#4A453F">Cowork 虚拟机</text>
+
+  <!-- Malicious file (red) -->
+  <rect x="204" y="404" width="206" height="72" rx="10" fill="#FCEFEF" stroke="#CC5555" stroke-width="2"/>
+  <text x="307" y="435" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#C44848">恶意文件</text>
+  <text x="307" y="460" text-anchor="middle" class="sans" font-size="15" font-weight="400" fill="#C44848">含攻击者密钥</text>
+
+  <!-- Arrow 1 -->
+  <line x1="418" y1="440" x2="444" y2="440" stroke="#6B655D" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 437 432 L 445 440 L 437 448" fill="none" stroke="#6B655D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Claude injection -->
+  <rect x="454" y="404" width="146" height="72" rx="10" fill="#ECE8E0" stroke="#7A746B" stroke-width="2"/>
+  <text x="527" y="435" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#3F3A34">Claude</text>
+  <text x="527" y="460" text-anchor="middle" class="sans" font-size="15" font-weight="400" fill="#5E554A">遭提示词注入</text>
+
+  <!-- Arrow 2 -->
+  <line x1="608" y1="440" x2="634" y2="440" stroke="#6B655D" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 627 432 L 635 440 L 627 448" fill="none" stroke="#6B655D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- MITM proxy (green) -->
+  <rect x="644" y="404" width="150" height="72" rx="10" fill="#EEF6EC" stroke="#5A8B4B" stroke-width="2"/>
+  <text x="719" y="435" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#3C6F2E">MITM 代理</text>
+  <text x="719" y="460" text-anchor="middle" class="sans" font-size="15" font-weight="400" fill="#3C6F2E">校验会话令牌</text>
+
+  <!-- Downward red rejection arrow -->
+  <line x1="719" y1="484" x2="719" y2="526" stroke="#CC5555" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 711 519 L 719 527 L 727 519" fill="none" stroke="#CC5555" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="732" y="510" text-anchor="start" class="sans" font-size="14" font-weight="500" fill="#5E554A">攻击者密钥</text>
+
+  <!-- Blocked X Box -->
+  <rect x="697" y="536" width="44" height="44" rx="9" fill="#FCEFEF" stroke="#CC5555" stroke-width="2"/>
+  <path d="M 712 551 L 726 565 M 726 551 L 712 565" fill="none" stroke="#C44848" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Neutral arrow crossing VM boundary -->
+  <line x1="802" y1="440" x2="880" y2="440" stroke="#6B655D" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 872 432 L 881 440 L 872 448" fill="none" stroke="#6B655D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- External endpoint (neutral / never reached) -->
+  <rect x="892" y="404" width="240" height="72" rx="10" fill="#ECE8E0" stroke="#7A746B" stroke-width="2"/>
+  <text x="1012" y="435" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#3F3A34">api.anthropic.com</text>
+  <text x="1012" y="460" text-anchor="middle" class="sans" font-size="15" font-weight="400" fill="#5E554A">无法触达</text>
+</svg>

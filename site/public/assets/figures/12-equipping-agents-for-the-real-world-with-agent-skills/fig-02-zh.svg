@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+    <clipPath id="card-clip">
+      <rect x="224" y="166" width="832" height="512" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="1280" height="720" fill="#FDFBF7" rx="12"/>
+  <rect x="0.5" y="0.5" width="1279" height="719" fill="none" stroke="#EAE5DC" rx="12"/>
+
+  <!-- Main Title -->
+  <text x="640" y="70" text-anchor="middle" class="sans" font-size="38" font-weight="700" fill="#141413">一个简单的 <tspan class="mono" font-size="36">SKILL.md</tspan> 文件</text>
+
+  <!-- Inner White Panel -->
+  <rect x="26" y="108" width="1228" height="586" rx="16" fill="#FFFFFF" stroke="#EDE8DF" stroke-width="1.2"/>
+
+  <!-- File Path Header -->
+  <text x="224" y="152" class="mono" font-size="22" font-weight="600" fill="#3288C8">pdf/SKILL.md</text>
+
+  <!-- Main Document Card -->
+  <g clip-path="url(#card-clip)">
+    <!-- Top Section: YAML Frontmatter -->
+    <rect x="224" y="166" width="832" height="162" fill="#B6DBFA"/>
+    <!-- Bottom Section: Markdown Body -->
+    <rect x="224" y="328" width="832" height="350" fill="#ECF6FE"/>
+    <!-- Divider Line -->
+    <line x1="224" y1="328" x2="1056" y2="328" stroke="#4A9AD4" stroke-width="1.6"/>
+  </g>
+  <!-- Card Outer Border -->
+  <rect x="224" y="166" width="832" height="512" rx="10" fill="none" stroke="#4A9AD4" stroke-width="1.8"/>
+
+  <!-- YAML Frontmatter Content -->
+  <text x="252" y="208" class="sans" font-size="20" font-weight="700" fill="#2374B5">YAML Frontmatter（前置元数据）</text>
+  <text x="252" y="238" class="mono" font-size="14.5" fill="#3B4248">---</text>
+  <text x="252" y="260" class="mono" font-size="14.5" fill="#3B4248">name: pdf</text>
+  <text x="252" y="282" class="sans" font-size="14.5" fill="#3B4248"><tspan class="mono">description:</tspan> 全面的 PDF 工具包，用于提取文本和表格、</text>
+  <text x="252" y="303" class="sans" font-size="14.5" fill="#3B4248">合并/拆分文档以及填写交互式表单。</text>
+  <text x="252" y="322" class="mono" font-size="14.5" fill="#3B4248">---</text>
+
+  <!-- Markdown Section Content -->
+  <text x="252" y="370" class="sans" font-size="20" font-weight="700" fill="#2374B5">Markdown 正文</text>
+
+  <text x="252" y="402" class="sans" font-size="15.5" font-weight="700" fill="#2F353B"><tspan class="mono">##</tspan> 概述</text>
+
+  <text x="252" y="434" class="sans" font-size="15" fill="#3B4248">
+    <tspan x="252" dy="0">本指南涵盖使用 Python 库和命令行工具完成核心 PDF 处理操作。</tspan>
+    <tspan x="252" dy="24">如需高级功能、JavaScript 库与详细示例，请参阅 <tspan class="mono" font-size="14.5">./reference.md</tspan>。</tspan>
+    <tspan x="252" dy="24">如需填写 PDF 表单，请阅读 <tspan class="mono" font-size="14.5">./forms.md</tspan> 并遵循其中的操作指令。</tspan>
+  </text>
+
+  <text x="252" y="510" class="sans" font-size="15.5" font-weight="700" fill="#2F353B"><tspan class="mono">##</tspan> 快速开始</text>
+
+  <text x="252" y="538" class="mono" font-size="14.5" fill="#3B4248">```python</text>
+  <text x="252" y="560" class="mono" font-size="14.5" fill="#3B4248">from pypdf import PdfReader, PdfWriter</text>
+
+  <text x="252" y="592" class="sans" font-size="14.5" fill="#5A636C"><tspan class="mono">#</tspan> 读取 PDF 文件</text>
+  <text x="252" y="614" class="mono" font-size="14.5" fill="#3B4248">reader = PdfReader("document.pdf")</text>
+  <text x="252" y="636" class="mono" font-size="14.5" fill="#3B4248">print(f"Pages: {len(reader.pages)}")</text>
+  <text x="252" y="658" class="mono" font-size="14.5" fill="#5A636C">...</text>
+</svg>

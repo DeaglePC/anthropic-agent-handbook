@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 770" width="1280" height="770">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+    <pattern id="hatch-blue" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#CFE3F8"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#2573D6" stroke-width="3.2"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1280" height="770" fill="#FDFBF7" rx="14"/>
+  <rect x="1" y="1" width="1278" height="768" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="13"/>
+
+  <!-- ==================== LEFT PANEL ==================== -->
+  <text x="400" y="64" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#3F3A34">Sonnet 4.6 在 CL-Bench 上的表现</text>
+
+  <!-- Left Y-axis label -->
+  <text x="46" y="360" text-anchor="middle" class="sans" font-size="15.5" font-weight="500" fill="#4A453F" transform="rotate(-90 46 360)">数据库任务平均奖励</text>
+
+  <!-- Left Horizontal Gridlines -->
+  <g stroke="#E6E1D7" stroke-width="1">
+    <line x1="122" y1="110" x2="682" y2="110"/>
+    <line x1="122" y1="210" x2="682" y2="210"/>
+    <line x1="122" y1="310" x2="682" y2="310"/>
+    <line x1="122" y1="410" x2="682" y2="410"/>
+    <line x1="122" y1="510" x2="682" y2="510"/>
+  </g>
+  <!-- Left Axes & Ticks -->
+  <g stroke="#5C5750" stroke-width="1.5">
+    <line x1="122" y1="110" x2="122" y2="610"/>
+    <line x1="122" y1="610" x2="682" y2="610"/>
+    <line x1="115" y1="110" x2="122" y2="110"/>
+    <line x1="115" y1="210" x2="122" y2="210"/>
+    <line x1="115" y1="310" x2="122" y2="310"/>
+    <line x1="115" y1="410" x2="122" y2="410"/>
+    <line x1="115" y1="510" x2="122" y2="510"/>
+    <line x1="115" y1="610" x2="122" y2="610"/>
+  </g>
+  <g class="sans" font-size="14" fill="#5E554A" text-anchor="end">
+    <text x="106" y="115">1.0</text>
+    <text x="106" y="215">0.8</text>
+    <text x="106" y="315">0.6</text>
+    <text x="106" y="415">0.4</text>
+    <text x="106" y="515">0.2</text>
+    <text x="106" y="615">0.0</text>
+  </g>
+
+  <!-- Reference lines -->
+  <!-- Opus 5 with memory: 0.828 -> y = 196 -->
+  <line x1="122" y1="196" x2="682" y2="196" stroke="#EA6A38" stroke-width="2"/>
+  <text x="134" y="186" class="sans" font-size="14.5" font-weight="500" fill="#4A453F">Opus 5（启用记忆）：0.828（16 次运行）</text>
+
+  <!-- Opus 4.7 with memory: 0.700 -> y = 260 -->
+  <line x1="122" y1="260" x2="682" y2="260" stroke="#E89B0C" stroke-width="2"/>
+  <text x="134" y="250" class="sans" font-size="14.5" font-weight="500" fill="#4A453F">Opus 4.7（启用记忆）：0.700（3 次运行）</text>
+
+  <!-- Left Bars (cx = 216, 384, 552; w = 68) -->
+  <!-- Bar 1: Sonnet 4.6 baseline = 0.330 -> y=445 -->
+  <path d="M 182 610 L 182 449 Q 182 445 186 445 L 246 445 Q 250 445 250 449 L 250 610 Z" fill="url(#hatch-blue)"/>
+  <g stroke="#3F3A34" stroke-width="1.8" stroke-linecap="round">
+    <line x1="216" y1="435" x2="216" y2="455"/>
+    <line x1="208" y1="435" x2="224" y2="435"/>
+    <line x1="208" y1="455" x2="224" y2="455"/>
+  </g>
+  <text x="232" y="434" class="sans" font-size="12.5" font-weight="500" fill="#3F3A34">0.330（3 次运行）</text>
+
+  <!-- Bar 2: Sonnet 4.6 with memory = 0.364 -> y=428 -->
+  <path d="M 350 610 L 350 432 Q 350 428 354 428 L 414 428 Q 418 428 418 432 L 418 610 Z" fill="#2573D6"/>
+  <g stroke="#3F3A34" stroke-width="1.8" stroke-linecap="round">
+    <line x1="384" y1="418" x2="384" y2="438"/>
+    <line x1="376" y1="418" x2="392" y2="418"/>
+    <line x1="376" y1="438" x2="392" y2="438"/>
+  </g>
+  <text x="400" y="417" class="sans" font-size="12.5" font-weight="500" fill="#3F3A34">0.364（3 次运行）</text>
+
+  <!-- Bar 3: Sonnet 4.6 with memory + refined instruction = 0.641 -> y=289.5 -->
+  <path d="M 518 610 L 518 293.5 Q 518 289.5 522 289.5 L 582 289.5 Q 586 289.5 586 293.5 L 586 610 Z" fill="#1D56A8"/>
+  <g stroke="#3F3A34" stroke-width="1.8" stroke-linecap="round">
+    <line x1="552" y1="219.5" x2="552" y2="359.5"/>
+    <line x1="544" y1="219.5" x2="560" y2="219.5"/>
+    <line x1="544" y1="359.5" x2="560" y2="359.5"/>
+  </g>
+  <text x="566" y="282" class="sans" font-size="12.5" font-weight="500" fill="#3F3A34">0.641（3 次运行）</text>
+
+  <!-- Left X-axis labels -->
+  <g class="sans" font-size="14" font-weight="500" fill="#4A453F" text-anchor="middle">
+    <text x="216" y="638">Sonnet 4.6</text>
+    <text x="216" y="658">无记忆基线</text>
+
+    <text x="384" y="638">Sonnet 4.6</text>
+    <text x="384" y="658">启用记忆</text>
+
+    <text x="552" y="638">Sonnet 4.6</text>
+    <text x="552" y="658">启用记忆 +</text>
+    <text x="552" y="678">精细指令引导</text>
+  </g>
+
+
+  <!-- ==================== RIGHT PANEL ==================== -->
+  <text x="1032" y="64" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#3F3A34">要求 Claude「只记录失败经验」后的 CL-Bench 表现</text>
+
+  <!-- Right Y-axis label -->
+  <text x="760" y="360" text-anchor="middle" class="sans" font-size="15.5" font-weight="500" fill="#4A453F" transform="rotate(-90 760 360)">记忆增益变化量</text>
+
+  <!-- Right Gridlines -->
+  <g stroke="#E6E1D7" stroke-width="1">
+    <line x1="842" y1="276.7" x2="1226" y2="276.7"/>
+    <line x1="842" y1="443.3" x2="1226" y2="443.3"/>
+    <line x1="842" y1="610" x2="1226" y2="610"/>
+  </g>
+  <!-- Right Axes (0.0 baseline at TOP) -->
+  <g stroke="#5C5750" stroke-width="1.5">
+    <line x1="842" y1="110" x2="842" y2="610"/>
+    <line x1="842" y1="110" x2="1226" y2="110"/>
+    <line x1="835" y1="110" x2="842" y2="110"/>
+    <line x1="835" y1="276.7" x2="842" y2="276.7"/>
+    <line x1="835" y1="443.3" x2="842" y2="443.3"/>
+    <line x1="835" y1="610" x2="842" y2="610"/>
+  </g>
+  <g class="sans" font-size="14" fill="#5E554A" text-anchor="end">
+    <text x="826" y="115">0.0</text>
+    <text x="826" y="281.7">−0.1</text>
+    <text x="826" y="448.3">−0.2</text>
+    <text x="826" y="615">−0.3</text>
+  </g>
+
+  <!-- Right Downward Bars (cx = 922, 1044, 1166; w = 74) -->
+  <!-- Opus 5: -0.234 -> bottom y = 500 -->
+  <path d="M 885 110 L 885 496 Q 885 500 889 500 L 955 500 Q 959 500 959 496 L 959 110 Z" fill="#EA6A38"/>
+  <g stroke="#3F3A34" stroke-width="1.8" stroke-linecap="round">
+    <line x1="922" y1="460" x2="922" y2="540"/>
+    <line x1="914" y1="460" x2="930" y2="460"/>
+    <line x1="914" y1="540" x2="930" y2="540"/>
+  </g>
+  <text x="922" y="563" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#3F3A34">−0.234（3 次运行）</text>
+
+  <!-- Opus 4.7: -0.150 -> bottom y = 360 -->
+  <path d="M 1007 110 L 1007 356 Q 1007 360 1011 360 L 1077 360 Q 1081 360 1081 356 L 1081 110 Z" fill="#E89B0C"/>
+  <g stroke="#3F3A34" stroke-width="1.8" stroke-linecap="round">
+    <line x1="1044" y1="300" x2="1044" y2="420"/>
+    <line x1="1036" y1="300" x2="1052" y2="300"/>
+    <line x1="1036" y1="420" x2="1052" y2="420"/>
+  </g>
+  <text x="1044" y="443" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#3F3A34">−0.150（3 次运行）</text>
+
+  <!-- Sonnet 4.6: -0.020 -> bottom y = 143.3 -->
+  <path d="M 1129 110 L 1129 139.3 Q 1129 143.3 1133 143.3 L 1199 143.3 Q 1203 143.3 1203 139.3 L 1203 110 Z" fill="#2573D6"/>
+  <text x="1166" y="167" text-anchor="middle" class="sans" font-size="13.5" font-weight="500" fill="#3F3A34">−0.020（1 次运行）</text>
+
+  <!-- Right X-axis labels -->
+  <g class="sans" font-size="14" font-weight="500" fill="#4A453F" text-anchor="middle">
+    <text x="922" y="638">Opus 5</text>
+    <text x="1044" y="638">Opus 4.7</text>
+    <text x="1166" y="638">Sonnet 4.6</text>
+  </g>
+
+  <!-- Bottom footnote -->
+  <text x="58" y="728" class="sans" font-size="14.5" fill="#5E554A">误差线：左图为多次运行的标准差，右图为标准误。</text>
+</svg>

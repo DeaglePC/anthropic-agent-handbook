@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0" y="0" width="1200" height="820" fill="#FDFBF7" rx="12"/>
+  <rect x="1" y="1" width="1198" height="818" fill="none" stroke="#EAE5DC" stroke-width="2" rx="12"/>
+
+  <!-- Outermost Loop: Memory loop (HIGHLIGHTED) -->
+  <rect x="48" y="42" width="1104" height="654" rx="16" fill="#FAF9F5" stroke="#4A4640" stroke-width="2.3"/>
+  <!-- Middle Loop: Outer loop (faded) -->
+  <rect x="68" y="62" width="374" height="614" rx="14" fill="#FAF9F5" stroke="#C8C3B9" stroke-width="1.6"/>
+  <!-- Innermost Loop: Inner loop (faded) -->
+  <rect x="88" y="82" width="196" height="574" rx="12" fill="#FAF9F5" stroke="#C8C3B9" stroke-width="1.6"/>
+
+  <!-- ================= INNER LOOP (FADED) ================= -->
+  <text x="108" y="124" class="sans" font-size="17" fill="#9E9990">内循环</text>
+  <text x="108" y="156" class="sans" font-size="16" fill="#9E9990">
+    <tspan x="108" dy="0">这次修改是否</tspan>
+    <tspan x="108" dy="22">消除了差异？</tspan>
+  </text>
+
+  <!-- Faded Edit the Rust -->
+  <rect x="108" y="218" width="136" height="60" rx="9" fill="#FAF9F5" stroke="#C8C3B9" stroke-width="1.5"/>
+  <text x="176" y="254" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#9E9990">修改 Rust 代码</text>
+
+  <!-- Faded arrow down -->
+  <path d="M 248 248 L 254 248 Q 260 248 260 256 L 260 358" fill="none" stroke="#C8C3B9" stroke-width="1.6"/>
+  <path d="M 252 350 L 260 360 L 268 350" fill="none" stroke="#C8C3B9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Faded Local checks -->
+  <rect x="156" y="368" width="114" height="76" rx="9" fill="#EFECE4" stroke="#D1CCC2" stroke-width="1.5"/>
+  <text x="213" y="401" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#9E9990">本地</text>
+  <text x="213" y="424" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#9E9990">检查</text>
+
+  <!-- Faded arrow up -->
+  <path d="M 152 406 L 132 406 Q 124 406 124 396 L 124 286" fill="none" stroke="#C8C3B9" stroke-width="1.6"/>
+  <path d="M 116 294 L 124 284 L 132 294" fill="none" stroke="#C8C3B9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ================= OUTER LOOP (FADED) ================= -->
+  <text x="302" y="124" class="sans" font-size="17" fill="#9E9990">外循环</text>
+  <text x="302" y="156" class="sans" font-size="16" fill="#9E9990">
+    <tspan x="302" dy="0">差异在线上生产</tspan>
+    <tspan x="302" dy="22">环境是否已消失？</tspan>
+  </text>
+
+  <!-- Faded arrow down to Live traffic -->
+  <path d="M 290 248 L 372 248 Q 382 248 382 258 L 382 358" fill="none" stroke="#C8C3B9" stroke-width="1.8"/>
+  <path d="M 374 350 L 382 360 L 390 350" fill="none" stroke="#C8C3B9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="332" y="368" width="98" height="76" rx="9" fill="#EFECE4" stroke="#D1CCC2" stroke-width="1.5"/>
+  <text x="381" y="401" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#9E9990">生产</text>
+  <text x="381" y="424" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#9E9990">流量</text>
+
+  <!-- Faded arrow back left -->
+  <line x1="328" y1="406" x2="294" y2="406" stroke="#C8C3B9" stroke-width="1.8"/>
+  <path d="M 302 398 L 292 406 L 302 414" fill="none" stroke="#C8C3B9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ================= MEMORY LOOP (HIGHLIGHTED) ================= -->
+  <text x="468" y="124" class="sans" font-size="18.5" fill="#6B655D">记忆循环</text>
+  <text x="468" y="164" class="sans" font-size="24" font-weight="700" fill="#1F1B16">为什么这类错误反复发生？</text>
+
+  <!-- Top arrow: Outer loop -> Engineer's correction -->
+  <path d="M 448 248 L 994 248 Q 1004 248 1004 258 L 1004 334" fill="none" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 996 326 L 1004 336 L 1012 326" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="468" y="234" class="sans" font-size="17" fill="#6B655D">同类错误反复出现</text>
+
+  <!-- Right Box 1: Engineer's correction -->
+  <rect x="880" y="346" width="244" height="122" rx="11" fill="#FDFBF7" stroke="#5E5A54" stroke-width="1.8"/>
+  <text x="1002" y="389" text-anchor="middle" class="sans" font-size="19.5" font-weight="700" fill="#1F1B16">工程师纠偏</text>
+  <text x="1002" y="420" text-anchor="middle" class="sans" font-size="16.5" fill="#2E2A25">
+    <tspan x="1002" dy="0">「这是你自己编的吗？」</tspan>
+  </text>
+
+  <!-- Down arrow: Engineer's correction -> A test -->
+  <line x1="1002" y1="472" x2="1002" y2="498" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 994 490 L 1002 500 L 1010 490" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right Box 2: A test -->
+  <rect x="880" y="508" width="244" height="74" rx="10" fill="#E8E4DA" stroke="#8C877E" stroke-width="1.6"/>
+  <text x="1002" y="539" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#1F1B16">新增自动化测试</text>
+  <text x="1002" y="566" text-anchor="middle" class="sans" font-size="15.5" fill="#3D3832">双版本漂移时自动报错</text>
+
+  <!-- Right Box 3: Each day -->
+  <rect x="880" y="610" width="244" height="68" rx="10" fill="#EEECFA" stroke="#7A68C4" stroke-width="2"/>
+  <text x="1002" y="639" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#1F1B16">每日定时扫描</text>
+  <text x="1002" y="664" text-anchor="middle" class="sans" font-size="15.5" fill="#2E2A25">审阅新合入的变更</text>
+
+  <!-- Branching arrows from left of Engineer's correction to Middle Boxes -->
+  <!-- Straight left to One list of rules -->
+  <line x1="876" y1="406" x2="842" y2="406" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 850 398 L 840 406 L 850 414" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Branch down then left to Another agent -->
+  <path d="M 862 406 L 862 535 Q 862 545 852 545 L 842 545" fill="none" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 850 537 L 840 545 L 850 553" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Middle Box 1: One list of rules -->
+  <rect x="614" y="368" width="220" height="76" rx="10" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.6"/>
+  <text x="724" y="399" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#1F1B16">统一规则清单</text>
+  <text x="724" y="426" text-anchor="middle" class="sans" font-size="15.5" fill="#3D3832">或写入 <tspan class="mono" font-size="14.5">CLAUDE.md</tspan></text>
+
+  <!-- Middle Box 2: Another agent -->
+  <rect x="614" y="508" width="220" height="74" rx="10" fill="#EEECFA" stroke="#7A68C4" stroke-width="2"/>
+  <text x="724" y="539" text-anchor="middle" class="sans" font-size="18.5" font-weight="700" fill="#1F1B16">另一名 Agent</text>
+  <text x="724" y="566" text-anchor="middle" class="sans" font-size="15.5" fill="#2E2A25">全局排查所有 Rust 代码</text>
+
+  <!-- Arrow: One list of rules -> Outer loop -->
+  <line x1="610" y1="406" x2="454" y2="406" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 462 398 L 452 406 L 462 414" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="468" y="374" class="sans" font-size="16" fill="#6B655D">每位新 Agent</text>
+  <text x="468" y="395" class="sans" font-size="16" fill="#6B655D">启动必读</text>
+
+  <!-- Arrow: Another agent -> Outer loop -->
+  <line x1="610" y1="545" x2="454" y2="545" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 462 537 L 452 545 L 462 553" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="468" y="513" class="sans" font-size="16" fill="#6B655D">同类错误，</text>
+  <text x="468" y="534" class="sans" font-size="16" fill="#6B655D">共揪出七处</text>
+
+  <!-- Dashed Arrow: Each day -> Outer loop -->
+  <line x1="874" y1="644" x2="454" y2="644" stroke="#6E6A63" stroke-width="1.8" stroke-dasharray="6 5"/>
+  <path d="M 462 636 L 452 644 L 462 652" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="468" y="630" class="sans" font-size="16" fill="#6B655D">标出 Rust 侧可能需要同步镜像的改动</text>
+
+  <!-- ================= BOTTOM TIMELINE ================= -->
+  <text x="186" y="726" text-anchor="middle" class="sans" font-size="16" fill="#9E9990">不到 1 秒</text>
+  <text x="186" y="747" text-anchor="middle" class="sans" font-size="16" fill="#9E9990">完成比对</text>
+  <text x="364" y="742" text-anchor="middle" class="sans" font-size="16.5" fill="#9E9990">数小时或数天</text>
+  <text x="796" y="742" text-anchor="middle" class="sans" font-size="19.5" font-weight="700" fill="#1F1B16">随评审纠偏持续沉淀</text>
+
+  <line x1="48" y1="766" x2="1146" y2="766" stroke="#C8C3B9" stroke-width="1.8"/>
+  <path d="M 1138 758 L 1148 766 L 1138 774" fill="none" stroke="#C8C3B9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

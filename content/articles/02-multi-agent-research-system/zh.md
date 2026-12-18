@@ -32,7 +32,7 @@ Claude 现已具备 [Research 研究能力](https://www.anthropic.com/news/resea
 
 我们的 Research 系统采用「编排器-工作者（Orchestrator-Worker）」多 Agent 架构：由一个主控 Agent 统筹全局流程，并将具体探索任务委派给多个并行运作的专业化 Subagent。
 
-![多 Agent 研究系统架构示意图](https://assets.claude.com/1198befc0b33726c45692ac40f764022f4de1bf2.png?w=2560&q=70&fm=webp&fit=max)
+![高级研究系统（Advanced Research）顶层架构图：Claude.ai 对话界面与多 Agent 研究系统编排器及子 Agent 协作示意](../../assets/figures/02-multi-agent-research-system/fig-01-zh.svg)
 
 > 图注：多 Agent 架构运行示意图：用户查询流经主控 Agent，由其创建多个专业化 Subagent 并行搜索不同维度的信息。
 
@@ -40,7 +40,7 @@ Claude 现已具备 [Research 研究能力](https://www.anthropic.com/news/resea
 
 传统的检索增强生成（RAG）采用的是静态检索——一次性召回与输入查询最相似的若干文本块，再基于这些片段生成回复。相比之下，我们的架构采用多步动态搜索：在探索过程中按需发现相关信息、根据新线索灵活调整策略，并对结果深入分析，从而输出高质量的回答。
 
-![多 Agent Research 系统完整工作流程图](https://assets.claude.com/3bde53c9578d74f6e05c3e515e20b910c5a8c20a.png?w=2560&q=70&fm=webp&fit=max)
+![多 Agent 研究系统完整工作流程时序图：涵盖主研究 Agent、并行子 Agent、外部记忆与引用标注 Agent 交互流程](../../assets/figures/02-multi-agent-research-system/fig-02-zh.svg)
 
 > 图注：展示多 Agent Research 系统完整工作流程的过程图。当用户提交查询后，系统创建一个 LeadResearcher（主研究 Agent），进入迭代式研究循环。LeadResearcher 首先思考整体研究思路，并将计划存入外部 Memory 以持久化上下文——因为一旦 Context Window 超过 200,000 Token 就会发生截断，保留研究计划至关重要。随后，它创建若干专业化 Subagent（图中示意为两个，实际数量不限）并赋予明确的研究任务。每个 Subagent 独立执行网页搜索，利用交错思考（Interleaved Thinking）评估工具返回结果，并将发现汇报给 LeadResearcher。LeadResearcher 综合这些结果，判断是否需要进一步调研——若需要，则继续创建新的 Subagent 或微调策略。当收集到足够信息后，系统退出研究循环，将全部研究发现移交给 CitationAgent（引用标注 Agent），由其通读参考文档与研究报告，精准定位每一处引用的落点，确保所有论断均妥善注明出处。最终，附带完整引用的研究报告返回给用户。
 
@@ -89,7 +89,7 @@ Claude 现已具备 [Research 研究能力](https://www.anthropic.com/news/resea
 
 尽管挑战重重，多 Agent 系统在开放式研究任务上的价值已得到充分印证。许多用户反馈，Claude 帮他们发掘了此前未曾留意的新商业机会、理清了复杂的医疗决策方案、攻克了棘手的技术难题，并通过挖出凭一己之力根本找不到的数据关联，直接省下了数天工作量。只要辅以严谨的工程实践、充分的测试评估、注重细节的提示词与工具设计、稳健的运维体系，以及深度理解当前 Agent 能力边界的研究、产品与工程团队的紧密协作，多 Agent 研究系统完全能够在生产规模下稳定可靠地运行。我们已经亲眼见证，这类系统正在重塑人们解决复杂问题的方式。
 
-![Clio 嵌入分布图，展示当前用户使用 Research 功能最常见的使用场景](https://assets.claude.com/ba255d00e4c7be101b2fe98a9c709e97d71eebee.png?w=2560&q=70&fm=webp&fit=max)
+![Clio 嵌入聚类分布图：展示用户使用 Claude Research 功能的 20 类真实高频使用场景](../../assets/figures/02-multi-agent-research-system/fig-03-zh.svg)
 
 > 图注：一张展示当前用户使用 Research 功能高频场景的 Clio 嵌入分布图。排名前五的应用类别分别为：跨专业领域开发软件系统（10%）、编写与优化专业及技术内容（8%）、制定业务增长与创收策略（8%）、辅助学术研究与教学材料开发（7%），以及调研与核实人物、地点或组织相关信息（5%）。
 
@@ -103,7 +103,7 @@ Claude 现已具备 [Research 研究能力](https://www.anthropic.com/news/resea
 
 **让 Subagent 直接将产物写入文件系统，避免「传话游戏（Game of Telephone）」失真。** 对于特定类型的输出，允许 Subagent 绕过主控编排器直接交付产物，能够同时提升信息保真度与系统性能。与其强迫 Subagent 把所有内容一股脑塞回主控 Agent 转述，不如搭建一套产物存储系统（Artifact System），让专业化 Subagent 独立持久化自己的工作成果。Subagent 只需调用工具将成品存入外部系统，再把轻量级引用传回给编排器即可。这既消除了多级转手带来的信息损耗，又省去了在对话历史中反复拷贝大段内容的巨额 Token 开销。该模式对代码、长篇报告或数据可视化等结构化产物尤其有效——在这些场景下，Subagent 依托专属提示词直接产出的成品，质量远胜于再经由通用编排器转译过滤的结果。
 
-![想了解更多？](https://assets.claude.com/8b0f0bce6a240841d9ef3d13ecdf711cb929c5da.svg)
+![延伸阅读插画](../../assets/figures/02-multi-agent-research-system/fig-04-en.svg)
 
 ### 想了解更多？
 

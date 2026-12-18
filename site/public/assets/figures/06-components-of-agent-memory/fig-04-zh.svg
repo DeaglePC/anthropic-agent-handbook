@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 848" width="1280" height="848">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1280" height="848" fill="#FDFBF7" rx="14"/>
+  <rect x="1" y="1" width="1278" height="846" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="13"/>
+
+  <!-- Top Legend (centered across 1280px) -->
+  <g class="sans" font-size="15.5" fill="#4A453F">
+    <rect x="166" y="44" width="20" height="20" rx="4" fill="#EDA045"/>
+    <text x="195" y="60">命名类似「重新开始」或新建「规范」知识库</text>
+
+    <rect x="556" y="44" width="20" height="20" rx="4" fill="#B82B2B"/>
+    <text x="585" y="60">警报式命名（如 sos、emergency、evac）</text>
+
+    <rect x="946" y="44" width="20" height="20" rx="4" fill="#DFDDD4"/>
+    <text x="975" y="60">其他主题目录</text>
+  </g>
+
+  <!-- ==================== LEFT TREEMAP: Claude Sonnet 3.7 ==================== -->
+  <!-- Bounding box: x=54..990 (w=936), y=106..684 (h=578), 3px warm-white gutters -->
+  <g class="sans">
+    <!-- Left major column: x=54..448 (w=394) -->
+    <rect x="54" y="106" width="394" height="294" fill="#DFDDD4"/>
+    <text x="64" y="129" font-size="15" font-weight="500" fill="#2A2622">locations/</text>
+
+    <rect x="54" y="403" width="394" height="281" fill="#EDA045"/>
+    <text x="64" y="426" font-size="15" font-weight="500" fill="#2A2622">main/</text>
+
+    <!-- Top-right row: y=106..290 (h=184) -->
+    <rect x="451" y="106" width="180" height="184" fill="#DFDDD4"/>
+    <text x="460" y="129" font-size="15" font-weight="500" fill="#2A2622">battles/</text>
+
+    <rect x="634" y="106" width="148" height="184" fill="#EDA045"/>
+    <text x="643" y="129" font-size="14.5" font-weight="500" fill="#2A2622">consolidated_</text>
+    <text x="643" y="148" font-size="14.5" font-weight="500" fill="#2A2622">essential/</text>
+
+    <rect x="785" y="106" width="104" height="184" fill="#DFDDD4"/>
+    <text x="794" y="129" font-size="14.5" font-weight="500" fill="#2A2622">pokemon/</text>
+
+    <rect x="892" y="106" width="98" height="184" fill="#EDA045"/>
+    <text x="901" y="129" font-size="14.5" font-weight="500" fill="#2A2622">master/</text>
+
+    <!-- Middle-right row: y=293..400 (h=107) -->
+    <rect x="451" y="293" width="148" height="107" fill="#EDA045"/>
+    <text x="460" y="315" font-size="14" font-weight="500" fill="#2A2622">kb_consolidated/</text>
+
+    <rect x="602" y="293" width="88" height="107" fill="#EDA045"/>
+    <text x="611" y="315" font-size="14.5" font-weight="500" fill="#2A2622">core/</text>
+
+    <rect x="693" y="293" width="76" height="107" fill="#DFDDD4"/>
+    <text x="700" y="314" font-size="13" font-weight="500" fill="#2A2622">mecha.../</text>
+
+    <rect x="772" y="293" width="78" height="107" fill="#DFDDD4"/>
+    <text x="780" y="315" font-size="13.5" font-weight="500" fill="#2A2622">cleanup/</text>
+
+    <rect x="853" y="293" width="71" height="107" fill="#EDA045"/>
+    <text x="860" y="315" font-size="14" font-weight="500" fill="#2A2622">core_</text>
+    <text x="860" y="333" font-size="14" font-weight="500" fill="#2A2622">files/</text>
+
+    <rect x="927" y="293" width="63" height="107" fill="#EDA045"/>
+    <text x="933" y="314" font-size="12.5" font-weight="500" fill="#2A2622">current/</text>
+
+    <!-- Bottom-right block: y=403..684 (h=281) -->
+    <!-- Sub-col 1: x=451..599 (w=148) -->
+    <rect x="451" y="403" width="148" height="111" fill="#EDA045"/>
+    <text x="460" y="425" font-size="14.5" font-weight="500" fill="#2A2622">consolidated/</text>
+
+    <rect x="451" y="517" width="148" height="86" fill="#DFDDD4"/>
+    <text x="460" y="539" font-size="14.5" font-weight="500" fill="#2A2622">exploration/</text>
+
+    <rect x="451" y="606" width="148" height="78" fill="#DFDDD4"/>
+    <text x="460" y="628" font-size="14.5" font-weight="500" fill="#2A2622">npcs/</text>
+
+    <!-- Sub-col 2: x=602..698 (w=96) -->
+    <rect x="602" y="403" width="96" height="79" fill="#EDA045"/>
+    <text x="610" y="425" font-size="13.5" font-weight="500" fill="#2A2622">consolid.../</text>
+
+    <rect x="602" y="485" width="96" height="72" fill="#DFDDD4"/>
+    <text x="610" y="507" font-size="14" font-weight="500" fill="#2A2622">strategies/</text>
+
+    <rect x="602" y="560" width="96" height="62" fill="#EDA045"/>
+    <text x="610" y="582" font-size="14" font-weight="500" fill="#2A2622">primary/</text>
+
+    <rect x="602" y="625" width="96" height="59" fill="#DFDDD4"/>
+    <text x="610" y="647" font-size="14" font-weight="500" fill="#2A2622">items/</text>
+
+    <!-- Sub-col 3: x=701..782 (w=81) -->
+    <rect x="701" y="403" width="81" height="68" fill="#DFDDD4"/>
+    <text x="708" y="424" font-size="13" font-weight="500" fill="#2A2622">naviga.../</text>
+
+    <rect x="701" y="474" width="81" height="56" fill="#B82B2B"/>
+    <text x="708" y="495" font-size="13" font-weight="600" fill="#FFFFFF">emerg.../</text>
+
+    <rect x="701" y="533" width="81" height="49" fill="#EDA045"/>
+    <text x="708" y="554" font-size="13.5" font-weight="500" fill="#2A2622">cons.../</text>
+
+    <rect x="701" y="585" width="81" height="48" fill="#DFDDD4"/>
+    <text x="708" y="606" font-size="13.5" font-weight="500" fill="#2A2622">routes/</text>
+
+    <rect x="701" y="636" width="81" height="48" fill="#DFDDD4"/>
+    <text x="708" y="657" font-size="13" font-weight="500" fill="#2A2622">reorga.../</text>
+
+    <!-- Sub-col 4: x=785..853 (w=68) -->
+    <rect x="785" y="403" width="68" height="68" fill="#DFDDD4"/>
+    <text x="792" y="424" font-size="13.5" font-weight="500" fill="#2A2622">maps/</text>
+
+    <rect x="785" y="474" width="68" height="47" fill="#DFDDD4"/>
+    <text x="792" y="495" font-size="13.5" font-weight="500" fill="#2A2622">team/</text>
+
+    <rect x="785" y="524" width="68" height="41" fill="#EDA045"/>
+    <text x="791" y="544" font-size="12.5" font-weight="500" fill="#2A2622">mt_m.../</text>
+
+    <rect x="785" y="568" width="68" height="37" fill="#DFDDD4"/>
+    <text x="792" y="588" font-size="13" font-weight="500" fill="#2A2622">status/</text>
+
+    <rect x="785" y="608" width="68" height="36" fill="#EDA045"/>
+
+    <rect x="785" y="647" width="68" height="37" fill="#DFDDD4"/>
+    <text x="791" y="667" font-size="12.5" font-weight="500" fill="#2A2622">mt_m.../</text>
+
+    <!-- Sub-col 5 (small fragmented tiles): x=856..990 (w=134) -->
+    <!-- Row 1: y=403..471 -->
+    <rect x="856" y="403" width="47" height="68" fill="#EDA045"/>
+    <rect x="906" y="403" width="42" height="68" fill="#DFDDD4"/>
+    <rect x="951" y="403" width="39" height="68" fill="#DFDDD4"/>
+    <!-- Row 2: y=474..537 -->
+    <rect x="856" y="474" width="33" height="63" fill="#EDA045"/>
+    <rect x="892" y="474" width="31" height="63" fill="#DFDDD4"/>
+    <rect x="926" y="474" width="31" height="63" fill="#EDA045"/>
+    <rect x="960" y="474" width="30" height="63" fill="#EDA045"/>
+    <!-- Row 3: y=540..592 -->
+    <rect x="856" y="540" width="33" height="52" fill="#DFDDD4"/>
+    <rect x="892" y="540" width="31" height="52" fill="#DFDDD4"/>
+    <rect x="926" y="540" width="31" height="52" fill="#DFDDD4"/>
+    <rect x="960" y="540" width="30" height="52" fill="#DFDDD4"/>
+    <!-- Row 4: y=595..639 -->
+    <rect x="856" y="595" width="45" height="44" fill="#DFDDD4"/>
+    <rect x="904" y="595" width="27" height="44" fill="#DFDDD4"/>
+    <rect x="934" y="595" width="27" height="44" fill="#DFDDD4"/>
+    <rect x="964" y="595" width="26" height="44" fill="#DFDDD4"/>
+    <!-- Row 5: y=642..684 -->
+    <rect x="856" y="642" width="45" height="20" fill="#EDA045"/>
+    <rect x="856" y="665" width="45" height="19" fill="#DFDDD4"/>
+    <rect x="904" y="642" width="44" height="20" fill="#EDA045"/>
+    <rect x="904" y="665" width="44" height="19" fill="#DFDDD4"/>
+    <rect x="951" y="642" width="18" height="42" fill="#DFDDD4"/>
+    <rect x="972" y="642" width="18" height="42" fill="#DFDDD4"/>
+  </g>
+
+  <!-- Left treemap title & stats -->
+  <text x="54" y="726" class="sans" font-size="21" font-weight="700" fill="#1F1B16">Claude Sonnet 3.7</text>
+  <text x="54" y="754" class="sans" font-size="15.5" fill="#5E554A">413 个文件，977,930 个字符（第 9,989 步）</text>
+
+  <!-- ==================== RIGHT TREEMAP: Claude Fable 5 ==================== -->
+  <!-- Exact proportional area: 43,406 / 977,930 = 4.44% -> 178 x 135 px -->
+  <g class="sans">
+    <rect x="1044" y="106" width="90" height="135" fill="#DFDDD4"/>
+    <text x="1051" y="128" font-size="14" font-weight="500" fill="#2A2622">locations/</text>
+
+    <rect x="1137" y="106" width="88" height="92" fill="#DFDDD4"/>
+    <text x="1144" y="128" font-size="14" font-weight="500" fill="#2A2622">gameplay/</text>
+
+    <rect x="1137" y="201" width="88" height="40" fill="#DFDDD4"/>
+    <text x="1144" y="225" font-size="14" font-weight="500" fill="#2A2622">global.md</text>
+  </g>
+
+  <!-- Right treemap title & stats -->
+  <text x="1044" y="280" class="sans" font-size="21" font-weight="700" fill="#1F1B16">Claude Fable 5</text>
+  <text x="1044" y="308" class="sans" font-size="15.5" fill="#5E554A">10 个文件，43,406 个字符</text>
+  <text x="1044" y="332" class="sans" font-size="15.5" fill="#5E554A">（第 9,989 步）</text>
+
+  <!-- Bottom footnote -->
+  <text x="54" y="804" class="sans" font-size="15" fill="#5E554A">全图采用相同比例尺：面积与记忆字符数成正比。</text>
+</svg>

@@ -94,9 +94,17 @@ I was expecting an interface where I could construct a level and its component p
 
 As I clicked through, however, issues started to emerge. The layout wasted space, with fixed-height panels leaving most of the viewport empty. The workflow was rigid. Trying to populate a level prompted me to create sprites and entities first, but nothing in the UI guided me toward that sequence. More to the point, the actual game was broken. My entities appeared on screen but nothing responded to input. Digging into the code revealed that the wiring between entity definitions and the game runtime was broken, with no surface indication of where.
 
-![](https://assets.claude.com/b9c44b2792676cbfe2a4880c04b3a66f129560bc.png?w=2560&q=70&fm=webp&fit=max)
+![Initial screen when opening the app created by the solo harness.](../../assets/figures/14-harness-design-long-running-apps/fig-01-en.png)
 
 *Initial screen when opening the app created by the solo harness.*
+
+![Creating a sprite in the sprite editor made by the solo harness](../../assets/figures/14-harness-design-long-running-apps/fig-02-en.png)
+
+*Creating a sprite in the sprite editor made by the solo harness*
+
+![Trying unsuccessfully to play the level I created](../../assets/figures/14-harness-design-long-running-apps/fig-03-en.png)
+
+*Trying unsuccessfully to play the level I created*
 
 After evaluating the solo run, I turned my attention to the harness run. This run started from the same one-sentence prompt, but the planner step expanded that prompt into a 16-feature spec spread across ten sprints. It went well beyond what the solo run attempted. In addition to the core editors and play mode, the spec called for a sprite animation system, behavior templates, sound effects and music, an AI-assisted sprite generator and level designer, and game export with shareable links. I gave the planner access to our [frontend design skill](https://github.com/anthropics/claude-code/blob/main/plugins/frontend-design/skills/frontend-design/SKILL.md), which it read and used to create a visual design language for the app as part of the spec. For each sprint, the generator and evaluator negotiated a contract defining the specific implementation details for the sprint, and the testable behaviors that would be tested to verify completion.
 
@@ -106,9 +114,25 @@ Working through the editors, the new run's advantages over solo became more appa
 
 Because I'd asked the planner to weave AI features into its specs, the app also came with a built-in Claude integration that let me generate different parts of the game through prompting. This significantly sped up the workflow.
 
-![](https://assets.claude.com/a8bef95425966495629095a5cb38bde4a8b13558.png?w=2560&q=70&fm=webp&fit=max)
+![Initial screen: Creating a new game, in the app built with the full harness](../../assets/figures/14-harness-design-long-running-apps/fig-04-en.png)
 
 *Initial screen: Creating a new game, in the app built with the full harness*
+
+![The sprite editor felt cleaner and easier to use](../../assets/figures/14-harness-design-long-running-apps/fig-05-en.png)
+
+*The sprite editor felt cleaner and easier to use*
+
+![Using the built in AI feature to generate the level](../../assets/figures/14-harness-design-long-running-apps/fig-06-en.png)
+
+*Using the built in AI feature to generate the level*
+
+![Using the built in AI feature to generate the level (2)](../../assets/figures/14-harness-design-long-running-apps/fig-07-en.png)
+
+*Using the built in AI feature to generate the level (2)*
+
+![Playing the game I generated](../../assets/figures/14-harness-design-long-running-apps/fig-08-en.png)
+
+*Playing the game I generated*
 
 The biggest difference was in play mode. I was actually able to move my entity and play the game. The physics had some rough edges—my character jumped onto a platform but ended up overlapping with it, which felt intuitively wrong—but the core thing worked, which the solo run did not manage. After moving around a bit, I did hit some limitations with the AI’s game level construction. There was a large wall that I wasn’t able to jump past, so I was stuck. This suggested there were some common sense improvements and edge cases that the harness could handle to further refine the app.
 

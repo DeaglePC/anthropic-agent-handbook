@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 542" width="1200" height="542">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Full warm-white canvas -->
+  <rect x="0" y="0" width="1200" height="542" rx="12" fill="#FDFBF7" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Main Title -->
+  <text x="600" y="62" text-anchor="middle" class="sans" font-size="32" font-weight="700" fill="#1F1B16">风险与收益可视化</text>
+
+  <!-- ==================== Card 1: Contained risk ==================== -->
+  <rect x="28" y="98" width="366" height="416" rx="14" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+  <text x="211" y="150" text-anchor="middle" class="sans" font-size="21" font-weight="600" fill="#4A453F">风险受控</text>
+
+  <!-- Green Ship Pill -->
+  <rect x="143" y="170" width="136" height="40" rx="20" fill="#EEF6EE" stroke="#5A8B50" stroke-width="2"/>
+  <text x="202" y="196" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#3F7236">批准发布</text>
+  <path d="M 244 190 L 258 190 M 252 184 L 258 190 L 252 196" fill="none" stroke="#3F7236" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Scale 1 (Balanced) -->
+  <!-- Fulcrum -->
+  <path d="M 207 444 Q 211 438 215 444 L 231 469 Q 234 474 228 474 L 194 474 Q 188 474 191 469 Z" fill="#EFEBE2" stroke="#5E5850" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Beam tray -->
+  <path d="M 74 422 L 74 435 L 348 435 L 348 422" fill="none" stroke="#5E5850" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Left blocks -->
+  <rect x="85" y="382" width="106" height="42" rx="6" fill="#EFEBE2" stroke="#5E5850" stroke-width="2"/>
+  <text x="138" y="409" text-anchor="middle" class="sans" font-size="16" font-weight="500" fill="#4A453F">爆炸半径</text>
+  <rect x="85" y="332" width="106" height="42" rx="6" fill="#EFEBE2" stroke="#5E5850" stroke-width="2"/>
+  <text x="138" y="359" text-anchor="middle" class="sans" font-size="16" font-weight="500" fill="#4A453F">P(损害)</text>
+  <!-- Right block -->
+  <rect x="234" y="382" width="104" height="42" rx="6" fill="#EFEBE2" stroke="#5E5850" stroke-width="2"/>
+  <text x="286" y="409" text-anchor="middle" class="sans" font-size="16" font-weight="500" fill="#4A453F">收益</text>
+
+  <!-- ==================== Card 2: Reject ==================== -->
+  <rect x="417" y="98" width="366" height="416" rx="14" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+
+  <!-- Red Reject Pill -->
+  <rect x="532" y="170" width="136" height="40" rx="20" fill="#FCEEEE" stroke="#CC5555" stroke-width="2"/>
+  <text x="592" y="196" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#B84242">拒绝发布</text>
+  <path d="M 636 185 L 646 195 M 646 185 L 636 195" fill="none" stroke="#B84242" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Scale 2 (Tilted left) -->
+  <!-- Fulcrum -->
+  <path d="M 596 444 Q 600 438 604 444 L 620 469 Q 623 474 617 474 L 583 474 Q 577 474 580 469 Z" fill="#EFEBE2" stroke="#5E5850" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Tilted beam + blocks -->
+  <g transform="rotate(-15.5 600 435)">
+    <path d="M 463 422 L 463 435 L 737 435 L 737 422" fill="none" stroke="#5E5850" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Left large blast radius + P(harm) -->
+    <rect x="474" y="320" width="106" height="104" rx="6" fill="#EFEBE2" stroke="#5E5850" stroke-width="2"/>
+    <text x="527" y="378" text-anchor="middle" class="sans" font-size="16" font-weight="500" fill="#4A453F">爆炸半径</text>
+    <rect x="474" y="270" width="106" height="42" rx="6" fill="#EFEBE2" stroke="#5E5850" stroke-width="2"/>
+    <text x="527" y="297" text-anchor="middle" class="sans" font-size="16" font-weight="500" fill="#4A453F">P(损害)</text>
+    <!-- Right small reward -->
+    <rect x="623" y="382" width="104" height="42" rx="6" fill="#EFEBE2" stroke="#5E5850" stroke-width="2"/>
+    <text x="675" y="409" text-anchor="middle" class="sans" font-size="16" font-weight="500" fill="#4A453F">收益</text>
+  </g>
+
+  <!-- ==================== Card 3: High utility ==================== -->
+  <rect x="806" y="98" width="366" height="416" rx="14" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+  <text x="989" y="150" text-anchor="middle" class="sans" font-size="21" font-weight="600" fill="#4A453F">高实用价值</text>
+
+  <!-- Green Ship Pill -->
+  <rect x="921" y="170" width="136" height="40" rx="20" fill="#EEF6EE" stroke="#5A8B50" stroke-width="2"/>
+  <text x="980" y="196" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#3F7236">批准发布</text>
+  <path d="M 1022 190 L 1036 190 M 1030 184 L 1036 190 L 1030 196" fill="none" stroke="#3F7236" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Scale 3 (Balanced with tall reward) -->
+  <!-- Fulcrum -->
+  <path d="M 985 444 Q 989 438 993 444 L 1009 469 Q 1012 474 1006 474 L 972 474 Q 966 474 969 469 Z" fill="#EFEBE2" stroke="#5E5850" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Beam tray -->
+  <path d="M 852 422 L 852 435 L 1126 435 L 1126 422" fill="none" stroke="#5E5850" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Left blocks -->
+  <rect x="863" y="320" width="106" height="104" rx="6" fill="#EFEBE2" stroke="#5E5850" stroke-width="2"/>
+  <text x="916" y="378" text-anchor="middle" class="sans" font-size="16" font-weight="500" fill="#4A453F">爆炸半径</text>
+  <rect x="863" y="270" width="106" height="42" rx="6" fill="#EFEBE2" stroke="#5E5850" stroke-width="2"/>
+  <text x="916" y="297" text-anchor="middle" class="sans" font-size="16" font-weight="500" fill="#4A453F">P(损害)</text>
+  <!-- Right tall reward block -->
+  <rect x="1012" y="270" width="104" height="154" rx="6" fill="#EFEBE2" stroke="#5E5850" stroke-width="2"/>
+  <text x="1064" y="353" text-anchor="middle" class="sans" font-size="16" font-weight="500" fill="#4A453F">收益</text>
+</svg>

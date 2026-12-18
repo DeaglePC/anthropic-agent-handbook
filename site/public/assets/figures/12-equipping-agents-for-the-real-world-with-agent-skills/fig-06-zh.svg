@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#7863C4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="1280" height="720" fill="#FDFBF7" rx="12"/>
+  <rect x="0.5" y="0.5" width="1279" height="719" fill="none" stroke="#EAE5DC" rx="12"/>
+
+  <!-- Main Title -->
+  <text x="640" y="70" text-anchor="middle" class="sans" font-size="38" font-weight="700" fill="#141413">打包可执行脚本</text>
+
+  <!-- Inner White Panel -->
+  <rect x="26" y="108" width="1228" height="586" rx="16" fill="#FFFFFF" stroke="#EDE8DF" stroke-width="1.2"/>
+
+  <!-- Left Card Header -->
+  <text x="46" y="156" class="mono" font-size="22" font-weight="600" fill="#D29320">pdf/forms.md</text>
+
+  <!-- Left Card: pdf/forms.md -->
+  <rect x="46" y="176" width="484" height="456" rx="10" fill="#FEF9EE" stroke="#DCA132" stroke-width="1.8"/>
+
+  <text x="72" y="222" class="sans" font-size="14.5" fill="#4A453F">
+    <tspan x="72" dy="0">如需填写 PDF 表单，请先检查该 PDF 是否包含可填写</tspan>
+    <tspan x="72" dy="25">的表单字段。</tspan>
+    <tspan x="72" dy="25">在本文件所在目录下运行以下脚本：</tspan>
+    <tspan x="72" dy="26" class="mono" font-size="12.5" fill="#3B4248">`python scripts/check_fillable_fields &lt;file.pdf&gt;`</tspan>
+    <tspan x="72" dy="26">并根据运行结果跳转到“可填写字段”或“不可填写字段”</tspan>
+    <tspan x="72" dy="25">章节，按照对应指令继续操作。</tspan>
+  </text>
+
+  <text x="72" y="406" class="sans" font-size="15" font-weight="700" fill="#2F353B"><tspan class="mono">#</tspan> 可填写字段</text>
+  <text x="72" y="434" class="sans" font-size="14.5" fill="#4A453F">如果该 PDF 包含可填写的表单字段：</text>
+  <text x="72" y="460" class="sans" font-size="14.5" fill="#4A453F">- 在本文件所在目录下运行以下脚本：</text>
+
+  <!-- Highlight behind ./extract_fields.py -->
+  <rect x="136" y="472" width="166" height="26" rx="4" fill="#DCD5FA"/>
+  <text x="72" y="490" class="mono" font-size="13.5" fill="#3B4248">`python <tspan x="142" fill="#523FA3" font-weight="600">./extract_fields.py</tspan></text>
+  <text x="72" y="516" class="mono" font-size="13.5" fill="#3B4248"> &lt;input.pdf&gt; &lt;fields.json&gt;`</text>
+  <text x="72" y="546" class="mono" font-size="14" fill="#6B655D">...</text>
+
+  <!-- Right Card Header -->
+  <text x="586" y="156" class="mono" font-size="22" font-weight="600" fill="#6D58BA">pdf/extract_fields.py</text>
+
+  <!-- Right Card: pdf/extract_fields.py -->
+  <rect x="586" y="176" width="644" height="456" rx="10" fill="#F3F1FC" stroke="#7863C4" stroke-width="1.8"/>
+
+  <text x="614" y="226" class="mono" font-size="14.5" fill="#2F353B">from pypdf import PdfReader</text>
+
+  <text x="614" y="272" class="mono" font-size="14.5" fill="#2F353B">def write_field_info(pdf_path: str, output_path: str):</text>
+  <text x="634" y="298" class="sans" font-size="14" fill="#5A5575"><tspan class="mono">"""</tspan>从 PDF 中提取表单字段并存储为 JSON。<tspan class="mono">"""</tspan></text>
+  <text x="634" y="324" class="mono" font-size="14.5" fill="#2F353B">reader = PdfReader(pdf_path)</text>
+  <text x="634" y="350" class="mono" font-size="14.5" fill="#2F353B">fields = get_fields(reader)</text>
+  <text x="634" y="376" class="mono" font-size="14.5" fill="#2F353B">with open(output_path, "w") as f:</text>
+  <text x="654" y="402" class="mono" font-size="14.5" fill="#2F353B">json.dump(fields, f)</text>
+
+  <text x="614" y="446" class="sans" font-size="14" fill="#6E6985"><tspan class="mono">#</tspan> ... 省略部分代码 ...</text>
+
+  <text x="614" y="492" class="mono" font-size="14.5" fill="#2F353B">if __name__ == "__main__":</text>
+  <text x="634" y="518" class="mono" font-size="14.5" fill="#2F353B">if len(sys.argv) != 3:</text>
+  <text x="654" y="544" class="mono" font-size="13.5" fill="#2F353B">print(f"Usage: python {sys.argv[0]} &lt;pdf_path&gt; &lt;output_json_path&gt;")</text>
+  <text x="654" y="570" class="mono" font-size="14.5" fill="#2F353B">sys.exit(1)</text>
+  <text x="634" y="596" class="mono" font-size="14.5" fill="#2F353B">write_field_info(sys.argv[1], sys.argv[2])</text>
+
+  <!-- Purple Connector Arrow from ./extract_fields.py to Right Card -->
+  <path d="M 302 485 L 548 485 Q 556 485 556 477 L 556 232 Q 556 224 564 224 L 578 224" fill="none" stroke="#7863C4" stroke-width="2" marker-end="url(#arrow-purple)"/>
+</svg>

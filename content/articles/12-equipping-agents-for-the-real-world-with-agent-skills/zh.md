@@ -24,7 +24,7 @@
 
 为 Agent 编写一个 Skill，就像为团队新成员整理一份详尽的入职手册。人们不再需要针对每一个细分场景从头打造彼此割裂的定制 Agent，而是只需沉淀并分享自己的流程性知识，就能用模块化的方式让 Agent 快速获得专精能力。本文将详细解析什么是 Skills、它们如何运转，并分享打造自定义 Skill 的最佳实践。
 
-![展示只需编写包含自定义指导内容的 SKILL.md 文件即可激活技能的示意图。](https://assets.claude.com/d8fc1b7c5e60a82895f26bdd2ead5dc2f19fac50.jpg?w=2560&q=70&fm=webp&fit=max)
+![Agent 配置、Skills 目录、MCP 服务器与 Agent 虚拟机协同架构图](../../assets/figures/12-equipping-agents-for-the-real-world-with-agent-skills/fig-01-zh.svg)
 
 > 图注：一个 Skill 本质上是一个包含 `SKILL.md` 文件的目录，其中有序打包了指令、脚本与各类资源，用于为 Agent 赋予额外能力。
 
@@ -36,7 +36,7 @@
 
 这层元数据就是**渐进式披露（Progressive Disclosure）**的**第一层**：它所提供的信息刚好足够让 Claude 判断何时该调用哪个 Skill，而无需把全部内容一口气塞进上下文。`SKILL.md` 的正文则是细节的**第二层**——一旦 Claude 判断某个 Skill 与当前任务相关，便会读取完整的 `SKILL.md` 并载入上下文。
 
-![剖析 SKILL.md 文件结构的示意图，展示 name、description 等元数据及与具体执行动作相关的正文指引。](https://assets.claude.com/10eadeae20d054c871c511c1b8529ad6d04860da.jpg?w=2560&q=70&fm=webp&fit=max)
+![pdf/SKILL.md 文件结构解剖图（YAML Frontmatter 元数据头与 Markdown 正文）](../../assets/figures/12-equipping-agents-for-the-real-world-with-agent-skills/fig-02-zh.svg)
 
 > 图注：`SKILL.md` 文件必须以包含名称和简介的 YAML Frontmatter 开头，这部分元数据会在启动时预先载入系统提示词。
 
@@ -44,13 +44,13 @@
 
 在下方所示的 PDF Skill 中，`SKILL.md` 引用了作者随核心文件一同打包的两份附加文档（`reference.md` 和 `forms.md`）。通过把表单填写指南独立拆到 `forms.md` 中，作者得以保持核心 `SKILL.md` 的精干轻量，并放心交给 Claude 只在真正需要填表时才去读取 `forms.md`。
 
-![展示如何在 Skill 目录中打包附加内容并在 SKILL.md 中引用的示意图。](https://assets.claude.com/af7cdbe16981bba4bb0c3747df15ab1ccf0c4dab.jpg?w=2560&q=70&fm=webp&fit=max)
+![Skill 打包附加内容示意图：SKILL.md 引用 pdf/reference.md 与 pdf/forms.md](../../assets/figures/12-equipping-agents-for-the-real-world-with-agent-skills/fig-03-zh.svg)
 
 > 图注：你可以通过附属文件将更丰富的上下文打包进 Skill，Claude 会根据系统提示词按需触发并查阅它们。
 
 渐进式披露正是赋予 Agent Skills 高度灵活性与可扩展性的核心设计原则。就像一本编排精良的技术手册——先有总目录，再分具体章节，最后附详细附录——Skills 让 Claude 得以严格按需加载信息：
 
-![展示 Skills 中上下文渐进式披露层级加载机制的示意图。](https://assets.claude.com/bfd8dd295b841601ea21a352b6e7218e232f341c.jpg?w=2560&q=70&fm=webp&fit=max)
+![Agent Skills 渐进式披露三层级加载机制与 Token 占用对比表](../../assets/figures/12-equipping-agents-for-the-real-world-with-agent-skills/fig-04-zh.svg)
 
 只要 Agent 配备了文件系统和代码执行工具，它在处理具体任务时就不必把一个 Skill 的全部内容都读进上下文窗口。这意味着，单个 Skill 所能承载的知识与上下文体量在理论上近乎无限。
 
@@ -58,7 +58,7 @@
 
 下图展示了当用户消息触发某个 Skill 时，上下文窗口内发生的变化过程。
 
-![展示 Skills 如何在上下文窗口中被逐步触发与加载的时序示意图。](https://assets.claude.com/828ab412ad0e017ea440071b8f2c9324765dcd9c.jpg?w=2560&q=70&fm=webp&fit=max)
+![Skills 在上下文窗口中的按需触发与逐层读取时序示意图](../../assets/figures/12-equipping-agents-for-the-real-world-with-agent-skills/fig-05-zh.svg)
 
 > 图注：Skills 通过系统提示词在上下文窗口中按需触发加载。
 
@@ -77,7 +77,7 @@ Skills 还可以内置可执行代码，供 Claude 根据任务需要自主当�
 
 在我们的 PDF Skill 示例中，就内置了一段预写好的 Python 脚本，专门用于读取 PDF 并提取其中所有表单字段。Claude 可以直接运行这段脚本，既不需要把脚本源码读进上下文，也不需要把整份 PDF 塞进上下文。并且因为代码执行是完全确定性的，整个工作流稳定一致、可精准复现。
 
-![展示 Claude 通过 Skills 直接调用内置代码脚本执行的示意图。](https://assets.claude.com/c1c869ca120319486777db6c42794243fc426c8f.jpg?w=2560&q=70&fm=webp&fit=max)
+![Skill 打包可执行脚本示意图：pdf/forms.md 调用 pdf/extract_fields.py](../../assets/figures/12-equipping-agents-for-the-real-world-with-agent-skills/fig-06-zh.svg)
 
 > 图注：Skills 还可以附带代码文件，Claude 可视任务性质自主将其作为工具直接执行。
 

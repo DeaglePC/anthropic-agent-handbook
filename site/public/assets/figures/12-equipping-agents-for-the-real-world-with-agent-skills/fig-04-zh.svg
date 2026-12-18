@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 352" width="1200" height="352">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="1200" height="352" fill="#FDFBF7" rx="12"/>
+  <rect x="0.5" y="0.5" width="1199" height="351" fill="none" stroke="#EAE5DC" rx="12"/>
+
+  <!-- Inner White Panel -->
+  <rect x="24" y="24" width="1152" height="304" rx="14" fill="#FFFFFF" stroke="#EDE8DF" stroke-width="1.2"/>
+
+  <!-- Table Horizontal Gridlines -->
+  <line x1="48" y1="44" x2="1152" y2="44" stroke="#DDD6CA" stroke-width="1.3"/>
+  <line x1="48" y1="112" x2="1152" y2="112" stroke="#DDD6CA" stroke-width="1.3"/>
+  <line x1="48" y1="178" x2="1152" y2="178" stroke="#DDD6CA" stroke-width="1.3"/>
+  <line x1="48" y1="244" x2="1152" y2="244" stroke="#DDD6CA" stroke-width="1.3"/>
+  <line x1="48" y1="310" x2="1152" y2="310" stroke="#DDD6CA" stroke-width="1.3"/>
+
+  <!-- Table Vertical Column Dividers -->
+  <line x1="156" y1="44" x2="156" y2="310" stroke="#DDD6CA" stroke-width="1.3"/>
+  <line x1="572" y1="44" x2="572" y2="310" stroke="#DDD6CA" stroke-width="1.3"/>
+  <line x1="946" y1="44" x2="946" y2="310" stroke="#DDD6CA" stroke-width="1.3"/>
+
+  <!-- Header Row -->
+  <text x="72" y="86" class="sans" font-size="19" font-weight="600" fill="#5E554A">层级</text>
+  <text x="182" y="86" class="sans" font-size="19" font-weight="600" fill="#5E554A">文件</text>
+  <text x="598" y="86" class="sans" font-size="19" font-weight="600" fill="#5E554A">上下文窗口</text>
+  <text x="972" y="86" class="sans" font-size="19" font-weight="600" fill="#5E554A">Token 数量</text>
+
+  <!-- Row 1 -->
+  <text x="72" y="152" class="mono" font-size="19" font-weight="500" fill="#3B3630">1</text>
+  <text x="182" y="152" class="sans" font-size="19" fill="#1F1B16"><tspan class="mono" font-size="18">SKILL.md</tspan> 元数据（YAML）</text>
+  <text x="598" y="152" class="sans" font-size="19" fill="#1F1B16">始终加载</text>
+  <text x="972" y="152" class="mono" font-size="19" fill="#1F1B16">~100</text>
+
+  <!-- Row 2 -->
+  <text x="72" y="218" class="mono" font-size="19" font-weight="500" fill="#3B3630">2</text>
+  <text x="182" y="218" class="sans" font-size="19" fill="#1F1B16"><tspan class="mono" font-size="18">SKILL.md</tspan> 正文（Markdown）</text>
+  <text x="598" y="218" class="sans" font-size="19" fill="#1F1B16">触发 Skill 时加载</text>
+  <text x="972" y="218" class="mono" font-size="19" fill="#1F1B16">&lt;5k</text>
+
+  <!-- Row 3 -->
+  <text x="72" y="284" class="mono" font-size="19" font-weight="500" fill="#3B3630">3+</text>
+  <text x="182" y="284" class="sans" font-size="19" fill="#1F1B16">打包的附属文件（文本、脚本、数据）</text>
+  <text x="598" y="284" class="sans" font-size="19" fill="#1F1B16">由 Claude 按需加载</text>
+  <text x="972" y="284" class="sans" font-size="19" fill="#1F1B16">无上限*</text>
+</svg>

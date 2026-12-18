@@ -50,7 +50,7 @@
 
 代理式系统的基本构建模块，是经过检索（Retrieval）、工具（Tool）和记忆（Memory）等能力增强的 LLM。我们当前的模型已经能够主动运用这些能力——自主生成搜索查询、挑选合适的工具，并判断哪些信息需要长期保留。
 
-![增强型 LLM 架构示意图](https://assets.claude.com/bba3d0e7336751fea8440726d52709047334962d.png?w=2560&q=70&fm=webp&fit=max)
+![增强型大语言模型（Augmented LLM）架构示意图](../../assets/figures/01-building-effective-agents/fig-01-zh.svg)
 
 > 图注：增强型 LLM（The augmented LLM）
 
@@ -62,7 +62,7 @@
 
 提示链将任务拆解为一系列有序步骤，每次 LLM 调用都基于前一步的输出继续处理。你可以在任意中间环节插入程序化校验（见下图中的「Gate」闸门），确保整个流程始终处于正轨。
 
-![提示链工作流示意图](https://assets.claude.com/430f593e41769039c477d3e4d6222dc9ad304816.png?w=2560&q=70&fm=webp&fit=max)
+![提示链（Prompt Chaining）工作流示意图](../../assets/figures/01-building-effective-agents/fig-02-zh.svg)
 
 > 图注：提示链工作流（The prompt chaining workflow）
 
@@ -77,7 +77,7 @@
 
 路由模式会先对输入进行分类，再将其分发给专门的后续处理任务。这种 Workflow 实现了关注点分离，使你能够为不同类型的问题打造更有针对性的提示词。如果不引入路由，针对某一类输入所做的优化很可能会损害模型在其他输入上的表现。
 
-![路由工作流示意图](https://assets.claude.com/65050af354d6cb7a930735dc3c6f6e693b9385a4.png?w=2560&q=70&fm=webp&fit=max)
+![路由（Routing）工作流示意图](../../assets/figures/01-building-effective-agents/fig-03-zh.svg)
 
 > 图注：路由工作流（The routing workflow）
 
@@ -95,7 +95,7 @@
 - **分段（Sectioning）**：将任务拆解为彼此独立的子任务并行执行。
 - **投票（Voting）**：对同一任务重复运行多次，以获取多样化的输出结果。
 
-![并行化工作流示意图](https://assets.claude.com/1ac29508ce49cac6f58ec37dd360982dd618cbaa.png?w=2560&q=70&fm=webp&fit=max)
+![并行化（Parallelization）工作流示意图](../../assets/figures/01-building-effective-agents/fig-04-zh.svg)
 
 > 图注：并行化工作流（The parallelization workflow）
 
@@ -114,7 +114,7 @@
 
 在编排器-工作者 Workflow 中，一个中心 LLM 负责动态拆解任务，将其委派给多个 Worker LLM 执行，并最终汇总它们的结果。
 
-![编排器-工作者工作流示意图](https://assets.claude.com/c8fc5373e187c2e37ab755fac1cf82b3bf366718.png?w=2560&q=70&fm=webp&fit=max)
+![编排器-工作者（Orchestrator-Workers）工作流示意图](../../assets/figures/01-building-effective-agents/fig-05-zh.svg)
 
 > 图注：编排器-工作者工作流（The orchestrator-workers workflow）
 
@@ -129,7 +129,7 @@
 
 在评估器-优化器 Workflow 中，一个 LLM 调用负责生成初稿或响应，另一个 LLM 调用则负责评审并给出反馈，二者形成循环迭代。
 
-![评估器-优化器工作流示意图](https://assets.claude.com/4b2dd710371f70a2380356de4ee3ebbf902f319c.png?w=2560&q=70&fm=webp&fit=max)
+![评估器-优化器（Evaluator-Optimizer）工作流示意图](../../assets/figures/01-building-effective-agents/fig-06-zh.svg)
 
 > 图注：评估器-优化器工作流（The evaluator-optimizer workflow）
 
@@ -146,7 +146,7 @@
 
 尽管 Agent 能够处理高度复杂的任务，其底层实现往往出人意料地简洁：本质上就是 LLM 在循环中根据环境反馈不断调用工具。正因如此，清晰、审慎地设计工具集及其说明文档至关重要。我们在附录 2（「面向工具的提示工程」）中详细展开了工具开发的最佳实践。
 
-![自主 Agent 循环示意图](https://assets.claude.com/ecba32d35b19d94e892c3c89c3bf59b130e25eb0.png?w=2560&q=70&fm=webp&fit=max)
+![自主 Agent（Autonomous Agent）循环示意图](../../assets/figures/01-building-effective-agents/fig-07-zh.svg)
 
 > 图注：自主 Agent（Autonomous agent）
 
@@ -161,7 +161,7 @@
 - 用于解决 [SWE-bench 任务](https://www.anthropic.com/research/swe-bench-sonnet) 的编程 Agent，需要根据任务描述对多个文件进行修改；
 - 我们的 [「Computer Use」参考实现](https://github.com/anthropics/anthropic-quickstarts/tree/main/computer-use-demo)，让 Claude 直接操作计算机来完成各类任务。
 
-![编程 Agent 高层工作流程示意图](https://assets.claude.com/41f764808903bc7f18215b43f04e3ed4fc72e2ca.png?w=2560&q=70&fm=webp&fit=max)
+![编程 Agent 高层工作流程时序图](../../assets/figures/01-building-effective-agents/fig-08-zh.svg)
 
 > 图注：编程 Agent 的高层工作流程（High-level flow of a coding agent）
 

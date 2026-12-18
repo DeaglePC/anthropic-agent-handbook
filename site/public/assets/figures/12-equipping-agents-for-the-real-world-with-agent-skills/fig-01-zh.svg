@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#5E554A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#5E9C48" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="1280" height="720" fill="#FDFBF7" rx="12"/>
+  <rect x="0.5" y="0.5" width="1279" height="719" fill="none" stroke="#EAE5DC" rx="12"/>
+
+  <!-- Main Title -->
+  <text x="640" y="70" text-anchor="middle" class="sans" font-size="38" font-weight="700" fill="#141413">Agent + Skills + 虚拟机</text>
+
+  <!-- Inner White Panel -->
+  <rect x="26" y="108" width="1228" height="586" rx="16" fill="#FFFFFF" stroke="#EDE8DF" stroke-width="1.2"/>
+
+  <!-- Left Section Heading -->
+  <text x="52" y="148" class="sans" font-size="20" font-weight="600" fill="#5E554A">Agent 配置</text>
+
+  <!-- Left Main Container: Agent Configuration -->
+  <rect x="52" y="168" width="496" height="344" rx="10" fill="#EFECE4" stroke="#6B655D" stroke-width="1.5"/>
+
+  <!-- Core System Prompt -->
+  <rect x="74" y="192" width="452" height="48" rx="8" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.5"/>
+  <text x="300" y="222" text-anchor="middle" class="sans" font-size="16" font-weight="500" fill="#1F1B16">核心系统提示词</text>
+
+  <!-- Equipped Skills Section -->
+  <text x="74" y="280" class="sans" font-size="16" font-weight="600" fill="#4A453F">已配备的 Skills</text>
+
+  <!-- Skill Pills Row 1 -->
+  <rect x="218" y="258" width="94" height="38" rx="6" fill="#EBF5FC" stroke="#4A9AD4" stroke-width="1.5"/>
+  <text x="265" y="282" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#2577B8">bigquery</text>
+
+  <rect x="322" y="258" width="66" height="38" rx="6" fill="#EBF5FC" stroke="#4A9AD4" stroke-width="1.5"/>
+  <text x="355" y="282" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#2577B8">docx</text>
+
+  <rect x="398" y="258" width="110" height="38" rx="6" fill="#EBF5FC" stroke="#4A9AD4" stroke-width="1.5"/>
+  <text x="453" y="282" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#2577B8">nda-review</text>
+
+  <!-- Skill Pills Row 2 -->
+  <rect x="218" y="308" width="54" height="38" rx="6" fill="#EBF5FC" stroke="#4A9AD4" stroke-width="1.5"/>
+  <text x="245" y="332" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#2577B8">pdf</text>
+
+  <rect x="282" y="308" width="64" height="38" rx="6" fill="#EBF5FC" stroke="#4A9AD4" stroke-width="1.5"/>
+  <text x="314" y="332" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#2577B8">pptx</text>
+
+  <rect x="356" y="308" width="46" height="38" rx="6" fill="#EBF5FC" stroke="#4A9AD4" stroke-width="1.5"/>
+  <text x="379" y="330" text-anchor="middle" class="mono" font-size="15" font-weight="600" fill="#2577B8">...</text>
+
+  <rect x="412" y="308" width="64" height="38" rx="6" fill="#EBF5FC" stroke="#4A9AD4" stroke-width="1.5"/>
+  <text x="444" y="332" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#2577B8">xlsx</text>
+
+  <!-- Equipped MCP Servers Section -->
+  <text x="74" y="392" class="sans" font-size="16" font-weight="600" fill="#4A453F">
+    <tspan x="74" dy="0">已配备的 MCP</tspan>
+    <tspan x="74" dy="22">服务器</tspan>
+  </text>
+
+  <!-- Stacked MCP Server Boxes inside Agent Config -->
+  <rect x="218" y="368" width="168" height="38" rx="6" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.5"/>
+  <circle cx="238" cy="387" r="5.5" fill="none" stroke="#6B655D" stroke-width="1.5"/>
+  <text x="256" y="393" class="sans" font-size="15" font-weight="500" fill="#1F1B16">MCP 服务器 1</text>
+
+  <rect x="218" y="410" width="168" height="38" rx="6" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.5"/>
+  <circle cx="238" cy="429" r="5.5" fill="none" stroke="#6B655D" stroke-width="1.5"/>
+  <text x="256" y="435" class="sans" font-size="15" font-weight="500" fill="#1F1B16">MCP 服务器 2</text>
+
+  <rect x="218" y="452" width="168" height="38" rx="6" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.5"/>
+  <circle cx="238" cy="471" r="5.5" fill="none" stroke="#6B655D" stroke-width="1.5"/>
+  <text x="256" y="477" class="sans" font-size="15" font-weight="500" fill="#1F1B16">MCP 服务器 3</text>
+
+  <!-- Branching Connectors to Remote MCP Servers -->
+  <path d="M 302 490 L 302 582" fill="none" stroke="#5E554A" stroke-width="1.6" marker-end="url(#arrow-gray)"/>
+  <path d="M 302 536 Q 302 544 292 544 L 142 544 Q 132 544 132 554 L 132 582" fill="none" stroke="#5E554A" stroke-width="1.6" marker-end="url(#arrow-gray)"/>
+  <path d="M 302 536 Q 302 544 312 544 L 462 544 Q 472 544 472 554 L 472 582" fill="none" stroke="#5E554A" stroke-width="1.6" marker-end="url(#arrow-gray)"/>
+
+  <!-- Remote MCP Server Boxes -->
+  <rect x="54" y="590" width="156" height="38" rx="6" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.5"/>
+  <circle cx="74" cy="609" r="5.5" fill="none" stroke="#6B655D" stroke-width="1.5"/>
+  <text x="90" y="615" class="sans" font-size="14" font-weight="500" fill="#1F1B16">MCP 服务器 1</text>
+
+  <rect x="224" y="590" width="156" height="38" rx="6" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.5"/>
+  <circle cx="244" cy="609" r="5.5" fill="none" stroke="#6B655D" stroke-width="1.5"/>
+  <text x="260" y="615" class="sans" font-size="14" font-weight="500" fill="#1F1B16">MCP 服务器 2</text>
+
+  <rect x="394" y="590" width="156" height="38" rx="6" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.5"/>
+  <circle cx="414" cy="609" r="5.5" fill="none" stroke="#6B655D" stroke-width="1.5"/>
+  <text x="430" y="615" class="sans" font-size="14" font-weight="500" fill="#1F1B16">MCP 服务器 3</text>
+
+  <text x="302" y="662" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#5E554A">远程 MCP 服务器（位于互联网上的其他位置）</text>
+
+  <!-- Middle Arrow: use computer -->
+  <line x1="548" y1="216" x2="720" y2="216" stroke="#5E554A" stroke-width="1.8" marker-end="url(#arrow-gray)"/>
+  <rect x="588" y="201" width="94" height="28" rx="4" fill="#FFFFFF"/>
+  <text x="635" y="221" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#4A453F">使用计算机</text>
+
+  <!-- Green Callout Box -->
+  <rect x="564" y="278" width="146" height="114" rx="6" fill="#EEF7E8" stroke="#68A44E" stroke-width="1.6"/>
+  <text x="578" y="306" class="sans" font-size="14" font-weight="500" fill="#2F5921">
+    <tspan x="578" dy="0">Skill 目录中的内容</tspan>
+    <tspan x="578" dy="22">存放在 Agent 计</tspan>
+    <tspan x="578" dy="22">算机的文件系统</tspan>
+    <tspan x="578" dy="22">之中</tspan>
+  </text>
+
+  <!-- Right Section Heading -->
+  <text x="730" y="148" class="sans" font-size="20" font-weight="600" fill="#5E554A">Agent 虚拟机</text>
+
+  <!-- Right Main Container: Agent Virtual Machine -->
+  <rect x="730" y="168" width="498" height="484" rx="10" fill="#EFECE4" stroke="#6B655D" stroke-width="1.5"/>
+
+  <!-- Runtime Pills: Bash / Python / Nodejs -->
+  <rect x="756" y="192" width="132" height="48" rx="8" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.5"/>
+  <text x="822" y="222" text-anchor="middle" class="mono" font-size="16" font-weight="500" fill="#1F1B16">Bash</text>
+
+  <rect x="914" y="192" width="132" height="48" rx="8" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.5"/>
+  <text x="980" y="222" text-anchor="middle" class="mono" font-size="16" font-weight="500" fill="#1F1B16">Python</text>
+
+  <rect x="1072" y="192" width="132" height="48" rx="8" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.5"/>
+  <text x="1138" y="222" text-anchor="middle" class="mono" font-size="16" font-weight="500" fill="#1F1B16">Node.js</text>
+
+  <!-- File System Label -->
+  <text x="756" y="278" class="sans" font-size="16" font-weight="600" fill="#4A453F">文件系统</text>
+
+  <!-- File System Inner White Box -->
+  <rect x="756" y="294" width="448" height="332" rx="8" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.5"/>
+
+  <!-- Skill Directory Card 1: bigquery -->
+  <rect x="778" y="316" width="194" height="108" rx="6" fill="#EBF5FC" stroke="#4A9AD4" stroke-width="1.5"/>
+  <text x="794" y="341" class="mono" font-size="13.5" font-weight="600" fill="#2577B8">skills/bigquery/</text>
+  <text x="794" y="362" class="mono" font-size="13" fill="#2E7BB5">- SKILL.md</text>
+  <text x="794" y="382" class="mono" font-size="13" fill="#2E7BB5">- datasources.md</text>
+  <text x="794" y="402" class="mono" font-size="13" fill="#2E7BB5">- rules.md</text>
+
+  <!-- Skill Directory Card 2: docx -->
+  <rect x="990" y="316" width="194" height="108" rx="6" fill="#EBF5FC" stroke="#4A9AD4" stroke-width="1.5"/>
+  <text x="1006" y="341" class="mono" font-size="13.5" font-weight="600" fill="#2577B8">skills/docx/</text>
+  <text x="1006" y="360" class="mono" font-size="13" fill="#2E7BB5">- SKILL.md</text>
+  <text x="1006" y="378" class="mono" font-size="13" fill="#2E7BB5">- ooxml/</text>
+  <text x="1018" y="396" class="mono" font-size="13" fill="#2E7BB5">- spec.md</text>
+  <text x="1018" y="414" class="mono" font-size="13" fill="#2E7BB5">- editing.md</text>
+
+  <!-- Skill Directory Card 3: nda-review -->
+  <rect x="778" y="442" width="194" height="108" rx="6" fill="#EBF5FC" stroke="#4A9AD4" stroke-width="1.5"/>
+  <text x="794" y="467" class="mono" font-size="13.5" font-weight="600" fill="#2577B8">skills/nda-review/</text>
+  <text x="794" y="489" class="mono" font-size="13" fill="#2E7BB5">- SKILL.md</text>
+
+  <!-- Skill Directory Card 4: pdf -->
+  <rect x="990" y="442" width="194" height="108" rx="6" fill="#EBF5FC" stroke="#4A9AD4" stroke-width="1.5"/>
+  <text x="1006" y="467" class="mono" font-size="13.5" font-weight="600" fill="#2577B8">skills/pdf/</text>
+  <text x="1006" y="486" class="mono" font-size="13" fill="#2E7BB5">- SKILL.md</text>
+  <text x="1006" y="504" class="mono" font-size="13" fill="#2E7BB5">- forms.md</text>
+  <text x="1006" y="522" class="mono" font-size="13" fill="#2E7BB5">- reference.md</text>
+  <text x="1006" y="540" class="mono" font-size="13" fill="#2E7BB5">- extract_fields.py</text>
+
+  <!-- Skill Directory Card 5: etc -->
+  <rect x="778" y="568" width="194" height="36" rx="6" fill="#EBF5FC" stroke="#4A9AD4" stroke-width="1.5"/>
+  <text x="794" y="591" class="sans" font-size="13.5" font-weight="500" fill="#2E7BB5">... 等更多目录 ...</text>
+
+  <!-- Green Arrow from Callout Box to File System (rendered on top) -->
+  <line x1="710" y1="335" x2="752" y2="335" stroke="#5E9C48" stroke-width="2" marker-end="url(#arrow-green)"/>
+</svg>

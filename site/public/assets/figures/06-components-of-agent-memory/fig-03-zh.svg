@@ -1,0 +1,256 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+    <!-- Diagonal hatch patterns for stateless baseline bars -->
+    <pattern id="hatch-purple" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#DDD9EE"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#7B75B8" stroke-width="3.2"/>
+    </pattern>
+    <pattern id="hatch-crimson" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#EBD3D3"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#9B3232" stroke-width="3.2"/>
+    </pattern>
+    <pattern id="hatch-orange" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#F9DDD0"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#EA6A38" stroke-width="3.2"/>
+    </pattern>
+    <pattern id="hatch-amber" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#FAE8C0"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#E89B0C" stroke-width="3.2"/>
+    </pattern>
+    <pattern id="hatch-green" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#CFEEDA"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#1EA666" stroke-width="3.2"/>
+    </pattern>
+    <pattern id="hatch-blue" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="7" fill="#CFE3F8"/>
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#2573D6" stroke-width="3.2"/>
+    </pattern>
+    <pattern id="hatch-gray" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#E6E2DA"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#7A736A" stroke-width="2.6"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1280" height="720" fill="#FDFBF7" rx="14"/>
+  <rect x="1" y="1" width="1278" height="718" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="13"/>
+
+  <!-- ==================== LEFT PANEL: BAR CHART ==================== -->
+  <text x="368" y="64" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#3F3A34">CL-Bench 数据库任务</text>
+
+  <!-- Left Y-axis label -->
+  <text x="44" y="354" text-anchor="middle" class="sans" font-size="15.5" font-weight="500" fill="#4A453F" transform="rotate(-90 44 354)">任务得分（平均奖励）</text>
+
+  <!-- Left Horizontal Gridlines & Y Ticks -->
+  <g stroke="#E6E1D7" stroke-width="1">
+    <line x1="122" y1="104" x2="614" y2="104"/>
+    <line x1="122" y1="204" x2="614" y2="204"/>
+    <line x1="122" y1="304" x2="614" y2="304"/>
+    <line x1="122" y1="404" x2="614" y2="404"/>
+    <line x1="122" y1="504" x2="614" y2="504"/>
+  </g>
+  <g stroke="#5C5750" stroke-width="1.5">
+    <line x1="122" y1="104" x2="122" y2="604"/>
+    <line x1="122" y1="604" x2="614" y2="604"/>
+    <!-- Tick marks -->
+    <line x1="115" y1="104" x2="122" y2="104"/>
+    <line x1="115" y1="204" x2="122" y2="204"/>
+    <line x1="115" y1="304" x2="122" y2="304"/>
+    <line x1="115" y1="404" x2="122" y2="404"/>
+    <line x1="115" y1="504" x2="122" y2="504"/>
+    <line x1="115" y1="604" x2="122" y2="604"/>
+  </g>
+  <g class="sans" font-size="14" fill="#5E554A" text-anchor="end">
+    <text x="106" y="109">1.0</text>
+    <text x="106" y="209">0.8</text>
+    <text x="106" y="309">0.6</text>
+    <text x="106" y="409">0.4</text>
+    <text x="106" y="509">0.2</text>
+    <text x="106" y="609">0.0</text>
+  </g>
+
+  <!-- Bars: 6 model pairs (baseline hatched left, memory solid right) -->
+  <!-- 1. Opus 5.5: 0.655 vs 0.838 -->
+  <path d="M 132 604 L 132 280.5 Q 132 276.5 136 276.5 L 162 276.5 Q 166 276.5 166 280.5 L 166 604 Z" fill="url(#hatch-purple)"/>
+  <path d="M 166 604 L 166 189 Q 166 185 170 185 L 196 185 Q 200 185 200 189 L 200 604 Z" fill="#7B75B8"/>
+  <text x="148" y="268" text-anchor="middle" class="sans" font-size="12.5" font-weight="500" fill="#5E554A">0.655</text>
+  <text x="184" y="176" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#3F3A34">0.838</text>
+
+  <!-- 2. Sonnet 5.5: 0.644 vs 0.833 -->
+  <path d="M 212 604 L 212 286 Q 212 282 216 282 L 242 282 Q 246 282 246 286 L 246 604 Z" fill="url(#hatch-crimson)"/>
+  <path d="M 246 604 L 246 191.5 Q 246 187.5 250 187.5 L 276 187.5 Q 280 187.5 280 191.5 L 280 604 Z" fill="#8B2323"/>
+  <text x="228" y="274" text-anchor="middle" class="sans" font-size="12.5" font-weight="500" fill="#5E554A">0.644</text>
+  <text x="264" y="179" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#3F3A34">0.833</text>
+
+  <!-- 3. Opus 5: 0.564 vs 0.828 -->
+  <path d="M 292 604 L 292 326 Q 292 322 296 322 L 322 322 Q 326 322 326 326 L 326 604 Z" fill="url(#hatch-orange)"/>
+  <path d="M 326 604 L 326 194 Q 326 190 330 190 L 356 190 Q 360 190 360 194 L 360 604 Z" fill="#EA6A38"/>
+  <text x="308" y="314" text-anchor="middle" class="sans" font-size="12.5" font-weight="500" fill="#5E554A">0.564</text>
+  <text x="344" y="182" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#3F3A34">0.828</text>
+
+  <!-- 4. Opus 4.7: 0.383 vs 0.700 -->
+  <path d="M 372 604 L 372 416.5 Q 372 412.5 376 412.5 L 402 412.5 Q 406 412.5 406 416.5 L 406 604 Z" fill="url(#hatch-amber)"/>
+  <path d="M 406 604 L 406 258 Q 406 254 410 254 L 436 254 Q 440 254 440 258 L 440 604 Z" fill="#E89B0C"/>
+  <text x="388" y="404" text-anchor="middle" class="sans" font-size="12.5" font-weight="500" fill="#5E554A">0.383</text>
+  <text x="424" y="246" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#3F3A34">0.700</text>
+
+  <!-- 5. Sonnet 5: 0.306 vs 0.610 -->
+  <path d="M 452 604 L 452 455 Q 452 451 456 451 L 482 451 Q 486 451 486 455 L 486 604 Z" fill="url(#hatch-green)"/>
+  <path d="M 486 604 L 486 303 Q 486 299 490 299 L 516 299 Q 520 299 520 303 L 520 604 Z" fill="#1EA666"/>
+  <text x="468" y="443" text-anchor="middle" class="sans" font-size="12.5" font-weight="500" fill="#5E554A">0.306</text>
+  <text x="504" y="291" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#3F3A34">0.610</text>
+
+  <!-- 6. Sonnet 4.6: 0.330 vs 0.364 -->
+  <path d="M 532 604 L 532 443 Q 532 439 536 439 L 562 439 Q 566 439 566 443 L 566 604 Z" fill="url(#hatch-blue)"/>
+  <path d="M 566 604 L 566 426 Q 566 422 570 422 L 596 422 Q 600 422 600 426 L 600 604 Z" fill="#2573D6"/>
+  <text x="546" y="431" text-anchor="middle" class="sans" font-size="12.5" font-weight="500" fill="#5E554A">0.330</text>
+  <text x="586" y="414" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#3F3A34">0.364</text>
+
+  <!-- Left X-axis model labels -->
+  <g class="sans" font-size="13.5" font-weight="500" fill="#4A453F" text-anchor="middle">
+    <text x="166" y="632">Opus 5.5</text>
+    <text x="246" y="632">Sonnet 5.5</text>
+    <text x="326" y="632">Opus 5</text>
+    <text x="406" y="632">Opus 4.7</text>
+    <text x="486" y="632">Sonnet 5</text>
+    <text x="566" y="632">Sonnet 4.6</text>
+  </g>
+
+  <!-- Left Legend Box -->
+  <g>
+    <rect x="412" y="116" width="188" height="66" rx="10" fill="#FDFBF7" stroke="#5C5750" stroke-width="1.4"/>
+    <rect x="428" y="129" width="16" height="16" rx="3.5" fill="#6E6860"/>
+    <text x="454" y="142" class="sans" font-size="14" fill="#3F3A34">启用记忆存储</text>
+    <rect x="428" y="154" width="16" height="16" rx="3.5" fill="url(#hatch-gray)" stroke="#7A736A" stroke-width="0.9"/>
+    <text x="454" y="167" class="sans" font-size="14" fill="#3F3A34">无状态基线</text>
+  </g>
+
+
+  <!-- ==================== RIGHT PANEL: LINE CHART ==================== -->
+  <text x="936" y="64" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#3F3A34">随题目推进的累计奖励</text>
+
+  <!-- Right Y-axis label -->
+  <text x="676" y="354" text-anchor="middle" class="sans" font-size="15.5" font-weight="500" fill="#4A453F" transform="rotate(-90 676 354)">滑动平均奖励</text>
+
+  <!-- Right X-axis label -->
+  <text x="936" y="674" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#4A453F">题号（截至当前所有题目的滑动均值）</text>
+
+  <!-- Right Gridlines & Axes -->
+  <g stroke="#E6E1D7" stroke-width="1">
+    <line x1="742" y1="104" x2="1130" y2="104"/>
+    <line x1="742" y1="204" x2="1130" y2="204"/>
+    <line x1="742" y1="304" x2="1130" y2="304"/>
+    <line x1="742" y1="404" x2="1130" y2="404"/>
+    <line x1="742" y1="504" x2="1130" y2="504"/>
+  </g>
+  <g stroke="#5C5750" stroke-width="1.5">
+    <line x1="742" y1="104" x2="742" y2="604"/>
+    <line x1="742" y1="604" x2="1130" y2="604"/>
+    <!-- Y Ticks -->
+    <line x1="735" y1="104" x2="742" y2="104"/>
+    <line x1="735" y1="204" x2="742" y2="204"/>
+    <line x1="735" y1="304" x2="742" y2="304"/>
+    <line x1="735" y1="404" x2="742" y2="404"/>
+    <line x1="735" y1="504" x2="742" y2="504"/>
+    <line x1="735" y1="604" x2="742" y2="604"/>
+    <!-- X Ticks: q=1, 5, 10, 15, 20, 25, 30 -->
+    <line x1="742" y1="604" x2="742" y2="611"/>
+    <line x1="795.5" y1="604" x2="795.5" y2="611"/>
+    <line x1="862.4" y1="604" x2="862.4" y2="611"/>
+    <line x1="929.3" y1="604" x2="929.3" y2="611"/>
+    <line x1="996.2" y1="604" x2="996.2" y2="611"/>
+    <line x1="1063.1" y1="604" x2="1063.1" y2="611"/>
+    <line x1="1130" y1="604" x2="1130" y2="611"/>
+  </g>
+  <g class="sans" font-size="14" fill="#5E554A" text-anchor="end">
+    <text x="726" y="109">1.0</text>
+    <text x="726" y="209">0.8</text>
+    <text x="726" y="309">0.6</text>
+    <text x="726" y="409">0.4</text>
+    <text x="726" y="509">0.2</text>
+    <text x="726" y="609">0.0</text>
+  </g>
+  <g class="sans" font-size="14" fill="#5E554A" text-anchor="middle">
+    <text x="742" y="632">1</text>
+    <text x="795.5" y="632">5</text>
+    <text x="862.4" y="632">10</text>
+    <text x="929.3" y="632">15</text>
+    <text x="996.2" y="632">20</text>
+    <text x="1063.1" y="632">25</text>
+    <text x="1130" y="632">30</text>
+  </g>
+
+  <!-- Right Legend Box -->
+  <g>
+    <rect x="866" y="116" width="194" height="64" rx="10" fill="#FDFBF7" stroke="#5C5750" stroke-width="1.4"/>
+    <line x1="882" y1="136" x2="914" y2="136" stroke="#6E6860" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="924" y="141" class="sans" font-size="14" fill="#3F3A34">启用记忆存储</text>
+    <line x1="882" y1="162" x2="914" y2="162" stroke="#6E6860" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round"/>
+    <text x="924" y="167" class="sans" font-size="14" fill="#3F3A34">无状态基线</text>
+  </g>
+
+  <!-- Dashed Baseline Curves (opacity 0.78, stroke-dasharray="6 4") -->
+  <g fill="none" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8">
+    <!-- Opus 5.5 baseline -> 0.655 (y=276.5) -->
+    <polyline stroke="#7B75B8" points="742,236.5 755.4,244 768.8,266.5 782.1,269 795.5,271.5 808.9,261.5 822.3,296.5 835.7,291.5 849.0,284 862.4,294 889.2,291.5 915.9,296.5 929.3,309 956.1,306.5 969.4,309 996.2,301.5 1023.0,296.5 1063.1,291.5 1103.2,281.5 1130,276.5"/>
+    <!-- Sonnet 5.5 baseline -> 0.644 (y=282) -->
+    <polyline stroke="#8B2323" points="742,224 755.4,209 768.8,234 782.1,231.5 795.5,269 808.9,264 822.3,311.5 835.7,316.5 849.0,316.5 862.4,306.5 889.2,301.5 915.9,291.5 929.3,301.5 956.1,296.5 969.4,311.5 996.2,301.5 1023.0,299 1049.7,299 1076.5,296.5 1103.2,286.5 1130,282"/>
+    <!-- Opus 5 baseline -> 0.564 (y=322) -->
+    <polyline stroke="#EA6A38" points="742,329 755.4,309 768.8,334 782.1,309 795.5,354 808.9,339 822.3,376.5 835.7,366.5 849.0,364 862.4,359 889.2,349 915.9,336.5 929.3,354 956.1,349 969.4,354 996.2,346.5 1023.0,341.5 1049.7,344 1076.5,336.5 1103.2,329 1130,322"/>
+    <!-- Opus 4.7 baseline -> 0.383 (y=412.5) -->
+    <polyline stroke="#E89B0C" points="742,429 755.4,381.5 768.8,421.5 782.1,424 795.5,449 808.9,444 822.3,466.5 835.7,481.5 849.0,474 862.4,461.5 889.2,446.5 915.9,434 929.3,426.5 956.1,421.5 969.4,434 996.2,419 1023.0,426.5 1049.7,424 1076.5,434 1103.2,421.5 1130,412.5"/>
+    <!-- Sonnet 4.6 baseline -> 0.330 (y=439) -->
+    <polyline stroke="#2573D6" points="742,489 755.4,389 768.8,381.5 782.1,401.5 795.5,431.5 808.9,429 822.3,456.5 835.7,471.5 849.0,486.5 862.4,469 889.2,469 902.6,479 915.9,474 929.3,476.5 942.7,469 956.1,456.5 969.4,454 982.8,449 996.2,454 1023.0,449 1049.7,454 1076.5,459 1103.2,444 1130,439"/>
+    <!-- Sonnet 5 baseline -> 0.306 (y=451) -->
+    <polyline stroke="#1EA666" points="742,444 755.4,441.5 768.8,466.5 782.1,479 795.5,496.5 808.9,481.5 822.3,494 835.7,501.5 849.0,506.5 862.4,489 889.2,494 902.6,496.5 915.9,489 929.3,494 942.7,489 956.1,484 969.4,486.5 996.2,479 1009.6,476.5 1023.0,484 1049.7,481.5 1076.5,476.5 1103.2,461.5 1130,451"/>
+  </g>
+
+  <!-- Solid Memory Store Curves -->
+  <g fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Opus 5.5 memory -> 0.838 (y=185) -->
+    <polyline stroke="#7B75B8" points="742,244 755.4,214 768.8,204 782.1,194 795.5,194 808.9,191.5 822.3,236.5 835.7,234 849.0,224 862.4,221.5 889.2,219 915.9,209 942.7,206.5 969.4,204 996.2,201.5 1023.0,196.5 1063.1,194 1089.9,189 1130,185"/>
+    <!-- Sonnet 5.5 memory -> 0.833 (y=187.5) -->
+    <polyline stroke="#8B2323" points="742,224 755.4,204 768.8,186.5 782.1,176.5 795.5,199 808.9,194 822.3,254 835.7,251.5 849.0,244 862.4,234 889.2,221.5 915.9,211.5 942.7,206.5 969.4,206.5 996.2,201.5 1023.0,196.5 1036.3,199 1076.5,194 1130,187.5"/>
+    <!-- Opus 5 memory -> 0.828 (y=190) -->
+    <polyline stroke="#EA6A38" points="742,281.5 755.4,246.5 768.8,224 782.1,204 795.5,216.5 808.9,204 822.3,264 835.7,259 849.0,249 862.4,241.5 889.2,229 915.9,216.5 942.7,216.5 969.4,219 996.2,214 1023.0,209 1049.7,201.5 1089.9,196.5 1130,190"/>
+    <!-- Opus 4.7 memory -> 0.700 (y=254) -->
+    <polyline stroke="#E89B0C" points="742,371.5 755.4,334 768.8,354 782.1,304 795.5,329 808.9,301.5 822.3,346.5 835.7,334 849.0,321.5 862.4,309 889.2,299 915.9,284 942.7,274 969.4,271.5 996.2,271.5 1023.0,264 1036.3,266.5 1063.1,259 1103.2,256.5 1130,254"/>
+    <!-- Sonnet 5 memory -> 0.610 (y=299) -->
+    <polyline stroke="#1EA666" points="742,604 755.4,576.5 768.8,556.5 782.1,504 795.5,514 808.9,474 822.3,489 835.7,469 849.0,451.5 862.4,431.5 875.8,411.5 889.2,401.5 902.6,394 915.9,374 929.3,381.5 942.7,369 956.1,361.5 969.4,356.5 996.2,349 1009.6,339 1023.0,331.5 1036.3,344 1049.7,334 1063.1,326.5 1076.5,319 1089.9,311.5 1116.6,304 1130,299"/>
+    <!-- Sonnet 4.6 memory -> 0.364 (y=422) -->
+    <polyline stroke="#2573D6" points="742,581.5 755.4,539 768.8,491.5 782.1,496.5 795.5,509 808.9,491.5 822.3,506.5 835.7,519 849.0,530 862.4,511.5 875.8,505 889.2,514 902.6,501.5 915.9,486.5 929.3,489 942.7,476.5 956.1,466.5 969.4,466.5 982.8,461.5 996.2,456.5 1009.6,454 1023.0,449 1036.3,444 1049.7,439 1063.1,441.5 1076.5,448 1089.9,439 1103.2,434 1116.6,426.5 1130,422"/>
+  </g>
+
+  <!-- Right-side Callout Leader Lines & Labels -->
+  <g stroke="#6E6860" stroke-width="1.4" fill="none" stroke-linecap="round">
+    <line x1="1134" y1="184" x2="1158" y2="132"/>
+    <line x1="1134" y1="187.5" x2="1158" y2="180"/>
+    <line x1="1134" y1="191" x2="1158" y2="232"/>
+    <line x1="1134" y1="254" x2="1158" y2="288"/>
+    <line x1="1134" y1="299" x2="1158" y2="342"/>
+    <line x1="1134" y1="422" x2="1158" y2="422"/>
+  </g>
+  <g class="sans" text-anchor="start">
+    <text x="1164" y="130" font-size="14.5" font-weight="700" fill="#2A2622">Opus 5.5</text>
+    <text x="1164" y="149" font-size="13.5" fill="#5E554A">0.838</text>
+
+    <text x="1164" y="182" font-size="14.5" font-weight="700" fill="#2A2622">Sonnet 5.5</text>
+    <text x="1164" y="201" font-size="13.5" fill="#5E554A">0.833</text>
+
+    <text x="1164" y="236" font-size="14.5" font-weight="700" fill="#2A2622">Opus 5</text>
+    <text x="1164" y="255" font-size="13.5" fill="#5E554A">0.828</text>
+
+    <text x="1164" y="290" font-size="14.5" font-weight="700" fill="#2A2622">Opus 4.7</text>
+    <text x="1164" y="309" font-size="13.5" fill="#5E554A">0.700</text>
+
+    <text x="1164" y="346" font-size="14.5" font-weight="700" fill="#2A2622">Sonnet 5</text>
+    <text x="1164" y="365" font-size="13.5" fill="#5E554A">0.610</text>
+
+    <text x="1164" y="426" font-size="14.5" font-weight="700" fill="#2A2622">Sonnet 4.6</text>
+    <text x="1164" y="445" font-size="13.5" fill="#5E554A">0.364</text>
+  </g>
+</svg>

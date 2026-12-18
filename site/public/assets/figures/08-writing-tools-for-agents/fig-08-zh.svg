@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 530" width="1200" height="530">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, 'PingFang SC', 'Noto Sans SC', monospace; }
+    </style>
+  </defs>
+
+  <!-- Warm ivory canvas -->
+  <rect width="1200" height="530" rx="12" fill="#FDFBF7"/>
+
+  <!-- Dark Terminal Window -->
+  <rect x="14" y="14" width="1172" height="502" rx="14" fill="#1E1E1C" stroke="#302E2B" stroke-width="1"/>
+  <!-- macOS Titlebar -->
+  <path d="M 28 14 H 1172 A 14 14 0 0 1 1186 28 V 52 H 14 V 28 A 14 14 0 0 1 28 14 Z" fill="#3B3B38"/>
+  <circle cx="40" cy="33" r="7" fill="#E85B52"/>
+  <circle cx="63" cy="33" r="7" fill="#F0B93A"/>
+  <circle cx="86" cy="33" r="7" fill="#4CB944"/>
+
+  <!-- Terminal Output -->
+  <g class="mono" font-size="16.5" fill="#DFDDD5">
+    <!-- Agent intent -->
+    <circle cx="44" cy="84" r="4.8" fill="#D4D0C7"/>
+    <text x="61" y="90">好的，我来从 John 的个人资料中获取他的联系信息。</text>
+
+    <!-- Tool call -->
+    <circle cx="44" cy="130" r="4.8" fill="#D4D0C7"/>
+    <text x="61" y="136">asana - user_info (MCP)(userId: "john.doe@acme.corp")</text>
+
+    <!-- Tool response header -->
+    <text x="52" y="162" fill="#BDB8AE">└ 工具返回：</text>
+
+    <!-- Heading -->
+    <text x="74" y="204"># 未找到资源：无效的 `userId`</text>
+
+    <!-- Error Summary -->
+    <text x="74" y="248">## 错误摘要</text>
+    <text x="74" y="274">你向 `/api/user/info` 发起的请求失败，原因：`userId` `john.doe@acme.corp`</text>
+    <text x="74" y="299">不存在或格式不正确。</text>
+
+    <!-- Valid User IDs -->
+    <text x="74" y="344">## 有效的用户 ID（User ID）</text>
+    <text x="74" y="369">示例：</text>
+    <text x="74" y="394">- `1928298149291729`</text>
+    <text x="74" y="419">- `9381719375914731`</text>
+
+    <!-- Resolving a User ID -->
+    <text x="74" y="464">## 如何查询用户 ID</text>
+    <text x="74" y="489">- 调用 user_search()</text>
+  </g>
+</svg>

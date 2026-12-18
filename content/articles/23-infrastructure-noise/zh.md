@@ -42,7 +42,7 @@ SWE-bench 和 Terminal-Bench 等代理式编程基准测试（Agentic coding ben
 
 我们还进一步验证了这种模式是否同样存在于 Terminal-Bench 之外的评测中：我们在 SWE-bench 上做了一项交叉实验，在 227 道题目上每题采样 10 次，将可用总内存从基线 1x 逐步调整至 5x。相同的规律再次出现，只是幅度偏小：得分同样随内存增加而单调上升，但 5x 相比 1x 仅高出 1.54 个百分点。鉴于 SWE-bench 任务本身的资源密集度较低，出现较小幅度符合预期，但这也证明即便在 SWE-bench 上，资源分配同样不是中性变量。
 
-![](https://assets.claude.com/36ce2ba5ce208fb8531d1a840a9cd35ff4959a02.png?w=2560&q=70&fm=webp&fit=max)
+![不同资源余量约束（1x 至无上限）下的平均奖励得分与基础设施错误率对比双轴柱状图](../../assets/figures/23-infrastructure-noise/fig-01-zh.svg)
 
 ## 其他方差来源
 

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 696" width="1200" height="696">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0" y="0" width="1200" height="696" fill="#FDFBF7" rx="12"/>
+  <rect x="1" y="1" width="1198" height="694" fill="none" stroke="#EAE5DC" stroke-width="2" rx="12"/>
+
+  <!-- Outermost Loop: Memory loop -->
+  <rect x="52" y="44" width="1096" height="516" rx="16" fill="#FAF9F5" stroke="#8C877E" stroke-width="1.6"/>
+  <!-- Middle Loop: Outer loop -->
+  <rect x="72" y="64" width="722" height="476" rx="14" fill="#FAF9F5" stroke="#8C877E" stroke-width="1.6"/>
+  <!-- Innermost Loop: Inner loop -->
+  <rect x="92" y="84" width="366" height="436" rx="12" fill="#FAF9F5" stroke="#8C877E" stroke-width="1.6"/>
+
+  <!-- ================= INNER LOOP ================= -->
+  <text x="116" y="128" class="sans" font-size="18" fill="#6B655D">内循环</text>
+  <text x="116" y="168" class="sans" font-size="23" font-weight="700" fill="#1F1B16">这次修改是否</text>
+  <text x="116" y="198" class="sans" font-size="23" font-weight="700" fill="#1F1B16">消除了差异？</text>
+
+  <!-- Edit the Rust box -->
+  <rect x="116" y="236" width="174" height="66" rx="11" fill="#EEECFA" stroke="#7A68C4" stroke-width="2"/>
+  <text x="203" y="276" text-anchor="middle" class="sans" font-size="19" font-weight="700" fill="#1F1B16">修改 Rust 代码</text>
+
+  <!-- Arrow: Edit the Rust -> Local checks -->
+  <path d="M 294 269 L 326 269 Q 336 269 336 279 L 336 350" fill="none" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 328 342 L 336 352 L 344 342" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="350" y="344" class="sans" font-size="16.5" fill="#6B655D">检查</text>
+
+  <!-- Local checks box -->
+  <rect x="210" y="362" width="224" height="132" rx="11" fill="#E8E4DA" stroke="#9B968B" stroke-width="1.6"/>
+  <text x="322" y="399" text-anchor="middle" class="sans" font-size="19" font-weight="700" fill="#1F1B16">本地检查</text>
+  <text x="322" y="428" text-anchor="middle" class="sans" font-size="16.5" fill="#2E2A25">
+    <tspan x="322" dy="0">用 Agent 构造的请求</tspan>
+    <tspan x="322" dy="23">或回复，在双版本上</tspan>
+    <tspan x="322" dy="23">同时运行比对</tspan>
+  </text>
+
+  <!-- Arrow: Local checks -> Edit the Rust -->
+  <path d="M 206 428 L 160 428 Q 150 428 150 418 L 150 314" fill="none" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 142 322 L 150 312 L 158 322" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="164" y="344" class="sans" font-size="16.5" fill="#6B655D">仍有差异</text>
+
+  <!-- ================= OUTER LOOP ================= -->
+  <text x="484" y="128" class="sans" font-size="18" fill="#6B655D">外循环</text>
+  <text x="484" y="168" class="sans" font-size="23" font-weight="700" fill="#1F1B16">差异在线上生产</text>
+  <text x="484" y="198" class="sans" font-size="23" font-weight="700" fill="#1F1B16">环境是否已消失？</text>
+
+  <!-- Arrow: Inner loop -> Live traffic -->
+  <path d="M 464 269 L 650 269 Q 660 269 660 279 L 660 350" fill="none" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 652 342 L 660 352 L 668 342" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="484" y="256" class="sans" font-size="16.5" fill="#6B655D">评审并部署</text>
+
+  <!-- Live traffic box -->
+  <rect x="546" y="362" width="224" height="132" rx="11" fill="#E8E4DA" stroke="#9B968B" stroke-width="1.6"/>
+  <text x="658" y="408" text-anchor="middle" class="sans" font-size="19" font-weight="700" fill="#1F1B16">生产流量</text>
+  <text x="658" y="439" text-anchor="middle" class="sans" font-size="16.5" fill="#2E2A25">
+    <tspan x="658" dy="0">经由新旧双版本</tspan>
+    <tspan x="658" dy="24">影子比对</tspan>
+  </text>
+
+  <!-- Arrow: Live traffic -> Inner loop -->
+  <path d="M 542 428 L 468 428" fill="none" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 476 420 L 466 428 L 476 436" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="504" y="402" text-anchor="middle" class="sans" font-size="16" fill="#6B655D">仍有</text>
+  <text x="504" y="421" text-anchor="middle" class="sans" font-size="16" fill="#6B655D">差异</text>
+
+  <!-- ================= MEMORY LOOP ================= -->
+  <text x="822" y="128" class="sans" font-size="18" fill="#6B655D">记忆循环</text>
+  <text x="822" y="168" class="sans" font-size="23" font-weight="700" fill="#1F1B16">为什么这类错误</text>
+  <text x="822" y="198" class="sans" font-size="23" font-weight="700" fill="#1F1B16">反复发生？</text>
+
+  <!-- Arrow: Outer loop -> People's corrections -->
+  <path d="M 800 269 L 998 269 Q 1008 269 1008 279 L 1008 350" fill="none" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 1000 342 L 1008 352 L 1016 342" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="822" y="256" class="sans" font-size="16.5" fill="#6B655D">同类错误反复出现</text>
+
+  <!-- People's corrections box -->
+  <rect x="894" y="362" width="224" height="132" rx="11" fill="#FDFBF7" stroke="#5E5A54" stroke-width="1.8"/>
+  <text x="1006" y="408" text-anchor="middle" class="sans" font-size="19" font-weight="700" fill="#1F1B16">人类工程师纠偏</text>
+  <text x="1006" y="440" text-anchor="middle" class="sans" font-size="16.5" fill="#2E2A25">来自代码评审反馈</text>
+
+  <!-- Arrow: People's corrections -> Outer loop -->
+  <path d="M 890 428 L 804 428" fill="none" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 812 420 L 802 428 L 812 436" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="847" y="402" text-anchor="middle" class="sans" font-size="16" fill="#6B655D">沉淀</text>
+  <text x="847" y="421" text-anchor="middle" class="sans" font-size="16" fill="#6B655D">新规则</text>
+
+  <!-- ================= BOTTOM TIMELINE ================= -->
+  <text x="275" y="608" text-anchor="middle" class="sans" font-size="19" font-weight="700" fill="#1F1B16">不到 1 秒完成比对</text>
+  <text x="630" y="608" text-anchor="middle" class="sans" font-size="19" font-weight="700" fill="#1F1B16">数小时或数天</text>
+  <text x="980" y="608" text-anchor="middle" class="sans" font-size="19" font-weight="700" fill="#1F1B16">随评审纠偏持续沉淀</text>
+
+  <line x1="52" y1="628" x2="1144" y2="628" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 1136 620 L 1146 628 L 1136 636" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="600" y="666" text-anchor="middle" class="sans" font-size="17" fill="#6B655D">每一层外环都能兜住内环漏掉的问题</text>
+</svg>

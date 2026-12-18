@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Full warm-white canvas -->
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#FDFBF7" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Main Title -->
+  <text x="600" y="68" text-anchor="middle" class="sans" font-size="34" font-weight="700" fill="#1F1B16">Claude Cowork 的隔离机制</text>
+
+  <!-- Inner White Card -->
+  <rect x="28" y="108" width="1144" height="538" rx="16" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+
+  <!-- Column Headers -->
+  <text x="315" y="170" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#3F3A34">Hypervisor 层强制执行</text>
+  <text x="315" y="199" text-anchor="middle" class="sans" font-size="16" font-weight="400" fill="#6B655D">客户机内获取 root 权限仍有效</text>
+
+  <text x="881" y="170" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#3F3A34">客户机内部强制执行</text>
+  <text x="881" y="199" text-anchor="middle" class="sans" font-size="16" font-weight="400" fill="#6B655D">客户机内获取 root 权限可绕过</text>
+
+  <!-- Center Vertical Dashed Boundary -->
+  <line x1="600" y1="228" x2="600" y2="612" stroke="#7A746B" stroke-width="2" stroke-dasharray="8 6"/>
+
+  <!-- Upright Vertical Chinese Boundary Label -->
+  <text x="573" y="346" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#6B655D">
+    <tspan x="573" dy="0">客</tspan>
+    <tspan x="573" dy="22">户</tspan>
+    <tspan x="573" dy="22">机</tspan>
+    <tspan x="573" dy="22">内</tspan>
+    <tspan x="573" dy="22">核</tspan>
+    <tspan x="573" dy="22">边</tspan>
+    <tspan x="573" dy="22">界</tspan>
+  </text>
+
+  <!-- Left Column Boxes -->
+  <!-- Box L1 -->
+  <rect x="86" y="230" width="458" height="80" rx="12" fill="#ECE8E0" stroke="#9B958B" stroke-width="2"/>
+  <text x="315" y="263" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#3F3A34">Hypervisor 边界</text>
+  <text x="315" y="290" text-anchor="middle" class="sans" font-size="15" font-weight="400" fill="#5E554A">客户机内存隔离</text>
+
+  <!-- Box L2 -->
+  <rect x="86" y="330" width="458" height="80" rx="12" fill="#ECE8E0" stroke="#9B958B" stroke-width="2"/>
+  <text x="315" y="363" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#3F3A34">vsock</text>
+  <text x="315" y="390" text-anchor="middle" class="sans" font-size="15" font-weight="400" fill="#5E554A">宿主机直连传输，无网络协议栈</text>
+
+  <!-- Right Column Boxes -->
+  <!-- Box R1 -->
+  <rect x="652" y="230" width="458" height="80" rx="12" fill="#ECE8E0" stroke="#9B958B" stroke-width="2"/>
+  <text x="881" y="263" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#3F3A34">seccomp</text>
+  <text x="881" y="290" text-anchor="middle" class="sans" font-size="15" font-weight="400" fill="#5E554A">拦截特定系统调用模式</text>
+
+  <!-- Box R2 -->
+  <rect x="652" y="330" width="458" height="80" rx="12" fill="#ECE8E0" stroke="#9B958B" stroke-width="2"/>
+  <text x="881" y="363" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#3F3A34">挂载命名空间（Mount namespaces）</text>
+  <text x="881" y="390" text-anchor="middle" class="sans" font-size="15" font-weight="400" fill="#5E554A">仅工作区目录可见</text>
+
+  <!-- Box R3 -->
+  <rect x="652" y="430" width="458" height="80" rx="12" fill="#ECE8E0" stroke="#9B958B" stroke-width="2"/>
+  <text x="881" y="463" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#3F3A34">出站代理（Egress proxy）</text>
+  <text x="881" y="490" text-anchor="middle" class="sans" font-size="15" font-weight="400" fill="#5E554A">域名白名单</text>
+
+  <!-- Box R4 -->
+  <rect x="652" y="530" width="458" height="80" rx="12" fill="#ECE8E0" stroke="#9B958B" stroke-width="2"/>
+  <text x="881" y="563" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#3F3A34">单会话独立用户</text>
+  <text x="881" y="590" text-anchor="middle" class="sans" font-size="15" font-weight="400" fill="#5E554A">进程隔离</text>
+</svg>

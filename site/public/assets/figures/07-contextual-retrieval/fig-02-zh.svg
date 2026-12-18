@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+    <filter id="badgeShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#1F1B16" flood-opacity="0.18"/>
+    </filter>
+    <marker id="arrowGrey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1.5 1.5 L 8.5 5 L 1.5 8.5" fill="none" stroke="#8C857B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1.5 1.5 L 8.5 5 L 1.5 8.5" fill="none" stroke="#5B8EC9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <!-- Mini document icon -->
+    <g id="docIcon">
+      <path d="M 0 3 C 0 1.3 1.3 0 3 0 L 21 0 L 30 9 L 30 37 C 30 38.7 28.7 40 27 40 L 3 40 C 1.3 40 0 38.7 0 37 Z" fill="#F8F7F4" stroke="#B5AFA6" stroke-width="1.3"/>
+      <path d="M 21 0 L 21 7 C 21 8.1 21.9 9 23 9 L 30 9" fill="none" stroke="#B5AFA6" stroke-width="1.2"/>
+      <line x1="6" y1="23" x2="24" y2="23" stroke="#D5D0C7" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="6" y1="28" x2="24" y2="28" stroke="#D5D0C7" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="6" y1="33" x2="18" y2="33" stroke="#D5D0C7" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <!-- Highlighted blue document icon -->
+    <g id="docIconBlue">
+      <path d="M 0 3 C 0 1.3 1.3 0 3 0 L 24 0 L 35 11 L 35 41 C 35 42.7 33.7 44 32 44 L 3 44 C 1.3 44 0 42.7 0 41 Z" fill="#EBF4FC" stroke="#5B8EC9" stroke-width="1.6"/>
+      <path d="M 24 0 L 24 9 C 24 10.1 24.9 11 26 11 L 35 11" fill="none" stroke="#5B8EC9" stroke-width="1.4"/>
+      <line x1="7" y1="24" x2="28" y2="24" stroke="#7AAAE0" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="7" y1="30" x2="28" y2="30" stroke="#7AAAE0" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="7" y1="36" x2="21" y2="36" stroke="#7AAAE0" stroke-width="1.6" stroke-linecap="round"/>
+    </g>
+    <!-- Claude starburst badge -->
+    <g id="claudeBadge" filter="url(#badgeShadow)">
+      <rect x="-17" y="-17" width="34" height="34" rx="7" fill="#D96B43"/>
+      <g stroke="#FDFBF7" stroke-width="2.1" stroke-linecap="round">
+        <line x1="0" y1="-10.5" x2="0" y2="-3.2"/>
+        <line x1="0" y1="3.2" x2="0" y2="10.5"/>
+        <line x1="-10.5" y1="0" x2="-3.2" y2="0"/>
+        <line x1="3.2" y1="0" x2="10.5" y2="0"/>
+        <line x1="-7.4" y1="-7.4" x2="-2.3" y2="-2.3"/>
+        <line x1="2.3" y1="2.3" x2="7.4" y2="7.4"/>
+        <line x1="7.4" y1="-7.4" x2="2.3" y2="-2.3"/>
+        <line x1="-2.3" y1="2.3" x2="-7.4" y2="7.4"/>
+        <line x1="-4.1" y1="-9.8" x2="-1.4" y2="-3.2"/>
+        <line x1="1.4" y1="3.2" x2="4.1" y2="9.8"/>
+        <line x1="9.8" y1="-4.1" x2="3.2" y2="-1.4"/>
+        <line x1="-3.2" y1="1.4" x2="-9.8" y2="4.1"/>
+      </g>
+      <circle cx="0" cy="0" r="2.2" fill="#FDFBF7"/>
+    </g>
+    <clipPath id="outerCreamClip">
+      <rect x="16" y="16" width="1168" height="643" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1200" height="675" fill="#FDFBF7" rx="12"/>
+  <rect x="0.5" y="0.5" width="1199" height="674" fill="none" stroke="#EAE5DC" rx="12"/>
+  <rect x="16" y="16" width="1168" height="643" fill="#F4F1EA" rx="10"/>
+
+  <!-- Main Title -->
+  <text x="600" y="68" text-anchor="middle" class="sans" font-size="36" font-weight="700" fill="#141413">语境增强检索预处理流程</text>
+
+  <!-- Left Wide Panel: PREPROCESSING (new) -->
+  <rect x="38" y="106" width="1044" height="530" rx="14" fill="#FFFFFF" stroke="#E8E3D9" stroke-width="1.2"/>
+  <text x="560" y="150" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#1F1B16" letter-spacing="1">预处理阶段（新增语境增强）</text>
+
+  <!-- Right Peek Panel: RUNTIME (clipped cleanly inside warm outer frame) -->
+  <g clip-path="url(#outerCreamClip)">
+    <rect x="1094" y="106" width="120" height="530" rx="14" fill="#FFFFFF" stroke="#E8E3D9" stroke-width="1.2"/>
+  </g>
+
+  <!-- Corpus Box -->
+  <g transform="translate(64, 182)">
+    <rect x="0" y="0" width="200" height="184" rx="8" fill="#FDFBF7" stroke="#A69F95" stroke-width="1.5"/>
+    <text x="100" y="25" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#1F1B16">语料库</text>
+    <g transform="translate(20, 38)">
+      <!-- Background rows faded -->
+      <g opacity="0.16">
+        <use href="#docIcon" x="0" y="0"/>
+        <use href="#docIcon" x="43" y="0"/>
+        <use href="#docIcon" x="86" y="0"/>
+        <use href="#docIcon" x="129" y="0"/>
+      </g>
+      <g opacity="0.28">
+        <use href="#docIcon" x="0" y="22"/>
+        <use href="#docIcon" x="43" y="22"/>
+        <use href="#docIcon" x="86" y="22"/>
+        <use href="#docIcon" x="129" y="22"/>
+      </g>
+      <g opacity="0.45">
+        <use href="#docIcon" x="0" y="44"/>
+        <use href="#docIcon" x="43" y="44"/>
+        <use href="#docIcon" x="86" y="44"/>
+        <use href="#docIcon" x="129" y="44"/>
+      </g>
+      <g opacity="0.62">
+        <use href="#docIcon" x="0" y="66"/>
+        <use href="#docIcon" x="43" y="66"/>
+        <use href="#docIcon" x="86" y="66"/>
+      </g>
+      <g opacity="0.78">
+        <use href="#docIcon" x="0" y="88"/>
+        <use href="#docIcon" x="43" y="88"/>
+        <use href="#docIcon" x="86" y="88"/>
+        <use href="#docIcon" x="129" y="88"/>
+      </g>
+      <!-- Highlighted Blue Document (popped out in 4th col) -->
+      <use href="#docIconBlue" x="122" y="34"/>
+    </g>
+  </g>
+
+  <!-- Blue Arrows: Highlighted Doc -> Chunks 1, 2, X -->
+  <!-- Highlighted doc right edge is at x = 64 + 20 + 122 + 35 = 241, center y = 182 + 38 + 34 + 22 = 276 -->
+  <line x1="241" y1="276" x2="350" y2="276" stroke="#5B8EC9" stroke-width="1.6" marker-end="url(#arrowBlue)"/>
+  <path d="M 304 276 Q 318 276 318 262 L 318 238 Q 318 224 332 224 L 350 224" fill="none" stroke="#5B8EC9" stroke-width="1.6" marker-end="url(#arrowBlue)"/>
+  <path d="M 304 276 Q 318 276 318 290 L 318 326 Q 318 340 332 340 L 350 340" fill="none" stroke="#5B8EC9" stroke-width="1.6" marker-end="url(#arrowBlue)"/>
+
+  <!-- Blue Whole-Document Arrow: Highlighted Doc bottom -> Prompt box bottom -->
+  <!-- Highlighted doc bottom center: x = 64 + 20 + 122 + 17.5 = 223.5, y = 182 + 38 + 34 + 44 = 298 -->
+  <path d="M 223.5 298 L 223.5 376 Q 223.5 390 237.5 390 L 606 390 Q 620 390 620 376 L 620 358" fill="none" stroke="#5B8EC9" stroke-width="1.6" marker-end="url(#arrowBlue)"/>
+
+  <!-- Chunk 1, 2, ..., X boxes -->
+  <g transform="translate(352, 204)">
+    <rect x="0" y="0" width="102" height="40" rx="6" fill="#E3EFFA" stroke="#5B8EC9" stroke-width="1.5"/>
+    <text x="51" y="26" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">文本块 1</text>
+  </g>
+  <g transform="translate(352, 256)">
+    <rect x="0" y="0" width="102" height="40" rx="6" fill="#E3EFFA" stroke="#5B8EC9" stroke-width="1.5"/>
+    <text x="51" y="26" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">文本块 2</text>
+  </g>
+  <text x="403" y="311" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#5E554A">...</text>
+  <g transform="translate(352, 320)">
+    <rect x="0" y="0" width="102" height="40" rx="6" fill="#E3EFFA" stroke="#5B8EC9" stroke-width="1.5"/>
+    <text x="51" y="26" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">文本块 X</text>
+  </g>
+
+  <!-- Merge Blue Arrows: Chunks -> Prompt Box -->
+  <path d="M 454 224 L 468 224 Q 482 224 482 238 L 482 262 Q 482 276 496 276 L 534 276" fill="none" stroke="#5B8EC9" stroke-width="1.6" marker-end="url(#arrowBlue)"/>
+  <line x1="454" y1="276" x2="496" y2="276" stroke="#5B8EC9" stroke-width="1.6"/>
+  <path d="M 454 340 L 468 340 Q 482 340 482 326 L 482 290 Q 482 276 496 276" fill="none" stroke="#5B8EC9" stroke-width="1.6"/>
+
+  <!-- Big Blue Prompt Box + Claude Badge -->
+  <g transform="translate(536, 204)">
+    <rect x="0" y="0" width="190" height="150" rx="8" fill="#E3EFFA" stroke="#5B8EC9" stroke-width="1.6"/>
+    <text x="95" y="54" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#1F1B16">针对每个文本块</text>
+    <text x="95" y="80" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#1F1B16">运行提示词，结合</text>
+    <text x="95" y="106" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#1F1B16">整篇文档为其补充</text>
+    <text x="95" y="132" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#1F1B16">定位语境</text>
+    <use href="#claudeBadge" x="95" y="0"/>
+  </g>
+
+  <!-- Down Blue Arrow: Prompt Box -> Context + Chunk Stack -->
+  <line x1="631" y1="354" x2="631" y2="430" stroke="#5B8EC9" stroke-width="1.6" marker-end="url(#arrowBlue)"/>
+
+  <!-- Annotation Text Left of Context+Chunk Stack -->
+  <text x="410" y="486" text-anchor="middle" class="sans" font-size="14.5" fill="#5E554A">每次调用提示词，Claude 会生成</text>
+  <text x="410" y="508" text-anchor="middle" class="sans" font-size="14.5" fill="#5E554A">50–100 Token 的精简语境说明，</text>
+  <text x="410" y="530" text-anchor="middle" class="sans" font-size="14.5" fill="#5E554A">并将其拼接到对应文本块之前</text>
+
+  <!-- Context + Chunk 1, 2, ..., X boxes -->
+  <g transform="translate(536, 432)">
+    <rect x="0" y="0" width="190" height="40" rx="6" fill="#E3EFFA" stroke="#5B8EC9" stroke-width="1.5"/>
+    <text x="95" y="26" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">语境 1 + 文本块 1</text>
+  </g>
+  <g transform="translate(536, 486)">
+    <rect x="0" y="0" width="190" height="40" rx="6" fill="#E3EFFA" stroke="#5B8EC9" stroke-width="1.5"/>
+    <text x="95" y="26" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">语境 2 + 文本块 2</text>
+  </g>
+  <text x="631" y="541" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#5E554A">...</text>
+  <g transform="translate(536, 548)">
+    <rect x="0" y="0" width="190" height="40" rx="6" fill="#E3EFFA" stroke="#5B8EC9" stroke-width="1.5"/>
+    <text x="95" y="26" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">语境 X + 文本块 X</text>
+  </g>
+
+  <!-- Merge & Split Grey Arrows: Context+Chunks -> Embedding Model & TF-IDF -->
+  <path d="M 726 452 L 740 452 Q 752 452 752 464 L 752 494 Q 752 506 764 506 L 784 506" fill="none" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+  <line x1="726" y1="506" x2="764" y2="506" stroke="#8C857B" stroke-width="1.6"/>
+  <path d="M 726 568 L 740 568 Q 752 568 752 556 L 752 518 Q 752 506 764 506" fill="none" stroke="#8C857B" stroke-width="1.6"/>
+
+  <!-- Split to Embedding Model & TF-IDF -->
+  <path d="M 784 506 L 802 506 Q 814 506 814 494 L 814 460 Q 814 448 826 448 L 848 448" fill="none" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+  <path d="M 802 506 Q 814 506 814 518 L 814 552 Q 814 564 826 564 L 848 564" fill="none" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+
+  <!-- Node: Embedding Model -->
+  <g transform="translate(850, 406)">
+    <rect x="0" y="0" width="106" height="84" rx="7" fill="#EAE6DD" stroke="#78716C" stroke-width="1.5"/>
+    <text x="53" y="37" text-anchor="middle" class="sans" font-size="15.5" font-weight="600" fill="#1F1B16">Embedding</text>
+    <text x="53" y="60" text-anchor="middle" class="sans" font-size="15.5" font-weight="600" fill="#1F1B16">模型</text>
+  </g>
+
+  <!-- Node: TF-IDF -->
+  <g transform="translate(850, 522)">
+    <rect x="0" y="0" width="106" height="84" rx="7" fill="#EAE6DD" stroke="#78716C" stroke-width="1.5"/>
+    <text x="53" y="48" text-anchor="middle" class="sans" font-size="16.5" font-weight="600" fill="#1F1B16">TF-IDF</text>
+  </g>
+
+  <!-- Arrows: Embedding -> Vector DB, TF-IDF -> TF-IDF Index -->
+  <line x1="956" y1="448" x2="1038" y2="448" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+  <text x="997" y="469" text-anchor="middle" class="sans" font-size="13.5" fill="#5E554A">向量表示</text>
+
+  <line x1="956" y1="564" x2="1038" y2="564" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+  <text x="997" y="585" text-anchor="middle" class="sans" font-size="13.5" fill="#5E554A">TF-IDF</text>
+  <text x="997" y="603" text-anchor="middle" class="sans" font-size="13.5" fill="#5E554A">向量</text>
+
+  <!-- Node: Vector Database (straddling right boundary like original) -->
+  <g transform="translate(1040, 406)">
+    <rect x="0" y="0" width="96" height="84" rx="7" fill="#EAE6DD" stroke="#78716C" stroke-width="1.5"/>
+    <text x="48" y="37" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">向量</text>
+    <text x="48" y="60" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">数据库</text>
+  </g>
+
+  <!-- Node: TF-IDF Index -->
+  <g transform="translate(1040, 522)">
+    <rect x="0" y="0" width="96" height="84" rx="7" fill="#EAE6DD" stroke="#78716C" stroke-width="1.5"/>
+    <text x="48" y="37" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">TF-IDF</text>
+    <text x="48" y="60" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">索引</text>
+  </g>
+
+  <!-- Outgoing lines extending toward Runtime (clipped cleanly inside warm frame) -->
+  <line x1="1136" y1="448" x2="1184" y2="448" stroke="#8C857B" stroke-width="1.6"/>
+  <line x1="1136" y1="564" x2="1184" y2="564" stroke="#8C857B" stroke-width="1.6"/>
+
+  <!-- User Query Icon on Right Peek Panel -->
+  <g transform="translate(1148, 260)">
+    <circle cx="0" cy="0" r="17" fill="none" stroke="#6B655D" stroke-width="2"/>
+    <circle cx="0" cy="-4.2" r="5" fill="none" stroke="#6B655D" stroke-width="1.8"/>
+    <path d="M -10 11 C -8.5 4.2 -4.8 2 0 2 C 4.8 2 8.5 4.2 10 11" fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="0" y="36" text-anchor="middle" class="sans" font-size="14.5" font-weight="600" fill="#1F1B16">用户查询</text>
+  </g>
+  <!-- Query routing arrows into Vector DB & TF-IDF Index -->
+  <path d="M 1148 306 L 1148 364 Q 1148 378 1134 378 L 1122 378 Q 1108 378 1108 392 L 1108 403" fill="none" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+  <path d="M 1148 364 L 1148 488 Q 1148 502 1134 502 L 1122 502 Q 1108 502 1108 512 L 1108 519" fill="none" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+</svg>

@@ -70,7 +70,7 @@ Claude 的失败主要表现为两种模式。第一种是 Agent 往往试图一
 
 在构建 Web 应用的场景下，只要我们在提示词中明确要求 Claude 使用浏览器自动化工具，并像真实人类用户一样完成所有测试，它在端到端验证功能方面大多表现相当出色。
 
-![Claude 在测试 claude.ai 克隆应用时通过 Puppeteer MCP 服务器截取的界面截图。](https://assets.claude.com/f94c2257964fb2d623f1e81f874977ebfc0986bc.gif)
+![Claude 通过 Puppeteer MCP 自动化测试自建 claude.ai 克隆应用的实机演示动图](../../assets/figures/13-effective-harnesses-for-long-running-agents/fig-01-en.gif)
 
 > 图注：Claude 在测试 claude.ai 克隆应用时，通过 Puppeteer MCP 服务器截取的界面截图。
 

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#6E685F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Warm white background -->
+  <rect width="1200" height="460" fill="#FDFBF7" rx="14"/>
+  <rect x="1" y="1" width="1198" height="458" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="14"/>
+
+  <!-- Row Dividers -->
+  <line x1="60" y1="168" x2="1014" y2="168" stroke="#E5E0D6" stroke-width="1.5"/>
+  <line x1="60" y1="296" x2="1014" y2="296" stroke="#E5E0D6" stroke-width="1.5"/>
+
+  <!-- ==================== ROW 1: A RULE ==================== -->
+  <text class="sans" x="62" y="96" font-size="19" font-weight="700" fill="#1F1B16">规则</text>
+  <text class="sans" x="62" y="124" font-size="16" fill="#6B655D">用于证明的 Lean</text>
+
+  <!-- Solid continuous bar -->
+  <rect x="288" y="70" width="486" height="40" rx="8" fill="#D3CEC4" stroke="#8E887E" stroke-width="2"/>
+  <text class="sans" x="288" y="140" font-size="16.5" fill="#1F1B16">
+    <tspan font-weight="700">全部写明。</tspan><tspan font-weight="400">检查器现成可用。</tspan>
+  </text>
+
+  <!-- Arrow 1 -->
+  <text class="sans" x="904" y="76" text-anchor="middle" font-size="16" fill="#6B655D">不合规的推导步骤</text>
+  <line x1="786" y1="90" x2="1020" y2="90" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- ==================== ROW 2: EXAMPLES ==================== -->
+  <text class="sans" x="62" y="222" font-size="19" font-weight="700" fill="#1F1B16">示例</text>
+  <text class="sans" x="62" y="250" font-size="16" fill="#6B655D">Bun 的测试集</text>
+
+  <!-- 13 tiles: 3 solid, 1 dashed, 2 solid, 1 dashed, 2 solid, 2 dashed, 1 solid, 1 dashed -->
+  <!-- Each tile w=30, gap=8 -> 13*30 + 12*8 = 390 + 96 = 486 (x=288..774) -->
+  <g transform="translate(288, 196)">
+    <rect x="0"   y="0" width="30" height="40" rx="7" fill="#D3CEC4" stroke="#8E887E" stroke-width="2"/>
+    <rect x="38"  y="0" width="30" height="40" rx="7" fill="#D3CEC4" stroke="#8E887E" stroke-width="2"/>
+    <rect x="76"  y="0" width="30" height="40" rx="7" fill="#D3CEC4" stroke="#8E887E" stroke-width="2"/>
+    <rect x="114" y="0" width="30" height="40" rx="7" fill="none"    stroke="#9E988E" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="152" y="0" width="30" height="40" rx="7" fill="#D3CEC4" stroke="#8E887E" stroke-width="2"/>
+    <rect x="190" y="0" width="30" height="40" rx="7" fill="#D3CEC4" stroke="#8E887E" stroke-width="2"/>
+    <rect x="228" y="0" width="30" height="40" rx="7" fill="none"    stroke="#9E988E" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="266" y="0" width="30" height="40" rx="7" fill="#D3CEC4" stroke="#8E887E" stroke-width="2"/>
+    <rect x="304" y="0" width="30" height="40" rx="7" fill="#D3CEC4" stroke="#8E887E" stroke-width="2"/>
+    <rect x="342" y="0" width="30" height="40" rx="7" fill="none"    stroke="#9E988E" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="380" y="0" width="30" height="40" rx="7" fill="none"    stroke="#9E988E" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="418" y="0" width="30" height="40" rx="7" fill="#D3CEC4" stroke="#8E887E" stroke-width="2"/>
+    <rect x="456" y="0" width="30" height="40" rx="7" fill="none"    stroke="#9E988E" stroke-width="2" stroke-dasharray="5 4"/>
+  </g>
+  <text class="sans" x="288" y="266" font-size="16.5" fill="#1F1B16">
+    <tspan font-weight="700">部分写明。</tspan><tspan font-weight="400">需补充遗漏的用例。</tspan>
+  </text>
+
+  <!-- Arrow 2 -->
+  <text class="sans" x="904" y="202" text-anchor="middle" font-size="16" fill="#6B655D">失败的测试用例</text>
+  <line x1="786" y1="216" x2="1020" y2="216" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- ==================== ROW 3: EXISTING SYSTEM ==================== -->
+  <text class="sans" x="62" y="348" font-size="19" font-weight="700" fill="#1F1B16">既有系统</text>
+  <text class="sans" x="62" y="376" font-size="16" fill="#6B655D">我们的 Python 服务</text>
+
+  <!-- 13 all-dashed tiles -->
+  <g transform="translate(288, 322)" fill="none" stroke="#9E988E" stroke-width="2" stroke-dasharray="5 4">
+    <rect x="0"   y="0" width="30" height="40" rx="7"/>
+    <rect x="38"  y="0" width="30" height="40" rx="7"/>
+    <rect x="76"  y="0" width="30" height="40" rx="7"/>
+    <rect x="114" y="0" width="30" height="40" rx="7"/>
+    <rect x="152" y="0" width="30" height="40" rx="7"/>
+    <rect x="190" y="0" width="30" height="40" rx="7"/>
+    <rect x="228" y="0" width="30" height="40" rx="7"/>
+    <rect x="266" y="0" width="30" height="40" rx="7"/>
+    <rect x="304" y="0" width="30" height="40" rx="7"/>
+    <rect x="342" y="0" width="30" height="40" rx="7"/>
+    <rect x="380" y="0" width="30" height="40" rx="7"/>
+    <rect x="418" y="0" width="30" height="40" rx="7"/>
+    <rect x="456" y="0" width="30" height="40" rx="7"/>
+  </g>
+  <text class="sans" x="288" y="392" font-size="16.5" fill="#1F1B16">
+    <tspan font-weight="700">无现成书面答案。</tspan><tspan font-weight="400">需自建比对检查器。</tspan>
+  </text>
+
+  <!-- Arrow 3 -->
+  <text class="sans" x="904" y="328" text-anchor="middle" font-size="16" fill="#6B655D">新旧实现出现差异之处</text>
+  <line x1="786" y1="342" x2="1020" y2="342" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- ==================== RIGHT: CLAUDE AGENT ==================== -->
+  <rect x="1036" y="62" width="102" height="336" rx="12" fill="#EFEBFB" stroke="#6754C8" stroke-width="2"/>
+  <text class="sans" x="1087" y="224" text-anchor="middle" font-size="18" font-weight="700" fill="#1F1B16">Claude</text>
+  <text class="sans" x="1087" y="248" text-anchor="middle" font-size="18" font-weight="700" fill="#1F1B16">Agent</text>
+</svg>

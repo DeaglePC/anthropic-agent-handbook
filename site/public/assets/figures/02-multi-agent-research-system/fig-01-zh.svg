@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+    <marker id="arrow-right" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M2,1.5 L10,6 L2,10.5" fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-left" viewBox="0 0 12 12" refX="2" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M10,1.5 L2,6 L10,10.5" fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Warm white outer background -->
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#FDFBF7"/>
+
+  <!-- Main Title -->
+  <text x="600" y="60" text-anchor="middle" class="sans" font-size="34" font-weight="700" fill="#141413" letter-spacing="0.5">高级研究系统（Advanced Research）顶层架构</text>
+
+  <!-- Left Panel: Claude.ai Chat -->
+  <rect x="24" y="106" width="328" height="544" rx="22" fill="#EFECE5" stroke="#E5E0D5" stroke-width="1.2"/>
+  <text x="188" y="156" text-anchor="middle" class="sans" font-size="23" font-weight="600" fill="#5E554A">Claude.ai 对话界面</text>
+
+  <!-- Claude Brand Mark -->
+  <rect x="46" y="246" width="44" height="44" rx="10" fill="#D96A42"/>
+  <g transform="translate(68, 268)" stroke="#FDFBF7" stroke-width="2.4" stroke-linecap="round">
+    <line x1="0" y1="-13" x2="0" y2="13"/>
+    <line x1="-13" y1="0" x2="13" y2="0"/>
+    <line x1="-9.2" y1="-9.2" x2="9.2" y2="9.2"/>
+    <line x1="-9.2" y1="9.2" x2="9.2" y2="-9.2"/>
+    <line x1="-5" y1="-12" x2="5" y2="12"/>
+    <line x1="-12" y1="5" x2="12" y2="-5"/>
+    <circle cx="0" cy="0" r="2.6" fill="#FDFBF7" stroke="none"/>
+  </g>
+  <text x="104" y="264" class="sans" font-size="19" font-weight="600" fill="#5E554A">今晚在思考</text>
+  <text x="104" y="289" class="sans" font-size="19" font-weight="600" fill="#5E554A">什么问题？</text>
+
+  <!-- User Avatar -->
+  <g transform="translate(68, 344)">
+    <circle cx="0" cy="0" r="20" fill="none" stroke="#6B655D" stroke-width="1.8"/>
+    <circle cx="0" cy="-5" r="6" fill="none" stroke="#6B655D" stroke-width="1.8"/>
+    <path d="M-11,13 C-10,5 10,5 11,13" fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- User Query Text -->
+  <text x="104" y="336" class="sans" font-size="15.5" font-weight="500" fill="#5E554A">
+    <tspan x="104" dy="0">2025 年美国有哪些正在</tspan>
+    <tspan x="104" dy="24">研发 AI Agent 的公司？</tspan>
+    <tspan x="104" dy="24">请整理一份至少包含 100</tspan>
+    <tspan x="104" dy="24">家公司的清单。每家公司</tspan>
+    <tspan x="104" dy="24">需注明：名称、官网、核</tspan>
+    <tspan x="104" dy="24">心产品、业务简介、所构</tspan>
+    <tspan x="104" dy="24">建的 Agent 类型，以及所</tspan>
+    <tspan x="104" dy="24">属垂直领域 / 行业。</tspan>
+  </text>
+
+  <!-- Connecting Arrows between Left and Right Panels -->
+  <line x1="354" y1="274" x2="482" y2="274" stroke="#6B655D" stroke-width="1.8" marker-end="url(#arrow-right)"/>
+  <text x="418" y="260" text-anchor="middle" class="sans" font-size="15.5" font-weight="600" fill="#5E554A">用户请求</text>
+
+  <line x1="484" y1="428" x2="356" y2="428" stroke="#6B655D" stroke-width="1.8" marker-end="url(#arrow-right)"/>
+  <text x="418" y="414" text-anchor="middle" class="sans" font-size="15.5" font-weight="600" fill="#5E554A">最终报告</text>
+
+  <!-- Right Panel: Multi-agent Research System -->
+  <rect x="488" y="106" width="688" height="544" rx="22" fill="#EFECE5" stroke="#E5E0D5" stroke-width="1.2"/>
+  <text x="832" y="156" text-anchor="middle" class="sans" font-size="23" font-weight="600" fill="#5E554A">多 Agent 研究系统</text>
+
+  <!-- Citations Subagent -->
+  <rect x="520" y="286" width="132" height="76" rx="10" fill="#BFD7F5" stroke="#99B9E3" stroke-width="1.2"/>
+  <text x="586" y="319" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#2E3E54">引用标注</text>
+  <text x="586" y="343" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#2E3E54">子 Agent</text>
+
+  <!-- Lead Agent (Orchestrator) -->
+  <rect x="696" y="246" width="292" height="164" rx="10" fill="#BFD7F5" stroke="#99B9E3" stroke-width="1.2"/>
+  <text x="842" y="284" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#223145">主控 Agent</text>
+  <text x="842" y="310" text-anchor="middle" class="sans" font-size="18" font-weight="600" fill="#33455C">（编排器）</text>
+  <text x="842" y="344" text-anchor="middle" class="sans" font-size="14" font-weight="500" fill="#3C4E66">
+    <tspan x="842" dy="0">工具：搜索工具 + MCP 工具</tspan>
+    <tspan x="842" dy="22">+ 记忆 + run_subagent</tspan>
+    <tspan x="842" dy="22">+ complete_task</tspan>
+  </text>
+
+  <!-- Memory Box -->
+  <rect x="1036" y="286" width="112" height="76" rx="10" fill="#BFD7F5" stroke="#99B9E3" stroke-width="1.2"/>
+  <text x="1092" y="320" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#2E3E54">外部记忆</text>
+  <text x="1092" y="343" text-anchor="middle" class="mono" font-size="13" font-weight="500" fill="#465A75">Memory</text>
+
+  <!-- Horizontal Arrows: Lead -> Citations & Lead <-> Memory -->
+  <line x1="694" y1="324" x2="656" y2="324" stroke="#6B655D" stroke-width="1.8" marker-end="url(#arrow-right)"/>
+  <line x1="992" y1="324" x2="1032" y2="324" stroke="#6B655D" stroke-width="1.8" marker-start="url(#arrow-left)" marker-end="url(#arrow-right)"/>
+
+  <!-- Three Search Subagents -->
+  <!-- Left Search Subagent -->
+  <rect x="530" y="490" width="184" height="58" rx="10" fill="#BFD7F5" stroke="#99B9E3" stroke-width="1.2"/>
+  <text x="622" y="525" text-anchor="middle" class="sans" font-size="16.5" font-weight="600" fill="#2E3E54">搜索子 Agent</text>
+  <!-- Self-loop under Left Search Subagent -->
+  <path d="M558,548 C556,600 622,606 632,554" fill="none" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+
+  <!-- Middle Search Subagent -->
+  <rect x="750" y="490" width="184" height="58" rx="10" fill="#BFD7F5" stroke="#99B9E3" stroke-width="1.2"/>
+  <text x="842" y="525" text-anchor="middle" class="sans" font-size="16.5" font-weight="600" fill="#2E3E54">搜索子 Agent</text>
+  <!-- Self-loop under Middle Search Subagent -->
+  <path d="M778,548 C776,600 842,606 852,554" fill="none" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+
+  <!-- Right Search Subagent -->
+  <rect x="970" y="490" width="184" height="58" rx="10" fill="#BFD7F5" stroke="#99B9E3" stroke-width="1.2"/>
+  <text x="1062" y="525" text-anchor="middle" class="sans" font-size="16.5" font-weight="600" fill="#2E3E54">搜索子 Agent</text>
+  <!-- Self-loop under Right Search Subagent -->
+  <path d="M998,548 C996,600 1062,606 1072,554" fill="none" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+
+  <!-- Bidirectional Parallel Arrows: Lead Agent <-> 3 Search Subagents -->
+  <!-- Left pair -->
+  <line x1="696" y1="412" x2="634" y2="480" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+  <line x1="646" y1="488" x2="708" y2="420" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+
+  <!-- Middle pair -->
+  <line x1="850" y1="414" x2="850" y2="482" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+  <line x1="834" y1="486" x2="834" y2="418" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+
+  <!-- Right pair -->
+  <line x1="988" y1="412" x2="1050" y2="480" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+  <line x1="1038" y1="488" x2="976" y2="420" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+</svg>

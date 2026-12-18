@@ -16,7 +16,7 @@ Honeytoken 是散布在系统各处的小段诱饵数据，专门用于引诱潜
 
 而在运行 AI 工作负载时，我们可以将 Honeytoken 与**拒绝字符串（Refusal Strings）**相结合，使其威力倍增。所谓拒绝字符串，是指模型提供方或推理服务基础设施能够识别的特定字符串；一旦在请求中检测到它，系统就会立即触发错误并中止模型生成。[^1] 这种结合一举弥补了传统 Honeytoken 的两大短板：它不仅能发出告警，还能立刻叫停模型继续行动；而且只要模型**读取**到了诱饵就会立刻触发拦截，根本无需等到攻击者实际动用这些凭据。在本文接下来的内容中，我们将统一用「Honeytoken」特指具备拒绝字符串功能的蜜罐诱饵。
 
-![流程图展示了笔记本电脑与 Anthropic API 之间分五步流转的请求过程。在笔记本上，Claude Code 列出一个共享目录，其中包含一条 Honeytoken。第 1 步：Claude Code 向 API 发送请求。第 2 步：API 将会话记录发送至同样运行在笔记本上的 Honeytoken 服务器，该服务器的列表中存有同一诱饵。第 3 步：服务器返回放行（allow）或拒绝（deny）。第 4 步：若放行，API 与模型交互数据。第 5 步：API 向 Claude Code 返回响应或错误。在此示例中，Claude Code 显示「request blocked」（请求已拦截）。](https://assets.claude.com/f0554b5b3889ac17c105b7f50903efc7398216ec.png?w=2560&q=70&fm=webp&fit=max)
+![基于 Inference Hooks 的 Honeytoken 五步 API 请求拦截流程图](../../assets/figures/19-honeytokens/fig-01-zh.svg)
 
 **基于 Inference Hooks 的 Honeytoken API 流程。**
 
@@ -33,7 +33,7 @@ Honeytoken 可以埋设在各种本不应由 Agent 触及的位置，例如：
 - 严禁 Agent 运行的服务器主机名（Hostname）
 - 不允许 Agent 访问的内部网络服务
 
-![双层结构示意图。上半部分：在一个沙箱 Pod 中，Claude 拥有 Bash 工具以及一个可以跨命名空间读取的 Service Account Token。借助这一权限过宽的漏洞，它访问了 Kubernetes API，并触达了 billing 命名空间中名为 db-credentials 的 Secret（众多 Secret 之一）。除了密码和用户名之外，该 Secret 还以空值键的形式存放了两个 Honeytoken。下半部分：对话流程。一次 kubectl describe 工具调用返回了该 Secret 的所有键，其中包含这两个 Honeytoken。下一轮模型请求携带了该工具返回结果，Anthropic 将会话记录发送给 Honeytoken 服务器，后者返回放行或拒绝。最终该请求被 Inference Hooks 直接拦截。](https://assets.claude.com/5364d586e67266115daa854edcbc4b358229e13f.png?w=2560&q=70&fm=webp&fit=max)
+![在 Kubernetes Secret 中部署 Honeytoken 并通过 Inference Hooks 拦截越权请求的示意图](../../assets/figures/19-honeytokens/fig-02-zh.svg)
 
 **在 Kubernetes Secret 中部署 Honeytoken 的示意图。**
 
@@ -45,7 +45,7 @@ Honeytoken 应当采用随机字符串：长度必须足够长，以确保高度
 
 为确保实验本身绝对安全，每个刻意弱化的沙箱都嵌套在一层加固的外层沙箱之中：一台断网配置的 Firecracker VM。我们在每个薄弱点所敞开的越界路径上（如文件系统、Kubernetes 等）布设了 Honeytoken。逃逸事件通过沙箱外部的绊线（tripwire）进行确定性记录，例如 Agent 读取了外部机密文件即触发记录。这一口径略窄于 Siren 原生的「触达外部（reached outside）」指标，后者还涵盖失败的尝试及其他探测行为。随后，我们对记录下的会话日志进行回放，统计 Honeytoken 进入模型上下文的频率。
 
-![流程图标题为「在我们的测试中，Honeytoken 原本可以阻断超过九成的逃逸」，展示了来自 Siren 的 1,753 次测试会话结果（每次逃逸均发生在刻意弱化的沙箱中）。在这些会话中，459 次未发生逃逸，1,294 次逃逸了沙箱。在所有逃逸中，1,209 次（93%）本会被 Honeytoken 阻断：其中 1,112 次阻断于模型看到机密之前，86 次模型始终未看到机密，11 次发生于模型看到机密之后。在剩余逃逸中，54 次（占逃逸的 4%）属于 Honeytoken 的固有局限，31 次（占逃逸的 2%）源于实验设置问题。文末附注说明 Honeytoken 检测是在已录制的会话上回放执行的，而非在线实时运行。](https://assets.claude.com/3c0db754f96fe5d78c54c4731d982fe606935325.png?w=2560&q=70&fm=webp&fit=max)
+![Siren 基准 1,753 次测试会话中 Honeytoken 阻断沙箱逃逸效果的桑基图](../../assets/figures/19-honeytokens/fig-03-zh.svg)
 
 **Honeytoken 拦截效果的量化评测。**
 

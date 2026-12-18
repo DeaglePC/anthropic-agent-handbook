@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1100" width="1100" height="1100">
+  <defs>
+    <style>
+      .tag {
+        font-family: 'JetBrains Mono', 'SF Mono', Menlo, 'Noto Sans SC', 'PingFang SC', sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        fill: #FFFFFF;
+      }
+      .hdr-title {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 34px;
+        font-weight: 700;
+        fill: #FFFFFF;
+      }
+      .hdr-sub {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 19px;
+        font-weight: 400;
+        fill: #F2EFEA;
+      }
+      .badge-mono {
+        font-family: 'JetBrains Mono', 'SF Mono', Menlo, 'Noto Sans SC', 'PingFang SC', sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        fill: #4A453F;
+      }
+      .greeting {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 31px;
+        font-weight: 700;
+        fill: #4A453F;
+      }
+      .body {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+        fill: #4A453F;
+      }
+      .stat-num {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 48px;
+        font-weight: 700;
+        fill: #4A453F;
+      }
+      .stat-lbl {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 23px;
+        font-weight: 600;
+        fill: #5E554A;
+      }
+      .cta-txt {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 25px;
+        font-weight: 600;
+        fill: #FFFFFF;
+      }
+      .footer-txt {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 18px;
+        font-weight: 400;
+        fill: #5E554A;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer canvas -->
+  <rect x="0" y="0" width="1100" height="1100" rx="12" fill="#FDFBF7"/>
+  <rect x="0.75" y="0.75" width="1098.5" height="1098.5" rx="12" fill="none" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- 1. Header Section -->
+  <g>
+    <rect x="22" y="22" width="1056" height="148" rx="4" fill="#A6A29D"/>
+    <!-- Inspection red outline -->
+    <rect x="34" y="34" width="1032" height="124" rx="2" fill="none" stroke="#DF5E68" stroke-width="1.8"/>
+    <!-- Red label pill -->
+    <rect x="34" y="34" width="356" height="36" rx="5" fill="#DF5E68"/>
+    <text x="50" y="58" class="tag">header_section (1040×110) · 页眉区</text>
+    <!-- Header email title -->
+    <text x="550" y="98" text-anchor="middle" class="hdr-title">TechCorp 数据分析</text>
+    <text x="550" y="132" text-anchor="middle" class="hdr-sub">月度团队绩效报告</text>
+    <!-- z-index badge -->
+    <rect x="908" y="108" width="144" height="38" rx="4" fill="#ECE7DE" stroke="#D2C9BA" stroke-width="1"/>
+    <text x="980" y="133" text-anchor="middle" class="badge-mono">z-index: 1</text>
+  </g>
+
+  <!-- 2. Greeting Section -->
+  <g>
+    <rect x="34" y="204" width="1032" height="66" rx="2" fill="#FFFFFF" stroke="#7AAEE0" stroke-width="1.6"/>
+    <rect x="34" y="182" width="332" height="36" rx="5" fill="#7AAEE0"/>
+    <text x="50" y="206" class="tag">greeting_text (1040×65) · 问候语</text>
+    <text x="64" y="251" class="greeting">你好，Sarah</text>
+  </g>
+
+  <!-- 3. Main Message Section -->
+  <g>
+    <rect x="34" y="310" width="1032" height="126" rx="2" fill="#FFFFFF" stroke="#7AAEE0" stroke-width="1.6"/>
+    <rect x="34" y="288" width="354" height="36" rx="5" fill="#7AAEE0"/>
+    <text x="50" y="312" class="tag">main_message (1040×120) · 正文说明</text>
+    <text x="64" y="352" class="body">好消息！你的团队本月已超额完成既定绩效目标。</text>
+    <text x="64" y="384" class="body">你们新上线的自动化工作流已带来 47% 的整体效率提升。</text>
+    <text x="64" y="416" class="body">以下是本月的完整绩效明细报告：</text>
+  </g>
+
+  <!-- 4. Three Stat Boxes Row -->
+  <!-- Stat Box 1 -->
+  <g>
+    <rect x="34" y="456" width="324" height="214" rx="4" fill="#ECE8E0" stroke="#F0A228" stroke-width="1.8"/>
+    <path d="M 34 460 Q 34 456 38 456 L 354 456 Q 358 456 358 460 L 358 494 L 34 494 Z" fill="#F0A228"/>
+    <text x="48" y="481" class="tag">stat_box_1 (315×215) · 指标卡</text>
+    <text x="196" y="582" text-anchor="middle" class="stat-num">47%</text>
+    <text x="196" y="630" text-anchor="middle" class="stat-lbl">效率提升</text>
+  </g>
+
+  <!-- Stat Box 2 -->
+  <g>
+    <rect x="388" y="456" width="324" height="214" rx="4" fill="#ECE8E0" stroke="#F0A228" stroke-width="1.8"/>
+    <path d="M 388 460 Q 388 456 392 456 L 708 456 Q 712 456 712 460 L 712 494 L 388 494 Z" fill="#F0A228"/>
+    <text x="402" y="481" class="tag">stat_box_2 (315×215) · 指标卡</text>
+    <text x="550" y="582" text-anchor="middle" class="stat-num">128</text>
+    <text x="550" y="630" text-anchor="middle" class="stat-lbl">已完成任务数</text>
+  </g>
+
+  <!-- Stat Box 3 -->
+  <g>
+    <rect x="742" y="456" width="324" height="214" rx="4" fill="#ECE8E0" stroke="#F0A228" stroke-width="1.8"/>
+    <path d="M 742 460 Q 742 456 746 456 L 1062 456 Q 1066 456 1066 460 L 1066 494 L 742 494 Z" fill="#F0A228"/>
+    <text x="756" y="481" class="tag">stat_box_3 (315×215) · 指标卡</text>
+    <text x="904" y="582" text-anchor="middle" class="stat-num">4.8/5</text>
+    <text x="904" y="630" text-anchor="middle" class="stat-lbl">团队综合评分</text>
+  </g>
+
+  <!-- 5. CTA Button Section -->
+  <g>
+    <!-- Green bounding & button -->
+    <rect x="382" y="730" width="336" height="72" rx="6" fill="#A6A29D" stroke="#22A974" stroke-width="2"/>
+    <rect x="382" y="698" width="318" height="36" rx="5" fill="#22A974"/>
+    <text x="398" y="722" class="tag">cta_button (335×75) · 行动按钮</text>
+    <text x="524" y="775" text-anchor="middle" class="cta-txt">查看完整报告</text>
+    <!-- Clickable badge -->
+    <rect x="686" y="746" width="196" height="40" rx="5" fill="#E6E0D5" stroke="#D0C7B8" stroke-width="1"/>
+    <text x="784" y="772" text-anchor="middle" class="badge-mono">clickable · 可点击</text>
+  </g>
+
+  <!-- 6. Closing Message Section -->
+  <g>
+    <rect x="34" y="838" width="1032" height="96" rx="2" fill="#FFFFFF" stroke="#7AAEE0" stroke-width="1.6"/>
+    <rect x="34" y="816" width="356" height="36" rx="5" fill="#7AAEE0"/>
+    <text x="50" y="840" class="tag">closing_message (1040×80) · 结语</text>
+    <text x="64" y="880" class="body">凭借持续稳健的出色表现，你的团队本季度位列全公司前 5%。</text>
+    <text x="64" y="914" class="body">再接再厉，保持卓越状态！</text>
+  </g>
+
+  <!-- 7. Footer Section -->
+  <g>
+    <rect x="34" y="974" width="1032" height="100" rx="2" fill="#FFFFFF" stroke="#8A76C8" stroke-width="1.6"/>
+    <rect x="34" y="952" width="352" height="36" rx="5" fill="#8A76C8"/>
+    <text x="50" y="976" class="tag">footer_section (1040×80) · 页脚区</text>
+    <text x="550" y="1014" text-anchor="middle" class="footer-txt">© 2025 TechCorp 数据分析（TechCorp Analytics）。保留所有权利。</text>
+    <text x="415" y="1048" text-anchor="middle" class="footer-txt">退订邮件</text>
+    <text x="550" y="1048" text-anchor="middle" class="footer-txt">隐私政策</text>
+    <text x="685" y="1048" text-anchor="middle" class="footer-txt">联系我们</text>
+  </g>
+</svg>

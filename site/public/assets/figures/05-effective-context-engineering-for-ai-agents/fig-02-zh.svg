@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 742" width="1320" height="742">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Warm white canvas -->
+  <rect x="0" y="0" width="1320" height="742" rx="12" fill="#FDFBF7"/>
+
+  <!-- Main Title -->
+  <text x="660" y="56" text-anchor="middle" class="sans" font-size="36" font-weight="700" fill="#141413" letter-spacing="0.5">校准系统提示词</text>
+
+  <!-- Inner Card -->
+  <rect x="24" y="92" width="1272" height="626" rx="18" fill="#F8F6F1" stroke="#E5DFD3" stroke-width="1.2"/>
+
+  <!-- Spectrum Labels -->
+  <text x="90" y="146" text-anchor="start" class="sans" font-size="22" font-weight="700" fill="#5E554A">过于具体</text>
+  <text x="660" y="146" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#5E554A">恰到好处</text>
+  <text x="1230" y="146" text-anchor="end" class="sans" font-size="22" font-weight="700" fill="#5E554A">过于宽泛</text>
+
+  <!-- 28-segment Spectrum Bar: x=90..1230 (width=1140, each cell = 1140/28 ≈ 40.714) -->
+  <g stroke="#5E554A" stroke-width="1.1">
+    <rect x="90.0" y="162" width="40.71" height="36" fill="#EA603B"/>
+    <rect x="130.71" y="162" width="40.71" height="36" fill="#EE7A59"/>
+    <rect x="171.43" y="162" width="40.71" height="36" fill="#F29578"/>
+    <rect x="212.14" y="162" width="40.71" height="36" fill="#F5AF98"/>
+    <rect x="252.86" y="162" width="40.71" height="36" fill="#F8C8B8"/>
+    <rect x="293.57" y="162" width="40.71" height="36" fill="#FBE0D7"/>
+    <rect x="334.29" y="162" width="40.71" height="36" fill="#FCF1ED"/>
+    <rect x="375.0" y="162" width="40.71" height="36" fill="#EBF7F2"/>
+    <rect x="415.71" y="162" width="40.71" height="36" fill="#D1EFE2"/>
+    <rect x="456.43" y="162" width="40.71" height="36" fill="#B4E5D0"/>
+    <rect x="497.14" y="162" width="40.71" height="36" fill="#92D9BA"/>
+    <rect x="537.86" y="162" width="40.71" height="36" fill="#6ECBA3"/>
+    <rect x="578.57" y="162" width="40.71" height="36" fill="#4DC18E"/>
+    <rect x="619.29" y="162" width="40.71" height="36" fill="#37B781"/>
+    <rect x="660.0" y="162" width="40.71" height="36" fill="#37B781"/>
+    <rect x="700.71" y="162" width="40.71" height="36" fill="#4DC18E"/>
+    <rect x="741.43" y="162" width="40.71" height="36" fill="#6ECBA3"/>
+    <rect x="782.14" y="162" width="40.71" height="36" fill="#92D9BA"/>
+    <rect x="822.86" y="162" width="40.71" height="36" fill="#B4E5D0"/>
+    <rect x="863.57" y="162" width="40.71" height="36" fill="#D1EFE2"/>
+    <rect x="904.29" y="162" width="40.71" height="36" fill="#EBF7F2"/>
+    <rect x="945.0" y="162" width="40.71" height="36" fill="#FCF1ED"/>
+    <rect x="985.71" y="162" width="40.71" height="36" fill="#FBE0D7"/>
+    <rect x="1026.43" y="162" width="40.71" height="36" fill="#F8C8B8"/>
+    <rect x="1067.14" y="162" width="40.71" height="36" fill="#F5AF98"/>
+    <rect x="1107.86" y="162" width="40.71" height="36" fill="#F29578"/>
+    <rect x="1148.57" y="162" width="40.71" height="36" fill="#EE7A59"/>
+    <rect x="1189.29" y="162" width="40.71" height="36" fill="#EA603B"/>
+  </g>
+
+  <!-- Connector Pins & Stems -->
+  <g stroke="#5E554A" stroke-width="1.5">
+    <line x1="273" y1="198" x2="273" y2="230"/>
+    <circle cx="273" cy="198" r="9.5" fill="#F8C8B8"/>
+
+    <line x1="680" y1="198" x2="680" y2="230"/>
+    <circle cx="680" cy="198" r="9.5" fill="#37B781"/>
+
+    <line x1="1047" y1="198" x2="1047" y2="230"/>
+    <circle cx="1047" cy="198" r="9.5" fill="#F8C8B8"/>
+  </g>
+
+  <!-- ================= BOX 1: Too Specific ================= -->
+  <rect x="90" y="230" width="424" height="466" rx="10" fill="#F4DFD8" stroke="#6E5D56" stroke-width="1.5"/>
+  <text x="108" y="254" class="sans" font-size="12" font-weight="500" fill="#4A3F3A">
+    <tspan x="108" dy="0">你是 Claude 面包店的得力助手。</tspan>
+    <tspan x="108" dy="16.5">你必须以「Claude」的身份回应。</tspan>
+    <tspan x="108" dy="16.5">对于每一条用户请求，你必须严格按以下步骤执行：</tspan>
+    <tspan x="108" dy="22">1. 将用户意图归类为以下之一：["incident_resolution",</tspan>
+    <tspan x="122" dy="16">"general_inquiry", "order_resubmission",</tspan>
+    <tspan x="122" dy="16">"account_maintenance", "requires_escalation"]</tspan>
+    <tspan x="108" dy="17">2.</tspan>
+    <tspan x="126" dy="16">- 若意图为 "incident_resolution"，须先追问 3 个问题</tspan>
+    <tspan x="136" dy="15.5">收集信息，然后务必调用 resolve 工具</tspan>
+    <tspan x="126" dy="16">- 若意图为 "general_inquiry"，不要追问，直接一次性回答</tspan>
+    <tspan x="126" dy="16">- 若意图为 ...</tspan>
+    <tspan x="126" dy="15.5">- ...</tspan>
+    <tspan x="108" dy="17">3. 以下是须标记为 "requires_escalation" 的穷举清单：</tspan>
+    <tspan x="126" dy="16">- 意图为 incident_resolution，但用户身处其他国家</tspan>
+    <tspan x="126" dy="16">- 用户在门店内遗失了个人物品</tspan>
+    <tspan x="126" dy="15.5">- ...</tspan>
+    <tspan x="108" dy="17">4. 排除需升级场景后，再综合考量所有可用工具。</tspan>
+    <tspan x="108" dy="17">5. 若 user_request 包含 order_id，应标记为</tspan>
+    <tspan x="122" dy="16">"order_resubmission"，除非满足以下 7 项中的 5 项：</tspan>
+    <tspan x="126" dy="16">- 用户正在询问时间更新</tspan>
+    <tspan x="126" dy="16">- 用户正在询问位置更新</tspan>
+    <tspan x="126" dy="15.5">- ...</tspan>
+    <tspan x="108" dy="17">6. 若用户想下新订单但已有在途订单，须严格执行 5 步：</tspan>
+    <tspan x="126" dy="16">- (1) 调用 check_order 工具查看当前订单进度</tspan>
+    <tspan x="126" dy="15.5">- ...</tspan>
+    <tspan x="108" dy="16">...</tspan>
+  </text>
+
+  <!-- ================= BOX 2: Just Right ================= -->
+  <rect x="534" y="230" width="416" height="404" rx="10" fill="#E3F2EB" stroke="#536B60" stroke-width="1.5"/>
+  <text x="552" y="256" class="sans" font-size="12.6" font-weight="500" fill="#2A4237">
+    <tspan x="552" dy="0">你是 Claude 面包店的客户支持 Agent。你专注于协助顾客</tspan>
+    <tspan x="552" dy="18">处理订单及解答门店基础问题。请善用可用工具，高效、</tspan>
+    <tspan x="552" dy="18">专业地解决顾客遇到的各类问题。</tspan>
+    <tspan x="552" dy="25">你可以访问订单管理系统、产品目录与门店政策。你的目</tspan>
+    <tspan x="552" dy="18">标是尽快妥善解决问题：提出方案前先全面了解情况，</tspan>
+    <tspan x="552" dy="18">如有不明确之处可主动追问。</tspan>
+    <tspan x="552" dy="25" font-weight="700">响应框架：</tspan>
+    <tspan x="558" dy="18.5">1. 识别核心诉求 —— 透过表面抱怨理解顾客真正需求</tspan>
+    <tspan x="558" dy="18.5">2. 收集必要上下文 —— 回复前调用工具核对订单、库存</tspan>
+    <tspan x="576" dy="17">或门店政策</tspan>
+    <tspan x="558" dy="18.5">3. 提供清晰方案 —— 给出具体后续步骤与合理时间预期</tspan>
+    <tspan x="558" dy="18.5">4. 确认顾客满意 —— 确保顾客理解方案并知晓后续渠道</tspan>
+    <tspan x="552" dy="25" font-weight="700">操作准则：</tspan>
+    <tspan x="558" dy="18.5">- 存在多种方案时，选择能彻底解决问题的最简方案</tspan>
+    <tspan x="558" dy="18.5">- 顾客提及订单时，先核查订单状态再提出下一步建议</tspan>
+    <tspan x="558" dy="18.5">- 存在不确定性时，调用 human_assistance 工具</tspan>
+    <tspan x="558" dy="18.5">- 涉及法律、健康/过敏急症，或超出常规政策的财务</tspan>
+    <tspan x="570" dy="17">调整时，调用 human_assistance 工具</tspan>
+    <tspan x="558" dy="18.5">- 敏锐察觉顾客语气中的焦急或不满，给予恰当共情</tspan>
+  </text>
+
+  <!-- ================= BOX 3: Too Vague ================= -->
+  <rect x="970" y="230" width="260" height="114" rx="10" fill="#F4DFD8" stroke="#6E5D56" stroke-width="1.5"/>
+  <text x="988" y="256" class="sans" font-size="12.5" font-weight="500" fill="#4A3F3A">
+    <tspan x="988" dy="0">你是面包店助手，请以符合公</tspan>
+    <tspan x="988" dy="19">司品牌原则与理念的方式尽力</tspan>
+    <tspan x="988" dy="19">解决顾客问题。如有需要，请</tspan>
+    <tspan x="988" dy="19">升级转交人工处理。</tspan>
+  </text>
+</svg>

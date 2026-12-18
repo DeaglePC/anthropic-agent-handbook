@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 782" width="1200" height="782">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0" y="0" width="1200" height="782" fill="#FDFBF7" rx="12"/>
+  <rect x="1" y="1" width="1198" height="780" fill="none" stroke="#EAE5DC" stroke-width="2" rx="12"/>
+
+  <!-- Outermost Loop: Memory loop (faded) -->
+  <rect x="48" y="40" width="1104" height="624" rx="16" fill="#FAF9F5" stroke="#C8C3B9" stroke-width="1.6"/>
+  <!-- Middle Loop: Outer loop (HIGHLIGHTED) -->
+  <rect x="68" y="60" width="886" height="584" rx="14" fill="#FAF9F5" stroke="#4A4640" stroke-width="2.3"/>
+  <!-- Innermost Loop: Inner loop (faded) -->
+  <rect x="88" y="80" width="198" height="544" rx="12" fill="#FAF9F5" stroke="#C8C3B9" stroke-width="1.6"/>
+
+  <!-- ================= INNER LOOP (FADED) ================= -->
+  <text x="108" y="122" class="sans" font-size="17" fill="#9E9990">内循环</text>
+  <text x="108" y="152" class="sans" font-size="16" fill="#9E9990">
+    <tspan x="108" dy="0">这次修改是否</tspan>
+    <tspan x="108" dy="22">消除了差异？</tspan>
+  </text>
+
+  <!-- Faded Edit the Rust -->
+  <rect x="108" y="218" width="136" height="60" rx="9" fill="#FAF9F5" stroke="#C8C3B9" stroke-width="1.5"/>
+  <text x="176" y="254" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#9E9990">修改 Rust 代码</text>
+
+  <!-- Faded arrow down -->
+  <path d="M 248 248 L 254 248 Q 260 248 260 256 L 260 356" fill="none" stroke="#C8C3B9" stroke-width="1.6"/>
+  <path d="M 252 348 L 260 358 L 268 348" fill="none" stroke="#C8C3B9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Faded Local checks -->
+  <rect x="156" y="366" width="114" height="76" rx="9" fill="#EFECE4" stroke="#D1CCC2" stroke-width="1.5"/>
+  <text x="213" y="399" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#9E9990">本地</text>
+  <text x="213" y="422" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#9E9990">检查</text>
+
+  <!-- Faded arrow up -->
+  <path d="M 152 404 L 132 404 Q 124 404 124 394 L 124 286" fill="none" stroke="#C8C3B9" stroke-width="1.6"/>
+  <path d="M 116 294 L 124 284 L 132 294" fill="none" stroke="#C8C3B9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ================= OUTER LOOP (HIGHLIGHTED) ================= -->
+  <text x="314" y="122" class="sans" font-size="18.5" fill="#6B655D">外循环</text>
+  <text x="314" y="162" class="sans" font-size="24" font-weight="700" fill="#1F1B16">差异在线上生产环境是否已消失？</text>
+
+  <!-- Arrow from Inner loop -> Engineer reviews PR -->
+  <line x1="292" y1="248" x2="332" y2="248" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 324 240 L 334 248 L 324 256" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Box 1: An engineer reviews the PR -->
+  <rect x="342" y="208" width="218" height="80" rx="10" fill="#FDFBF7" stroke="#5E5A54" stroke-width="1.8"/>
+  <text x="451" y="242" text-anchor="middle" class="sans" font-size="19" font-weight="700" fill="#1F1B16">工程师</text>
+  <text x="451" y="268" text-anchor="middle" class="sans" font-size="19" font-weight="700" fill="#1F1B16">评审 PR</text>
+
+  <!-- Arrow -> Merge and deploy -->
+  <line x1="564" y1="248" x2="596" y2="248" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 588 240 L 598 248 L 588 256" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Box 2: Merge and deploy -->
+  <rect x="606" y="208" width="156" height="80" rx="10" fill="#FDFBF7" stroke="#8C877E" stroke-width="1.6"/>
+  <text x="684" y="255" text-anchor="middle" class="sans" font-size="19" font-weight="700" fill="#1F1B16">合并并部署</text>
+
+  <!-- Arrow: Merge and deploy -> Live traffic -->
+  <path d="M 766 248 L 850 248 Q 860 248 860 258 L 860 334" fill="none" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 852 326 L 860 336 L 868 326" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="844" y="324" text-anchor="end" class="sans" font-size="16" fill="#6B655D">先部署测试环境，再上线生产</text>
+
+  <!-- Box 3: Live traffic -->
+  <rect x="580" y="346" width="352" height="122" rx="11" fill="#E8E4DA" stroke="#8C877E" stroke-width="1.8"/>
+  <text x="756" y="388" text-anchor="middle" class="sans" font-size="19.5" font-weight="700" fill="#1F1B16">生产流量</text>
+  <text x="756" y="418" text-anchor="middle" class="sans" font-size="16.5" fill="#2E2A25">
+    <tspan x="756" dy="0">在包含修复的构建版本上运行影子流量，</tspan>
+    <tspan x="756" dy="24">持续监测该差异指纹</tspan>
+  </text>
+
+  <!-- Arrow: Live traffic -> Inner loop (Fingerprint remains) -->
+  <line x1="576" y1="406" x2="298" y2="406" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 306 398 L 296 406 L 306 414" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="330" cy="385" r="6" fill="#C43B3B"/>
+  <text x="344" y="391" class="sans" font-size="17" font-weight="700" fill="#1F1B16">差异指纹仍在</text>
+  <text x="344" y="435" class="sans" font-size="16" fill="#6B655D">退回内循环继续排查</text>
+
+  <!-- Arrow: Live traffic -> Task closes -->
+  <line x1="860" y1="472" x2="860" y2="540" stroke="#6E6A63" stroke-width="1.8"/>
+  <path d="M 852 532 L 860 542 L 868 532" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="536" cy="500" r="6" fill="#2F855A"/>
+  <text x="550" y="506" class="sans" font-size="17" font-weight="700" fill="#1F1B16">连续多次检查确认指纹消失</text>
+  <text x="550" y="531" class="sans" font-size="16" fill="#6B655D">且同类请求仍在持续到达</text>
+
+  <!-- Box 4: Task closes -->
+  <rect x="768" y="550" width="164" height="66" rx="10" fill="#E2F2EA" stroke="#2F855A" stroke-width="2"/>
+  <text x="850" y="590" text-anchor="middle" class="sans" font-size="19.5" font-weight="700" fill="#1F1B16">任务关闭</text>
+
+  <!-- Dashed arrow: Task closes -> Inner loop (It returns later) -->
+  <line x1="762" y1="583" x2="298" y2="583" stroke="#6E6A63" stroke-width="1.8" stroke-dasharray="6 5"/>
+  <path d="M 306 575 L 296 583 L 306 591" fill="none" stroke="#6E6A63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="330" cy="563" r="6" fill="#C43B3B"/>
+  <text x="344" y="569" class="sans" font-size="17" font-weight="700" fill="#1F1B16">日后再次出现</text>
+  <text x="344" y="611" class="sans" font-size="16" fill="#6B655D">讨论串自动重新打开</text>
+
+  <!-- ================= MEMORY LOOP (FADED) ================= -->
+  <text x="972" y="122" class="sans" font-size="17" fill="#9E9990">记忆循环</text>
+  <text x="972" y="152" class="sans" font-size="16" fill="#9E9990">
+    <tspan x="972" dy="0">为什么这类错误</tspan>
+    <tspan x="972" dy="22">反复发生？</tspan>
+  </text>
+
+  <!-- Faded arrow down to People's corrections -->
+  <path d="M 960 248 L 1054 248 Q 1064 248 1064 258 L 1064 358" fill="none" stroke="#C8C3B9" stroke-width="1.8"/>
+  <path d="M 1056 350 L 1064 360 L 1072 350" fill="none" stroke="#C8C3B9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="1002" y="368" width="124" height="76" rx="10" fill="#FAF9F5" stroke="#D1CCC2" stroke-width="1.5"/>
+  <text x="1064" y="401" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#9E9990">人类工程师</text>
+  <text x="1064" y="424" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#9E9990">纠偏</text>
+
+  <!-- Faded arrow back left -->
+  <line x1="998" y1="406" x2="964" y2="406" stroke="#C8C3B9" stroke-width="1.8"/>
+  <path d="M 972 398 L 962 406 L 972 414" fill="none" stroke="#C8C3B9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ================= BOTTOM TIMELINE ================= -->
+  <text x="187" y="710" text-anchor="middle" class="sans" font-size="17" fill="#9E9990">不到 1 秒完成比对</text>
+  <text x="620" y="710" text-anchor="middle" class="sans" font-size="19.5" font-weight="700" fill="#1F1B16">数小时或数天</text>
+  <text x="1054" y="710" text-anchor="middle" class="sans" font-size="17" fill="#9E9990">随评审纠偏沉淀</text>
+
+  <line x1="48" y1="732" x2="1146" y2="732" stroke="#C8C3B9" stroke-width="1.8"/>
+  <path d="M 1138 724 L 1148 732 L 1138 740" fill="none" stroke="#C8C3B9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

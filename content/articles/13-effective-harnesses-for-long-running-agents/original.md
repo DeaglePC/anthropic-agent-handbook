@@ -70,7 +70,7 @@ One final major failure mode that we observed was Claude’s tendency to mark a 
 
 In the case of building a web app, Claude mostly did well at verifying features end-to-end once explicitly prompted to use browser automation tools and do all testing as a human user would.
 
-![Screenshots taken by Claude through the Puppeteer MCP server as it tested the claude.ai clone.](https://assets.claude.com/f94c2257964fb2d623f1e81f874977ebfc0986bc.gif)
+![Screenshots taken by Claude through the Puppeteer MCP server as it tested the claude.ai clone.](../../assets/figures/13-effective-harnesses-for-long-running-agents/fig-01-en.gif)
 
 *Screenshots taken by Claude through the Puppeteer MCP server as it tested the claude.ai clone.*
 

@@ -74,7 +74,9 @@ Claude Code 是一款会自动将上下文拉入提示词的代理式编程助�
 
 在 Anthropic 内部，我们偶尔会把 `CLAUDE.md` 放进 [提示词优化器（Prompt Improver）](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/prompt-improver) 里润色，并常常微调措辞（例如加上「IMPORTANT」或「YOU MUST」来强调关键约束），以提高模型的指令遵循率。
 
-![Claude Code 工具权限白名单界面](https://assets.claude.com/6961243cc6409e41ba93895faded4f4bc1772366.png?w=2560&q=70&fm=webp&fit=max)
+![Claude Code 终端内 /permissions 工具权限白名单配置界面](../../assets/figures/03-claude-code-best-practices/fig-01-en.png)
+
+> 图注：Claude Code 终端实机截屏，展示 /permissions 权限规则面板（Permission rules），支持通过「Add a new rule...」动态新增白名单；示例中已预先放行 Bash(npm run lint)、Bash(npm run test:*)、Bash(npm run typecheck:*)、Bash(tsc --noEmit) 及 WebFetchTool(domain:docs.anthropic.com)，调用这些工具时不再逐次弹出确认提示。
 
 ### c. 精心配置 Claude 的允许工具白名单
 
@@ -181,7 +183,9 @@ Claude Code 不会强迫你遵循某种固定范式，你可以按照最顺手�
 
 与人类工程师一样，Claude 的输出在多轮迭代后会显著精进。第一版或许已经不错，但经过 2-3 轮视觉比对与修正后，成品质感往往会上一个台阶。想要最佳效果，就请把「看见自己输出」的眼睛交给 Claude。
 
-![安全 YOLO 模式示意图](https://assets.claude.com/6ea59a36fe82c2b300bceaf3b880a4b4852c552d.png?w=2560&q=70&fm=webp&fit=max)
+![Claude Code 开启 Bypassing Permissions（跳过权限确认）模式的终端界面](../../assets/figures/03-claude-code-best-practices/fig-02-en.png)
+
+> 图注：Claude Code 终端实机截屏，使用 --dangerously-skip-permissions 启动进入无审批模式（YOLO 模式）后，输入框右下角会以醒目橙黄色显示「Bypassing Permissions」，提示当前会话将跳过所有工具权限确认直接执行操作。
 
 ### d. 安全的 YOLO 模式
 
@@ -202,7 +206,9 @@ Claude Code 不会强迫你遵循某种固定范式，你可以按照最顺手�
 
 在 Anthropic 内部，这种用法已成为新人熟悉代码库的核心上手流程，不仅显著缩短了融入周期，也大大减轻了老员工答疑的负担。它不需要任何特殊提示技巧——直接开口问，Claude 就会自己钻进代码里找答案。
 
-![使用 Claude 操作 Git 的界面示意图](https://assets.claude.com/a08ea13c2359aac0eceacebf2e15f81e8e8ec8d2.png?w=2560&q=70&fm=webp&fit=max)
+![Claude Code 自动执行 Git 状态检查与提交任务的终端界面](../../assets/figures/03-claude-code-best-practices/fig-03-en.png)
+
+> 图注：Claude Code 终端实机截屏，用户输入简短指令 commit 后，Claude 自动调用 Bash 工具依次执行 git status、git diff README.md 与 git log -n 3 检查文件改动与历史提交风格（3 次工具调用共耗时 7.4s），随后进入「Mulling...」思考状态准备生成规范的提交信息（支持随时按 esc 中断）。
 
 ### f. 用 Claude 操作 Git
 
@@ -247,7 +253,9 @@ Anthropic 的研究员和数据科学家经常用 Claude Code 读写 Jupyter Not
 
 Claude 能够推断意图，但它并不会读心术。指令越明确，产出就越贴合你的预期。
 
-![向 Claude 提供图片示例](https://assets.claude.com/75e1b57a0b696e7aafeca1ed5fa6ba7c601a5953.png?w=2560&q=70&fm=webp&fit=max)
+![在 Claude Code 输入框中粘贴图片并发出图表修改指令的终端界面](../../assets/figures/03-claude-code-best-practices/fig-04-en.png)
+
+> 图注：Claude Code 终端实机截屏，演示直接将图片粘贴进提示词输入框的交互方式——输入框内呈现 [Image pasted] 占位标识，并紧接自然语言指令「update the chart to make the bars green」（更新图表并将柱状图改为绿色）。
 
 ### b. 给 Claude 提供图片
 
@@ -259,13 +267,17 @@ Claude 非常擅长理解图片和图表，你可以通过多种方式把视觉�
 
 在以设计稿为基准做 UI 开发，或借助可视化图表定位 Bug、分析数据时，这一技巧尤其好用。即便你没有上传视觉素材，在提示词中向 Claude 明确强调视觉美观度的重要性，依然能起到明显作用。
 
-![使用 Tab 补全快速引用文件](https://assets.claude.com/7372868757dd17b6f2d3fef98d499d7991d89800.png?w=2560&q=70&fm=webp&fit=max)
+![Claude Code 终端内使用 Tab 键补全引用仓库文件路径的界面](../../assets/figures/03-claude-code-best-practices/fig-05-en.png)
+
+> 图注：Claude Code 终端实机截屏，在提示词输入框键入 docker 后触发文件路径补全列表，实时列出并支持上下选中仓库中的匹配文件（如高亮的 Dockerfile-distros.dockerignore，以及 docs/src/languages/docker.md、script/build-docker 等），帮助精准指定目标文件。
 
 ### c. 明确提及希望 Claude 查看或修改的文件
 
 善用 Tab 补全功能，快速精准地引用仓库中任意位置的特定文件或文件夹，帮助 Claude 直奔目标资源，少走弯路。
 
-![向 Claude 提供 URL 示例](https://assets.claude.com/e071de707f209bbaa7f16b593cc7ed0739875dae.png?w=2560&q=70&fm=webp&fit=max)
+![向 Claude Code 提供 GitHub Issue URL 并自动抓取内容与检索代码的终端界面](../../assets/figures/03-claude-code-best-practices/fig-06-en.png)
+
+> 图注：Claude Code 终端实机截屏，用户在提示词中直接提供 GitHub Issue 链接（anthropics/claude-code/issues/427）请求构思修复方案后，Claude 自动调用 Fetch 工具抓取 286.3KB 网页内容（200 OK），总结出需实现的功能要点并随即执行 Search(pattern: "**/utils/permissions/**") 定位相关源码。
 
 ### d. 给 Claude 提供 URL
 

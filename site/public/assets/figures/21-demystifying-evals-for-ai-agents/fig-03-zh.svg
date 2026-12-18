@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .title {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 32px;
+        font-weight: 700;
+        fill: #141413;
+      }
+      .axis-label {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        fill: #5E554A;
+      }
+      .tick-label {
+        font-family: 'JetBrains Mono', 'SF Mono', Menlo, sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        fill: #5E554A;
+      }
+      .legend-text {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 14.5px;
+        font-weight: 600;
+        fill: #4A453F;
+      }
+      .callout-title {
+        font-family: 'JetBrains Mono', 'SF Mono', Menlo, sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        fill: #1F1B16;
+      }
+      .callout-quote {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 14.5px;
+        font-weight: 600;
+        fill: #3A3530;
+      }
+      .callout-body {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        fill: #5E554A;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Canvas Background -->
+  <rect width="1200" height="675" fill="#FDFBF7" rx="12"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="673.5" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="12"/>
+
+  <!-- Main Title -->
+  <text x="600" y="58" text-anchor="middle" class="title">Pass@k 与 Pass^k 的区别</text>
+
+  <!-- Inner Chart Panel -->
+  <rect x="24" y="96" width="1152" height="554" fill="#F5F2EB" stroke="#E5DFD4" stroke-width="1" rx="16"/>
+
+  <!-- Plot Area White Background -->
+  <!-- Plot X: k=1..10 mapped to x=114..1122 (step = 112px). Axis left=104, right=1136 -->
+  <!-- Plot Y: 0%..100% mapped to y=556..140 (height = 416px, 4.16px per %) -->
+  <rect x="104" y="128" width="1032" height="428" fill="#FFFFFF" rx="4"/>
+
+  <!-- Reference Dashed Line at p = 73% (y = 556 - 73*4.16 = 252.3) -->
+  <line x1="104" y1="252.3" x2="1136" y2="252.3" stroke="#9B948B" stroke-width="1.8" stroke-dasharray="9 8"/>
+
+  <!-- Axes -->
+  <g stroke="#6B655D" stroke-width="1.6">
+    <!-- Y Axis -->
+    <line x1="104" y1="128" x2="104" y2="556"/>
+    <!-- X Axis -->
+    <line x1="104" y1="556" x2="1136" y2="556"/>
+    <!-- Y Ticks (inward) -->
+    <line x1="104" y1="140" x2="115" y2="140"/>
+    <line x1="104" y1="244" x2="115" y2="244"/>
+    <line x1="104" y1="348" x2="115" y2="348"/>
+    <line x1="104" y1="452" x2="115" y2="452"/>
+    <!-- X Ticks (downward) -->
+    <line x1="114" y1="556" x2="114" y2="565"/>
+    <line x1="226" y1="556" x2="226" y2="565"/>
+    <line x1="338" y1="556" x2="338" y2="565"/>
+    <line x1="450" y1="556" x2="450" y2="565"/>
+    <line x1="562" y1="556" x2="562" y2="565"/>
+    <line x1="674" y1="556" x2="674" y2="565"/>
+    <line x1="786" y1="556" x2="786" y2="565"/>
+    <line x1="898" y1="556" x2="898" y2="565"/>
+    <line x1="1010" y1="556" x2="1010" y2="565"/>
+    <line x1="1122" y1="556" x2="1122" y2="565"/>
+  </g>
+
+  <!-- Y Tick Labels -->
+  <text x="92" y="145" text-anchor="end" class="tick-label">100</text>
+  <text x="92" y="249" text-anchor="end" class="tick-label">75</text>
+  <text x="92" y="353" text-anchor="end" class="tick-label">50</text>
+  <text x="92" y="457" text-anchor="end" class="tick-label">25</text>
+  <text x="92" y="561" text-anchor="end" class="tick-label">0</text>
+
+  <!-- X Tick Labels -->
+  <text x="114" y="587" text-anchor="middle" class="tick-label">1</text>
+  <text x="226" y="587" text-anchor="middle" class="tick-label">2</text>
+  <text x="338" y="587" text-anchor="middle" class="tick-label">3</text>
+  <text x="450" y="587" text-anchor="middle" class="tick-label">4</text>
+  <text x="562" y="587" text-anchor="middle" class="tick-label">5</text>
+  <text x="674" y="587" text-anchor="middle" class="tick-label">6</text>
+  <text x="786" y="587" text-anchor="middle" class="tick-label">7</text>
+  <text x="898" y="587" text-anchor="middle" class="tick-label">8</text>
+  <text x="1010" y="587" text-anchor="middle" class="tick-label">9</text>
+  <text x="1122" y="587" text-anchor="middle" class="tick-label">10</text>
+
+  <!-- Axis Titles -->
+  <text x="54" y="348" text-anchor="middle" class="axis-label" transform="rotate(-90 54 348)">成功率 (%)</text>
+  <text x="618" y="626" text-anchor="middle" class="axis-label">试验次数 (k)</text>
+
+  <!-- ==================== Curves (p = 0.73) ==================== -->
+  <!-- pass@k points:
+       k=1: 73.0%  -> (114, 252.3)
+       k=2: 92.7%  -> (226, 170.3)
+       k=3: 98.0%  -> (338, 148.2)
+       k=4: 99.5%  -> (450, 142.2)
+       k=5: 99.9%  -> (562, 140.6)
+       k=6: 100.0% -> (674, 140.2)
+       k=7: 100.0% -> (786, 140.0)
+       k=8: 100.0% -> (898, 140.0)
+       k=9: 100.0% -> (1010, 140.0)
+       k=10: 100.0% -> (1122, 140.0)
+  -->
+  <path d="M 114 252.3 C 152 212 188 184 226 170.3 C 264 156.6 300 151.5 338 148.2 C 376 145 412 143.2 450 142.2 C 488 141.2 524 140.8 562 140.6 L 674 140.2 L 786 140 L 898 140 L 1010 140 L 1122 140"
+        fill="none" stroke="#78716C" stroke-width="2"/>
+
+  <!-- pass^k points:
+       k=1: 73.0% -> (114, 252.3)
+       k=2: 53.3% -> (226, 334.3)
+       k=3: 38.9% -> (338, 394.2)
+       k=4: 28.4% -> (450, 437.9)
+       k=5: 20.7% -> (562, 469.8)
+       k=6: 15.1% -> (674, 493.1)
+       k=7: 11.0% -> (786, 510.1)
+       k=8: 8.1%  -> (898, 522.5)
+       k=9: 5.9%  -> (1010, 531.5)
+       k=10: 4.3% -> (1122, 538.1)
+  -->
+  <path d="M 114 252.3 C 152 282 188 309 226 334.3 C 264 358 300 377 338 394.2 C 376 411 412 425 450 437.9 C 488 450 524 460 562 469.8 C 600 479 636 486 674 493.1 C 712 499 748 505 786 510.1 C 824 515 860 519 898 522.5 C 936 526 972 529 1010 531.5 C 1048 534 1084 536 1122 538.1"
+        fill="none" stroke="#78716C" stroke-width="2"/>
+
+  <!-- pass@k Data Markers (Mint Teal) -->
+  <g fill="#7CD3BA" stroke="#4A453F" stroke-width="1.6">
+    <circle cx="114" cy="252.3" r="6.8"/>
+    <circle cx="226" cy="170.3" r="6.8"/>
+    <circle cx="338" cy="148.2" r="6.8"/>
+    <circle cx="450" cy="142.2" r="6.8"/>
+    <circle cx="562" cy="140.6" r="6.8"/>
+    <circle cx="674" cy="140.2" r="6.8"/>
+    <circle cx="786" cy="140.0" r="6.8"/>
+    <circle cx="898" cy="140.0" r="6.8"/>
+    <circle cx="1010" cy="140.0" r="6.8"/>
+    <circle cx="1122" cy="140.0" r="6.8"/>
+  </g>
+
+  <!-- pass^k Data Markers (Terracotta Coral) -->
+  <g fill="#EA845E" stroke="#4A453F" stroke-width="1.6">
+    <circle cx="114" cy="252.3" r="6.8"/>
+    <circle cx="226" cy="334.3" r="6.8"/>
+    <circle cx="338" cy="394.2" r="6.8"/>
+    <circle cx="450" cy="437.9" r="6.8"/>
+    <circle cx="562" cy="469.8" r="6.8"/>
+    <circle cx="674" cy="493.1" r="6.8"/>
+    <circle cx="786" cy="510.1" r="6.8"/>
+    <circle cx="898" cy="522.5" r="6.8"/>
+    <circle cx="1010" cy="531.5" r="6.8"/>
+    <circle cx="1122" cy="538.1" r="6.8"/>
+  </g>
+
+  <!-- ==================== Legend Box (Bottom-Left) ==================== -->
+  <rect x="136" y="454" width="244" height="78" fill="#FAF8F4" stroke="#6B655D" stroke-width="1.5" rx="8"/>
+  <!-- Row 1 -->
+  <line x1="152" y1="478" x2="176" y2="478" stroke="#78716C" stroke-width="2"/>
+  <circle cx="164" cy="478" r="6.5" fill="#7CD3BA" stroke="#4A453F" stroke-width="1.5"/>
+  <text x="188" y="483" class="legend-text">pass@k（至少 1 次成功）</text>
+  <!-- Row 2 -->
+  <line x1="152" y1="510" x2="176" y2="510" stroke="#78716C" stroke-width="2"/>
+  <circle cx="164" cy="510" r="6.5" fill="#EA845E" stroke="#4A453F" stroke-width="1.5"/>
+  <text x="188" y="515" class="legend-text">pass^k（全部成功）</text>
+
+  <!-- ==================== Callout Box 1: pass@k ==================== -->
+  <!-- Arrow pointing up to pass@k curve -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="826" y1="196" x2="826" y2="152"/>
+    <path d="M 819 159 L 826 150 L 833 159"/>
+  </g>
+  <rect x="640" y="196" width="388" height="114" fill="#E6F4EE" stroke="#6B655D" stroke-width="1.5" rx="8"/>
+  <text x="658" y="220" class="callout-title">pass@k</text>
+  <text x="658" y="246" class="callout-quote">“k 次试验中至少有一次成功”</text>
+  <text x="658" y="274" class="callout-body">
+    <tspan x="658" dy="0">随着 k 增大，pass@k 趋近于 100%。</tspan>
+    <tspan x="658" dy="21">试验 3 次时，该 Agent 的 pass@3 达 97%。</tspan>
+  </text>
+
+  <!-- ==================== Callout Box 2: pass^k ==================== -->
+  <rect x="640" y="324" width="388" height="114" fill="#F8ECE7" stroke="#6B655D" stroke-width="1.5" rx="8"/>
+  <text x="658" y="348" class="callout-title">pass^k</text>
+  <text x="658" y="374" class="callout-quote">“全部 k 次试验都必须成功”</text>
+  <text x="658" y="402" class="callout-body">
+    <tspan x="658" dy="0">随着 k 增大，pass^k 趋近于 0%。</tspan>
+    <tspan x="658" dy="21">试验 3 次时，该 Agent 的 pass^3 降至 39%。</tspan>
+  </text>
+  <!-- Arrow pointing down to pass^k curve -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="826" y1="438" x2="826" y2="504"/>
+    <path d="M 819 497 L 826 506 L 833 497"/>
+  </g>
+</svg>

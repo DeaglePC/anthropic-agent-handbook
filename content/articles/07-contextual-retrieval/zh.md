@@ -49,7 +49,7 @@ RAG 系统可以按照以下步骤，将 Embedding 与 BM25 融合起来，从�
 
 通过双管齐下地结合 BM25 与 Embedding 模型，传统 RAG 系统得以兼顾精确术语匹配与宽泛语义理解，输出更全面、准确的检索结果。
 
-![结合 Embedding 与 BM25 的标准 RAG 检索架构](https://assets.claude.com/45603646e979c62349ce27744a940abf30200d57.png?w=2560&q=70&fm=webp&fit=max)
+![结合 Embedding 与 BM25 的标准 RAG 检索架构图](../../assets/figures/07-contextual-retrieval/fig-01-zh.svg)
 
 > 图注：同时使用 Embedding 与 BM25（Best Match 25）检索信息的标准检索增强生成（RAG）系统。TF-IDF（词频-逆文档频率）用于衡量词项重要性，并构成 BM25 的基础。
 
@@ -96,7 +96,7 @@ Please give a short succinct context to situate this chunk within the overall do
 
 在实际工程中，整个预处理流水线如下所示：
 
-![Contextual Retrieval 预处理流程示意图](https://assets.claude.com/2496e7c6fedd7ffaa043895c23a4089638b0c21b.png?w=2560&q=70&fm=webp&fit=max)
+![语境增强检索（Contextual Retrieval）预处理流程示意图](../../assets/figures/07-contextual-retrieval/fig-02-zh.svg)
 
 > 图注：**Contextual Retrieval 是一种能够显著提升检索准确率的预处理技术。**
 
@@ -119,7 +119,7 @@ Please give a short succinct context to situate this chunk within the overall do
 - **Contextual Embeddings 将 Top-20 切块检索失败率降低了 35%**（从 5.7% 降至 3.7%）。
 - **结合 Contextual Embeddings 与 Contextual BM25，将 Top-20 切块检索失败率降低了 49%**（从 5.7% 降至 2.9%）。
 
-![Contextual Embeddings 与 Contextual BM25 组合降低检索失败率对比图](https://assets.claude.com/7f8d739e491fe6b3ba0e6a9c74e4083d760b88c9.png?w=2560&q=70&fm=webp&fit=max)
+![标准检索与语境增强检索平均 Top-20 检索失败率对比柱状图（降低 49%）](../../assets/figures/07-contextual-retrieval/fig-03-zh.svg)
 
 > 图注：**组合使用 Contextual Embeddings 与 Contextual BM25 可将 Top-20 切块检索失败率降低 49%。**
 
@@ -145,7 +145,7 @@ Please give a short succinct context to situate this chunk within the overall do
 3. 由重排模型根据每个切块与查询的相关性和重要程度逐一打分，并从中遴选出得分最高的 Top-K 个切块（实验中我们取 Top-20）；
 4. 将这 Top-K 个切块作为上下文传入生成模型，产出最终回复。
 
-![Contextual Retrieval 与 Reranking 组合架构图](https://assets.claude.com/8f82c6175a64442ceff4334b54fac2ab3436a1d1.png?w=2560&q=70&fm=webp&fit=max)
+![语境增强检索与重排（Reranking）完整组合架构图](../../assets/figures/07-contextual-retrieval/fig-04-zh.svg)
 
 > 图注：**结合 Contextual Retrieval 与 Reranking，最大化检索准确率。**
 
@@ -155,7 +155,7 @@ Please give a short succinct context to situate this chunk within the overall do
 
 具体数据上，我们发现**经重排后的 Contextual Embeddings 与 Contextual BM25 组合，将 Top-20 切块检索失败率降低了高达 67%**（从 5.7% 降至 1.9%）。
 
-![加入 Reranking 后检索失败率降低 67% 对比图](https://assets.claude.com/93a70cfbb7cca35bb8d86ea0a23bdeeb699e8e58.png?w=2560&q=70&fm=webp&fit=max)
+![加入重排后标准检索与语境增强检索平均 Top-20 检索失败率对比柱状图（降低 67%）](../../assets/figures/07-contextual-retrieval/fig-05-zh.svg)
 
 > 图注：**叠加重排后的 Contextual Embeddings 与 Contextual BM25 可将 Top-20 切块检索失败率降低 67%。**
 
@@ -182,6 +182,6 @@ Please give a short succinct context to situate this chunk within the overall do
 
 如需查看 **Retrievals @ 10** 与 **Retrievals @ 5** 的细分结果，以及各个数据集的评测问答示例，请参阅[附录 II](https://assets.anthropic.com/m/1632cded0a125333/original/Contextual-Retrieval-Appendix-2.pdf)。
 
-![各数据集与 Embedding 提供商的 1 减去 Recall@20 详细评测结果](https://assets.claude.com/646a894ec4e6120cade9951a362f685cd2ec89b2.png?w=2560&q=70&fm=webp&fit=max)
+![各数据集与不同 Embedding 提供商在 Top-20 检索失败率指标上的完整细分评测柱状图](../../assets/figures/07-contextual-retrieval/fig-06-zh.svg)
 
 > 图注：**各数据集与不同 Embedding 提供商在 1 减去 Recall@20 指标上的完整评测结果。**

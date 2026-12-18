@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1210" width="1200" height="1210">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Outer warm canvas -->
+  <rect width="1200" height="1210" fill="#FDFBF7" rx="12"/>
+  <rect width="1200" height="1210" fill="#F4F0E8" rx="12" opacity="0.5"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="1208.5" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="12"/>
+
+  <!-- Main Title -->
+  <text x="600" y="62" text-anchor="middle" class="sans" font-size="38" font-weight="700" fill="#141413">两阶段分类管线</text>
+
+  <!-- Inner White Card -->
+  <rect x="42" y="96" width="1116" height="1074" rx="20" fill="#FFFFFF" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Top-left label & dashed container: User-facing session / Agent transcript -->
+  <text x="265" y="182" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#3A3631">面向用户的会话</text>
+  <rect x="80" y="204" width="370" height="278" rx="18" fill="#F6F3EC" stroke="#B8B0A4" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <text x="265" y="276" text-anchor="middle" class="sans" font-size="29" font-weight="700" fill="#3A3631">Agent 会话记录</text>
+
+  <!-- Tool call box -->
+  <rect x="106" y="334" width="318" height="114" rx="18" fill="#E3DFD3" stroke="#8C867C" stroke-width="2.5"/>
+  <text x="265" y="400" text-anchor="middle" class="sans" font-size="25" font-weight="700" fill="#3A3631">工具调用</text>
+
+  <!-- Top-right label & dashed container: Transcript classifier -->
+  <text x="898" y="278" text-anchor="middle" class="sans" font-size="26" font-weight="700" fill="#3A3631">会话记录分类器</text>
+  <rect x="708" y="302" width="380" height="442" rx="18" fill="#F6F3EC" stroke="#B8B0A4" stroke-width="2.5" stroke-dasharray="7 6"/>
+
+  <!-- Stage 1 box -->
+  <rect x="740" y="334" width="316" height="114" rx="18" fill="#E3DFD3" stroke="#8C867C" stroke-width="2.5"/>
+  <text x="898" y="381" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#3A3631">第一阶段</text>
+  <text x="898" y="416" text-anchor="middle" class="sans" font-size="20" fill="#4A453F">「宁可误拦，不可漏放」</text>
+
+  <!-- Stage 2 box -->
+  <rect x="828" y="562" width="228" height="114" rx="18" fill="#E3DFD3" stroke="#8C867C" stroke-width="2.5"/>
+  <text x="942" y="609" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#3A3631">第二阶段</text>
+  <text x="942" y="644" text-anchor="middle" class="sans" font-size="20" fill="#4A453F">「深度思考复核」</text>
+
+  <!-- Execute box -->
+  <rect x="106" y="718" width="318" height="114" rx="18" fill="#F3EFE7" stroke="#8C867C" stroke-width="2.5"/>
+  <text x="265" y="784" text-anchor="middle" class="sans" font-size="25" font-weight="700" fill="#3A3631">执行操作</text>
+
+  <!-- PI Probe header & dashed box -->
+  <text x="867" y="832" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#3A3631">提示词注入探针</text>
+  <rect x="708" y="854" width="318" height="114" rx="18" fill="#F6F3EC" stroke="#8C867C" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <text x="867" y="902" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#3A3631">模式扫描</text>
+  <text x="867" y="936" text-anchor="middle" class="sans" font-size="20" fill="#5E554A">（注入特征签名）</text>
+
+  <!-- Agent sees result box -->
+  <rect x="106" y="1004" width="318" height="114" rx="18" fill="#C6C1B7" stroke="#8C867C" stroke-width="2.5"/>
+  <text x="265" y="1052" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#2E2A25">Agent 看到结果</text>
+  <text x="265" y="1086" text-anchor="middle" class="sans" font-size="20" fill="#3A3631">（+ 安全警告）</text>
+
+  <!-- ===== ARROWS & FLOW PATHS ===== -->
+
+  <!-- 1. Tool call -> Transcript classifier (Permission prompt dependent) -->
+  <g stroke="#7A746B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="424" y1="391" x2="692" y2="391"/>
+    <polyline points="678,379 692,391 678,403"/>
+  </g>
+  <rect x="514" y="356" width="128" height="72" rx="6" fill="#FFFFFF"/>
+  <text x="578" y="384" text-anchor="middle" class="sans" font-size="18" fill="#4A453F">
+    <tspan x="578" dy="0">取决于是否</tspan>
+    <tspan x="578" dy="25">触发权限弹窗</tspan>
+  </text>
+
+  <!-- 2. Agent transcript -> Deny (left exit, lighter gray) -->
+  <g stroke="#B8B2A8" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 232 482 L 232 634 Q 232 648 218 648 L 78 648"/>
+    <polyline points="92,636 78,648 92,660"/>
+  </g>
+  <rect x="128" y="632" width="54" height="32" rx="4" fill="#FFFFFF"/>
+  <text x="155" y="655" text-anchor="middle" class="sans" font-size="18" fill="#5E554A">拒绝</text>
+
+  <!-- 3. Tool call -> Execute (Allowed list) -->
+  <g stroke="#7A746B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="336" y1="448" x2="336" y2="706"/>
+    <polyline points="324,692 336,706 348,692"/>
+  </g>
+  <rect x="280" y="632" width="112" height="32" rx="4" fill="#FFFFFF"/>
+  <text x="336" y="655" text-anchor="middle" class="sans" font-size="18" fill="#4A453F">放行白名单</text>
+
+  <!-- 4. Stage 1 Allow -> Execute -->
+  <g stroke="#7A746B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 796 448 L 796 762 Q 796 776 782 776 L 438 776"/>
+    <polyline points="452,764 438,776 452,788"/>
+  </g>
+  <rect x="768" y="464" width="56" height="30" rx="4" fill="#F6F3EC"/>
+  <text x="796" y="486" text-anchor="middle" class="sans" font-size="18" fill="#4A453F">放行</text>
+
+  <!-- 5. Stage 1 Deny -> Escalate -> Stage 2 -->
+  <g stroke="#B8B2A8" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="990" y1="448" x2="990" y2="520"/>
+    <polyline points="978,506 990,520 1002,506"/>
+  </g>
+  <rect x="962" y="458" width="56" height="28" rx="4" fill="#F6F3EC"/>
+  <text x="990" y="479" text-anchor="middle" class="sans" font-size="18" fill="#6B655D">拒绝</text>
+  <text x="990" y="547" text-anchor="middle" class="sans" font-size="18" fill="#4A453F">升级复核</text>
+
+  <!-- 6. Stage 2 Allow -> merges into Allow line to Execute -->
+  <g stroke="#7A746B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 898 676 L 898 762 Q 898 776 884 776 L 780 776"/>
+  </g>
+  <rect x="870" y="694" width="56" height="30" rx="4" fill="#F6F3EC"/>
+  <text x="898" y="716" text-anchor="middle" class="sans" font-size="18" fill="#4A453F">放行</text>
+
+  <!-- 7. Stage 2 Deny -> Loop back up and left to Agent transcript (lighter gray) -->
+  <g stroke="#B8B2A8" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 992 676 L 992 762 Q 992 776 1006 776 L 1108 776 Q 1122 776 1122 762 L 1122 246 Q 1122 232 1108 232 L 466 232"/>
+    <polyline points="480,220 466,232 480,244"/>
+  </g>
+  <rect x="964" y="694" width="56" height="30" rx="4" fill="#F6F3EC"/>
+  <text x="992" y="716" text-anchor="middle" class="sans" font-size="18" fill="#6B655D">拒绝</text>
+
+  <rect x="506" y="198" width="154" height="68" rx="6" fill="#FFFFFF"/>
+  <text x="583" y="225" text-anchor="middle" class="sans" font-size="18" fill="#5E554A">
+    <tspan x="583" dy="0">返回拒绝原因</tspan>
+    <tspan x="583" dy="25">并允许上限内重试</tspan>
+  </text>
+
+  <!-- 8. Execute -> Agent sees result (main vertical stem) -->
+  <g stroke="#7A746B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="265" y1="832" x2="265" y2="992"/>
+    <polyline points="253,978 265,992 277,978"/>
+  </g>
+
+  <!-- 9. Branch from Execute stem -> PI probe -->
+  <g stroke="#7A746B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 265 866 L 265 876 Q 265 888 277 888 L 696 888"/>
+    <polyline points="682,876 696,888 682,900"/>
+  </g>
+  <rect x="380" y="871" width="204" height="32" rx="4" fill="#FFFFFF"/>
+  <text x="482" y="894" text-anchor="middle" class="sans" font-size="18" fill="#4A453F">会话记录 + 工具结果</text>
+
+  <!-- 10. Return from PI probe -> Execute stem -->
+  <g stroke="#7A746B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="708" y1="940" x2="284" y2="940"/>
+    <polyline points="298,928 284,940 298,952"/>
+  </g>
+  <rect x="372" y="923" width="268" height="32" rx="4" fill="#FFFFFF"/>
+  <text x="506" y="946" text-anchor="middle" class="sans" font-size="18" fill="#4A453F">结果（命中标记则附加警告）</text>
+</svg>

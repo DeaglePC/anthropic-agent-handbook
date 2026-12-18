@@ -77,7 +77,7 @@
 - **航空领域**：启用「think」工具并搭配优化提示词后，pass^1 指标达到 0.570，远高于基线的 0.370——相对提升高达 54%；
 - **零售领域**：仅启用「think」工具（无需额外提示词）便取得 0.812 的成绩，高于基线的 0.783。
 
-![展示 Claude 3.7 Sonnet 在 τ-Bench 航空领域评测中四种配置表现的折线图](https://assets.claude.com/19bd5780c165102970e07ef83f7d62ea41a4e6db.jpg?w=2560&q=70&fm=webp&fit=max)
+![Claude 3.7 Sonnet 在 τ-Bench 航空领域任务中四种配置下 Pass^k 性能对比折线图](../../assets/figures/09-claude-think-tool/fig-01-zh.svg)
 
 > 图注：Claude 3.7 Sonnet 在 τ-Bench 航空领域评测中四种不同配置下的性能表现。
 
@@ -143,7 +143,7 @@ User wants to book 3 tickets to NYC with 2 checked bags each
 
 在零售领域，我们也同样测试了多种配置，以厘清不同方案的具体作用：
 
-![展示 Claude 3.7 Sonnet 在 τ-Bench 零售领域评测中三种配置表现的折线图](https://assets.claude.com/ea49a39896257476b62793ac89d79373c8b8f3ef.jpg?w=2560&q=70&fm=webp&fit=max)
+![Claude 3.7 Sonnet 在 τ-Bench 零售领域任务中三种配置下 Pass^k 性能对比折线图](../../assets/figures/09-claude-think-tool/fig-02-zh.svg)
 
 > 图注：Claude 3.7 Sonnet 在 τ-Bench 零售领域评测中三种不同配置下的性能表现。
 

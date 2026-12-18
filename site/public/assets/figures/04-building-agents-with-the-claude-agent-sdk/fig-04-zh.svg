@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .lang {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+        fill: #5E554A;
+      }
+      .lang-sub {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 15px;
+        font-weight: 500;
+        fill: #8A8176;
+      }
+      .code {
+        font-family: 'JetBrains Mono', 'SF Mono', Menlo, 'Noto Sans SC', 'PingFang SC', monospace;
+        font-size: 18px;
+        font-weight: 400;
+        fill: #3D3934;
+      }
+      .kw { fill: #356798; }
+      .str { fill: #2A855C; }
+      .cls { fill: #6B539A; }
+      .num { fill: #B84A4A; }
+      .cmt {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 16.5px;
+        fill: #9A4D55;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer canvas -->
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#FDFBF7"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="673.5" rx="12" fill="none" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Inner card -->
+  <rect x="24" y="22" width="1152" height="631" rx="16" fill="#FFFFFF" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="68" y="68" class="lang">JavaScript</text>
+  <rect x="190" y="47" width="218" height="28" rx="14" fill="#F3ECE1" stroke="#DDD6CA" stroke-width="1"/>
+  <text x="299" y="66" text-anchor="middle" class="lang-sub">自动生成的收件箱过滤规则</text>
+  <line x1="68" y1="88" x2="1132" y2="88" stroke="#EFEAE2" stroke-width="1.2"/>
+
+  <!-- Code block (20 lines, 25.5px line height, ends at y=624 well inside y=653) -->
+  <text x="68" y="122" class="code" xml:space="preserve"><tspan class="kw">async function</tspan> onEmailReceived(email) {</text>
+
+  <text x="68" y="148" class="code" xml:space="preserve">  <tspan class="kw">const</tspan> isFromCustomer = email.from.includes(<tspan class="str">'@customer.com'</tspan>) ||</text>
+  <text x="68" y="174" class="code" xml:space="preserve">                         contacts.clients.some(client =&gt; client.email === email.from);</text>
+
+  <text x="68" y="202" class="code" xml:space="preserve">  <tspan class="kw">if</tspan> (!isFromCustomer) <tspan class="kw">return</tspan>;</text>
+
+  <text x="68" y="232" class="code" xml:space="preserve">  <tspan class="kw">const</tspan> isUrgent = <tspan class="kw">await</tspan> askLLM(</text>
+  <text x="68" y="258" class="code" xml:space="preserve">    <tspan class="str">`这封邮件是否紧急：${renderEmail(email)}，请返回 TRUE 或 FALSE`</tspan></text>
+  <text x="68" y="284" class="code" xml:space="preserve">  );</text>
+
+  <text x="68" y="314" class="code" xml:space="preserve">  <tspan class="kw">if</tspan> (isUrgent === <tspan class="str">"TRUE"</tspan> &amp;&amp; isFromCustomer) {</text>
+
+  <text x="68" y="342" class="code" xml:space="preserve">    forwardEmail(email, {</text>
+  <text x="68" y="368" class="code" xml:space="preserve">      to: <tspan class="str">'teamlead@company.com'</tspan>,</text>
+  <text x="68" y="394" class="code" xml:space="preserve">      addNote: <tspan class="str">'自动转发：紧急客户邮件，需立即关注处理'</tspan>,</text>
+  <text x="68" y="420" class="code" xml:space="preserve">      preserveAttachments: <tspan class="kw">true</tspan></text>
+  <text x="68" y="446" class="code" xml:space="preserve">    });</text>
+
+  <text x="68" y="476" class="code" xml:space="preserve">    createTask({</text>
+  <text x="68" y="502" class="code" xml:space="preserve">      title: <tspan class="str">`紧急：回复 ${email.from}`</tspan>,</text>
+  <text x="68" y="528" class="code" xml:space="preserve">      priority: <tspan class="str">'high'</tspan>,</text>
+  <text x="68" y="554" class="code" xml:space="preserve">      dueDate: <tspan class="kw">new</tspan> <tspan class="cls">Date</tspan>(<tspan class="cls">Date</tspan>.now() + <tspan class="num">2</tspan> * <tspan class="num">60</tspan> * <tspan class="num">60</tspan> * <tspan class="num">1000</tspan>) <tspan class="cmt">// 2 小时后截止</tspan></text>
+  <text x="68" y="580" class="code" xml:space="preserve">    });</text>
+
+  <text x="68" y="606" class="code" xml:space="preserve">  }</text>
+  <text x="68" y="632" class="code" xml:space="preserve">}</text>
+</svg>

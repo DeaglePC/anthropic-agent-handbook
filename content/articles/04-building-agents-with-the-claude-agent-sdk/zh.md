@@ -37,7 +37,7 @@ Claude Code 背后的 [核心设计原则](https://www.youtube.com/watch?v=vLIDH
 
 在 Claude Code 中，Claude 通常运转在一个特定的反馈闭环里：**收集上下文（Gather Context） → 采取行动（Take Action） → [验证成果（Verify Work）](https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills) → 不断重复（Repeat）**。
 
-![Agent 反馈循环示意图](https://assets.claude.com/763dc701846eff87b732b17b595de0a653bb356a.png)
+![Claude Agent SDK 核心循环示意图：收集上下文、采取行动、验证成果并循环迭代](../../assets/figures/04-building-agents-with-the-claude-agent-sdk/fig-01-zh.svg)
 
 > 图注：Agent 通常运转在一个固定的反馈循环中：收集上下文 → 采取行动 → 验证成果 → 重复迭代。
 
@@ -55,7 +55,7 @@ Claude Code 背后的 [核心设计原则](https://www.youtube.com/watch?v=vLIDH
 
 以邮件 Agent 为例，我们可以将历史往来邮件存放在名为 `Conversations` 的文件夹中；当用户问及过往沟通记录时，Agent 就能直接检索该目录获取所需上下文。
 
-![邮件 Agent 利用文件系统与代理式搜索收集上下文](https://assets.claude.com/a91e04b09aba7e55240bf37c4010a504a223b493.jpg)
+![邮件 Agent 历史对话文件夹目录结构示意图](../../assets/figures/04-building-agents-with-the-claude-agent-sdk/fig-02-zh.svg)
 
 ### 语义搜索
 
@@ -89,7 +89,7 @@ Bash 是极其强大的通用工具，让 Agent 能够借助计算机完成高�
 
 在邮件 Agent 场景里，用户的关键信息可能藏在邮件附件中。Claude 可以直接编写并执行脚本，将 PDF 附件下载下来、转换为纯文本，再从中检索提取出关键信息，如下图所示：
 
-![Agent 利用 Bash 与脚本下载、转换并检索 PDF 邮件附件](https://assets.claude.com/c44b34583ec8f28939730d703426e416857476ad.jpg)
+![Agent 利用 Bash 命令行脚本解析并检索 PDF 附件内容的示意图](../../assets/figures/04-building-agents-with-the-claude-agent-sdk/fig-03-zh.svg)
 
 ### 代码生成
 
@@ -101,7 +101,7 @@ Claude Agent SDK 极其擅长代码生成——这背后有充分的工程原因
 
 回到我们的邮件 Agent：如果希望支持用户为收件箱自定义自动化过滤规则，我们完全可以让 Agent 生成一段事件触发代码来实现：
 
-![邮件 Agent 通过生成代码来实现自定义收件规则](https://assets.claude.com/847da10e0883a86d53f29e45747a36ab6a704446.jpg)
+![邮件 Agent 自动生成 JavaScript 收件箱过滤规则代码的示意图](../../assets/figures/04-building-agents-with-the-claude-agent-sdk/fig-04-zh.svg)
 
 ### MCP 集成
 
@@ -138,7 +138,7 @@ Claude Agent SDK 通过对自身产出进行评估，完成整个代理式闭环
 
 借助 Playwright 这类 MCP Server，你可以将整套视觉反馈闭环完全自动化——在 Agent 工作流内部自动完成 HTML 渲染截图、多视口尺寸采样，乃至交互元素测试。
 
-![Claude 对 Agent 生成的邮件正文提供视觉反馈](https://assets.claude.com/9b2ef8d28db1e66530e35fdad0ca91e8e3b86aeb.jpg)
+![Claude 对 Agent 生成的 HTML 邮件进行区域标注与视觉反馈校验的示意图](../../assets/figures/04-building-agents-with-the-claude-agent-sdk/fig-05-zh.svg)
 
 > 图注：来自大语言模型（LLM）的视觉反馈能够为 Agent 提供极具价值的改进指引。
 

@@ -18,7 +18,7 @@
 
 Managed Agents 遵循了同样的设计范式。我们将 Agent 的核心组件进行了虚拟化抽象：**Session**（记录一切已发生事件的只追加日志）、**Harness**（调用 Claude 并将 Claude 的工具调用路由至对应基础设施的执行循环），以及 **Sandbox**（供 Claude 运行代码与编辑文件的执行环境）。这种设计允许我们任意替换其中任何一个组件的底层实现，而不会惊动其他部分。我们对这些接口的形态有着明确主张，而对接口背后运行什么实现则保持开放。
 
-![Managed Agents 虚拟化架构示意：将 Session、Harness 与 Sandbox 抽象为独立接口](https://assets.claude.com/903b624ada206b10753a24c6a1367e74a869165d.png?w=2560&q=70&fm=webp&fit=max)
+![Managed Agents 虚拟化架构图：运行框架（Harness）与会话、沙箱、工具及编排层的接口交互](../../assets/figures/15-managed-agents/fig-01-zh.svg)
 
 ## 别养「宠物」服务器
 
@@ -38,7 +38,7 @@ Managed Agents 遵循了同样的设计范式。我们将 Agent 的核心组件�
 
 **从 Harness 故障中恢复。** Harness 本身也变成了「牲畜」。由于 Session 日志独立存放在 Harness 外部，Harness 内部没有任何状态需要在崩溃后幸存。一旦某个 Harness 实例失效，只需用 `wake(sessionId)` 拉起一个新实例，通过 `getSession(id)` 拉回事件日志，便可从最后一条事件无缝续跑。在 Agent 循环运行期间，Harness 通过 `emitEvent(id, event)` 持续向 Session 写入事件，以留下持久化的完整记录。
 
-![解耦后的架构：Harness 位于容器外侧，Session 日志独立持久化，Sandbox 作为工具被调用](https://assets.claude.com/7e932a72d45541a6a8a7585181f10efbf018d5c8.png?w=2560&q=70&fm=webp&fit=max)
+![Managed Agents 核心组件接口定义（伪代码）与常见实现方式对照表](../../assets/figures/15-managed-agents/fig-02-zh.svg)
 
 **安全边界。** 在强耦合设计下，Claude 生成的任意不可信代码都与敏感凭据运行在同一个容器里——攻击者只要通过一次提示词注入说服 Claude 读取自己的环境变量，就能得手。一旦攻击者拿到这些 Token，他们就能拉起全新且不受限的 Session 并向其委派任意任务。收窄权限范围固然是显而易见的缓解手段，但这种思路本质上又在假设「Claude 拿有限 Token 干不了坏事」——而 Claude 正变得越来越聪明。治本的结构性方案，是确保凭据 Token 从物理架构上就绝不可能被运行 Claude 生成代码的 Sandbox 触及。
 
@@ -50,7 +50,7 @@ Managed Agents 遵循了同样的设计范式。我们将 Agent 的核心组件�
 
 但是，不可逆地选择性保留或丢弃上下文很容易引发故障——我们很难提前预判未来的轮次究竟会需要哪些 Token。一旦消息在压缩步骤中被转换，Harness 就会把已被压缩的原始消息从 Claude 的 Context Window 中移除；除非它们另行存盘，否则便再也无法找回。已有[前人研究](https://arxiv.org/pdf/2512.24601)探索过解决之道：将上下文作为独立对象存放在 Context Window **外部**。例如，可以把上下文存为 REPL 中的一个对象，让 LLM 通过编写代码以编程方式对其进行过滤或切片读取。
 
-![Session 作为独立于 Context Window 之外的持久化事件日志，Harness 可按需切片检索与转换](https://assets.claude.com/62203b5b91fee236b0e2752e96ff564044bcbc2a.png?w=2560&q=70&fm=webp&fit=max)
+![会话（Session）与运行框架（Harness）通过事件流与 getEvents 接口解耦交互示意图](../../assets/figures/15-managed-agents/fig-03-zh.svg)
 
 在 Managed Agents 中，Session 提供了同样的核心优势——它正是那个驻留在 Claude Context Window 之外的上下文对象。不同的是，上下文并非临时寄存在 Sandbox 或 REPL 里，而是持久化地保存在 Session 日志中。借助 `getEvents()` 接口，「大脑」可以按位置切片灵活检索事件流：既可以从上次读到的地方接着往下读，也可以回退几条事件查看某个关键时刻的前因后果，或是在执行某项动作前重新翻阅相关上下文。
 
@@ -68,7 +68,7 @@ Managed Agents 遵循了同样的设计范式。我们将 Agent 的核心组件�
 
 将「大脑」与「手」解耦后，每一双「手」都抽象成了统一的工具调用接口 `execute(name, input) → string`——传入工具名称与输入参数，返回一段字符串。这套极简接口可以无缝承接任意自定义工具、任意 MCP 服务器以及我们自研的官方工具。Harness 根本无需关心底层 Sandbox 究竟是一台容器、一部手机，还是一个宝可梦模拟器。而且由于没有任何一双「手」与特定「大脑」绑死，不同的「大脑」之间甚至可以彼此传递、交接同一双「手」。
 
-![多「大脑」与多双「手」的解耦拓扑：无状态 Harness 按需接入多样化执行环境](https://assets.claude.com/1dff25b906f1c276cfb27c2a36638b1128dc4d2a.png?w=2560&q=70&fm=webp&fit=max)
+![多运行框架（Harness）与多沙箱（Sandbox）解耦拓扑示意图](../../assets/figures/15-managed-agents/fig-04-zh.svg)
 
 ## 总结
 

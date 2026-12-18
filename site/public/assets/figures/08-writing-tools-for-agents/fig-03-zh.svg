@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Warm ivory canvas -->
+  <rect width="1200" height="675" rx="12" fill="#FDFBF7"/>
+
+  <!-- Chart Title -->
+  <text x="600" y="68" text-anchor="middle" class="sans" font-size="34" font-weight="700" fill="#141413">Asana 工具</text>
+
+  <!-- Horizontal Gridlines (Plot: x=335..925, y=132..572, height=440 -> 4.4px per 1%) -->
+  <g stroke="#ECE7DE" stroke-width="1.5">
+    <line x1="335" y1="132" x2="925" y2="132"/>
+    <line x1="335" y1="220" x2="925" y2="220"/>
+    <line x1="335" y1="308" x2="925" y2="308"/>
+    <line x1="335" y1="396" x2="925" y2="396"/>
+    <line x1="335" y1="484" x2="925" y2="484"/>
+  </g>
+
+  <!-- Y-Axis Labels -->
+  <g class="sans" font-size="18" fill="#1F1B16" text-anchor="end">
+    <text x="308" y="138">100</text>
+    <text x="308" y="226">80</text>
+    <text x="308" y="314">60</text>
+    <text x="308" y="402">40</text>
+    <text x="308" y="490">20</text>
+    <text x="308" y="578">0</text>
+  </g>
+
+  <!-- Y-Axis Title (rotated) -->
+  <text x="242" y="352" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#141413" transform="rotate(-90 242 352)">测试集准确率（%）</text>
+
+  <!-- Bar 1: Human-written MCP server = 79.6% (height = 350.24, y = 221.76) -->
+  <path d="M 390 572 V 229.76 A 8 8 0 0 1 398 221.76 H 586 A 8 8 0 0 1 594 229.76 V 572 Z" fill="#E8A4BC"/>
+  <text x="492" y="210" text-anchor="middle" class="sans" font-size="19" font-weight="600" fill="#1F1B16">79.6%</text>
+
+  <!-- Bar 2: Claude-optimized MCP server = 85.7% (height = 377.08, y = 194.92) -->
+  <path d="M 662 572 V 202.92 A 8 8 0 0 1 670 194.92 H 858 A 8 8 0 0 1 866 202.92 V 572 Z" fill="#EA754A"/>
+  <text x="764" y="183" text-anchor="middle" class="sans" font-size="19" font-weight="600" fill="#1F1B16">85.7%</text>
+
+  <!-- Axes Lines -->
+  <polyline points="335,116 335,572 925,572" fill="none" stroke="#141413" stroke-width="2.5" stroke-linecap="square"/>
+
+  <!-- X-Axis Labels -->
+  <g class="sans" font-size="18.5" font-weight="500" fill="#1F1B16" text-anchor="middle">
+    <text x="492" y="606">人工编写的<tspan x="492" dy="26">MCP 服务器</tspan></text>
+    <text x="764" y="606">经 Claude 优化的<tspan x="764" dy="26">MCP 服务器</tspan></text>
+  </g>
+</svg>

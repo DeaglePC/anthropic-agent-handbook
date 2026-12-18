@@ -24,7 +24,7 @@
 - 面向 Token 效率优化工具返回值
 - 运用提示词工程打磨工具描述与规范
 
-![展示工程师如何借助 Claude Code 评测 Agent 工具效能的示意图。](https://assets.claude.com/50174ea4fc501866625b411b73d490f84059560c.png?w=2560&q=70&fm=webp&fit=max)
+![与 Claude Code 协作编写、评测并迭代优化 Gmail MCP 服务器及多 Agent 测试任务示意图](../../assets/figures/08-writing-tools-for-agents/fig-01-zh.svg)
 
 > 图注：构建评测体系能让你系统地衡量工具表现，进而利用 Claude Code 围绕这套评测自动优化你的工具。
 
@@ -62,7 +62,7 @@
 
 接下来，你需要通过运行评测来衡量 Claude 使用这些工具的实际表现。先围绕真实业务场景生成大量评测任务。我们推荐与 Agent 协作来分析评测结果并制定工具改进方案。完整的端到端流程可参阅我们的[工具评测实战指南（Cookbook）](https://platform.claude.com/cookbook/tool-evaluation-tool-evaluation)。
 
-![对比人工编写与经 Claude 优化的内部 Slack MCP 服务器在测试集上准确率的折线/柱状图。](https://assets.claude.com/3a39cc76d1215b134f7e9784c56d8513dd47ee21.png?w=2560&q=70&fm=webp&fit=max)
+![Slack 工具评测柱状图：对比人工编写（67.4%）与经 Claude 优化（80.1%）的 MCP 服务器在测试集上的准确率](../../assets/figures/08-writing-tools-for-agents/fig-02-zh.svg)
 
 > 图注：内部 Slack 工具在留出测试集（held-out test set）上的性能表现。
 
@@ -96,7 +96,7 @@
 
 除了顶层准确率外，我们还建议收集更多细粒度指标，包括单次工具调用与整个任务的总耗时、工具调用总次数、Token 总消耗量以及工具报错次数。追踪工具调用轨迹能够揭示 Agent 反复执行的常见工作流，帮你发现值得合并整合的工具机会。
 
-![对比人工编写与经 Claude 优化的内部 Asana MCP 服务器在测试集上准确率的图表。](https://assets.claude.com/4d7c32b695b79f433893434ea1536c5d1851f5bd.png?w=2560&q=70&fm=webp&fit=max)
+![Asana 工具评测柱状图：对比人工编写（79.6%）与经 Claude 优化（85.7%）的 MCP 服务器在测试集上的准确率](../../assets/figures/08-writing-tools-for-agents/fig-03-zh.svg)
 
 > 图注：内部 Asana 工具在留出测试集（held-out test set）上的性能表现。
 
@@ -173,11 +173,11 @@ enum ResponseFormat {
 
 以下是一份详细模式（detailed）的工具响应示例（206 个 Token）：
 
-![展示详细模式工具响应内容的代码片段示意图。](https://assets.claude.com/539db7ca7a096880267718e85cc47b4fe399237b.png?w=2560&q=70&fm=webp&fit=max)
+![Slack MCP 搜索工具在详细模式（detailed）下的响应示例示意图，包含频道 ID、用户 ID、时间戳与附件信息](../../assets/figures/08-writing-tools-for-agents/fig-04-zh.svg)
 
 以下是一份精简模式（concise）的工具响应示例（72 个 Token）：
 
-![展示精简模式工具响应内容的代码片段示意图。](https://assets.claude.com/d4f649a66482efb5a80cf14ea85e84974ede1c49.png?w=2560&q=70&fm=webp&fit=max)
+![Slack MCP 搜索工具在精简模式（concise）下的响应示例示意图，仅保留核心消息内容与日期](../../assets/figures/08-writing-tools-for-agents/fig-05-zh.svg)
 
 > 图注：Slack 话题串及其回复由唯一的 `thread_ts` 标识，拉取话题回复时必须传入该字段。在「`detailed`」响应中会返回 `thread_ts` 以及其他 ID（`channel_id`、`user_id`），以支持需要这些字段的后续工具调用；而「`concise`」响应仅返回话题文本内容，省略各类 ID。在本例中，采用「`concise`」响应只消耗了大约三分之一的 Token。
 
@@ -193,15 +193,15 @@ enum ResponseFormat {
 
 以下是一份被截断的工具响应示例：
 
-![展示被截断的工具响应并附带引导提示的示意图。](https://assets.claude.com/ab8215ec703f716da62dbab2da54367a99435667.png?w=2560&q=70&fm=webp&fit=max)
+![Stripe MCP 交易搜索工具被截断的响应示例示意图，附带前 3 条记录表格、汇总统计与进一步筛选引导](../../assets/figures/08-writing-tools-for-agents/fig-06-zh.svg)
 
 以下是一份没有帮助的错误响应示例：
 
-![展示信息匮乏、无助于 Agent 纠错的工具错误响应示意图。](https://assets.claude.com/2445187904704fec8c50af0b950e310ba743fac2.png?w=2560&q=70&fm=webp&fit=max)
+![信息匮乏的 Asana MCP 工具原始 JSON 错误响应示例示意图，仅返回 422 与 RESOURCE_NOT_FOUND](../../assets/figures/08-writing-tools-for-agents/fig-07-zh.svg)
 
 以下是一份有帮助的错误响应示例：
 
-![展示清晰给出修复建议、有助于 Agent 纠错的工具错误响应示意图。](https://assets.claude.com/810661bd44a35fb273806ae95160040155978c3e.png?w=2560&q=70&fm=webp&fit=max)
+![清晰且可操作的 Asana MCP 工具错误响应示例示意图，包含错误摘要、有效用户 ID 示例及调用 user_search() 建议](../../assets/figures/08-writing-tools-for-agents/fig-08-zh.svg)
 
 > 图注：设计得当的截断提示与错误响应能够引导 Agent 转向更省 Token 的工具使用方式（如使用过滤器或分页），或直接给出格式正确的入参示例。
 

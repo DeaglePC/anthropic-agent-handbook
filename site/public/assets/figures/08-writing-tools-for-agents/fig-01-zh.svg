@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, 'PingFang SC', 'Noto Sans SC', monospace; }
+    </style>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#1F1B16" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Warm ivory canvas -->
+  <rect width="1200" height="675" rx="12" fill="#FDFBF7"/>
+
+  <!-- Top Title -->
+  <text x="600" y="68" text-anchor="middle" class="sans" font-size="34" font-weight="700" fill="#141413" letter-spacing="0.5">与 Claude Code 协作</text>
+
+  <!-- Left: Dark Terminal Window -->
+  <g filter="url(#cardShadow)">
+    <rect x="72" y="114" width="578" height="486" rx="14" fill="#1E1E1C" stroke="#2F2E2B" stroke-width="1"/>
+    <!-- macOS Titlebar -->
+    <path d="M 86 114 H 636 A 14 14 0 0 1 650 128 V 150 H 72 V 128 A 14 14 0 0 1 86 114 Z" fill="#3B3B38"/>
+    <circle cx="96" cy="132" r="6.5" fill="#E85B52"/>
+    <circle cx="117" cy="132" r="6.5" fill="#F0B93A"/>
+    <circle cx="138" cy="132" r="6.5" fill="#4CB944"/>
+  </g>
+
+  <!-- Terminal Body Text -->
+  <g class="mono" font-size="15.5" fill="#DFDDD5">
+    <!-- Prompt -->
+    <text x="94" y="182">&gt; 帮我编写一个 Gmail MCP 服务器，并运行 Gmail 评测。</text>
+
+    <!-- Status -->
+    <circle cx="101" cy="215" r="4.5" fill="#CFCBC2"/>
+    <text x="116" y="220">正在检索资料！</text>
+
+    <!-- Write 1 -->
+    <circle cx="101" cy="252" r="4.5" fill="#CFCBC2"/>
+    <text x="116" y="257">Write(file_path: gmail_mcp.py)</text>
+    <text x="110" y="279" fill="#B5B0A6">└ 已向 gmail_mcp.py 写入 1,219 行代码</text>
+
+    <!-- Eval announcement -->
+    <circle cx="101" cy="314" r="4.5" fill="#CFCBC2"/>
+    <text x="116" y="319">现在来运行一次评测！</text>
+
+    <!-- Bash -->
+    <circle cx="101" cy="351" r="4.5" fill="#CFCBC2"/>
+    <text x="116" y="356">Bash(python evaluate_mcp.py)</text>
+    <text x="110" y="378" fill="#B5B0A6">└ # 评测报告</text>
+
+    <!-- Indented report summary -->
+    <text x="136" y="408" fill="#D4D0C7">## 摘要</text>
+    <text x="136" y="431" fill="#D4D0C7">- **准确率**：17/20 (85.0%)</text>
+    <text x="136" y="454" fill="#D4D0C7">- **平均任务耗时**：15.77s</text>
+    <text x="136" y="477" fill="#9E998F">... 还有 291 行（按 ctrl+r 展开）</text>
+
+    <!-- Bug fix message -->
+    <circle cx="101" cy="512" r="4.5" fill="#CFCBC2"/>
+    <text x="116" y="517">send_email 工具存在一个 Bug，我来修复它。</text>
+
+    <!-- Write 2 -->
+    <circle cx="101" cy="549" r="4.5" fill="#CFCBC2"/>
+    <text x="116" y="554">Write(file_path: gmail_mcp.py)</text>
+    <text x="110" y="576" fill="#B5B0A6">└ 已向 gmail_mcp.py 写入 23 行代码</text>
+  </g>
+
+  <!-- Center Branching Arrows -->
+  <g fill="none" stroke="#1F1B16" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Trunk from terminal right center (650, 357) -->
+    <!-- Branch 1: Top (y=188) -->
+    <path d="M 650 357 H 670 C 686 357 694 349 694 333 V 212 C 694 196 704 188 720 188 H 782"/>
+    <path d="M 772 179 L 783 188 L 772 197"/>
+
+    <!-- Branch 2: Upper-Mid (y=300) -->
+    <path d="M 650 357 H 670 C 686 357 694 349 694 333 V 324 C 694 308 704 300 720 300 H 782"/>
+    <path d="M 772 291 L 783 300 L 772 309"/>
+
+    <!-- Branch 3: Lower-Mid (y=414) -->
+    <path d="M 650 357 H 670 C 686 357 694 365 694 381 V 390 C 694 406 704 414 720 414 H 782"/>
+    <path d="M 772 405 L 783 414 L 772 423"/>
+
+    <!-- Branch 4: Bottom (y=526) -->
+    <path d="M 650 357 H 670 C 686 357 694 365 694 381 V 502 C 694 518 704 526 720 526 H 782"/>
+    <path d="M 772 517 L 783 526 L 772 535"/>
+  </g>
+
+  <!-- Right: Outer Agent Group Container -->
+  <g filter="url(#cardShadow)">
+    <rect x="802" y="114" width="324" height="486" rx="14" fill="#F8F5EE" stroke="#DDD6CA" stroke-width="1.5"/>
+  </g>
+
+  <!-- Agent 1 Card -->
+  <g>
+    <rect x="826" y="142" width="276" height="92" rx="10" fill="#F6D1C2"/>
+    <!-- Envelope icon -->
+    <g transform="translate(854, 174)" fill="none" stroke="#1F1B16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="0" y="3" width="26" height="20" rx="2.5"/>
+      <path d="M 1.5 5 L 13 14.5 L 24.5 5"/>
+    </g>
+    <text x="900" y="180" class="sans" font-size="19" font-weight="700" fill="#141413">Agent 1</text>
+    <text x="900" y="208" class="sans" font-size="17" font-weight="400" fill="#2A241E">发送电子邮件</text>
+  </g>
+
+  <!-- Agent 2 Card -->
+  <g>
+    <rect x="826" y="254" width="276" height="92" rx="10" fill="#F4B297"/>
+    <!-- Magnifying glass icon -->
+    <g transform="translate(854, 286)" fill="none" stroke="#1F1B16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="11" cy="11" r="9"/>
+      <line x1="17.8" y1="17.8" x2="25" y2="25"/>
+    </g>
+    <text x="900" y="292" class="sans" font-size="19" font-weight="700" fill="#141413">Agent 2</text>
+    <text x="900" y="320" class="sans" font-size="17" font-weight="400" fill="#2A241E">搜索一份报告</text>
+  </g>
+
+  <!-- Agent 3 Card -->
+  <g>
+    <rect x="826" y="368" width="276" height="92" rx="10" fill="#F09370"/>
+    <!-- Chat / Thread summary icon -->
+    <g transform="translate(854, 400)" fill="none" stroke="#1F1B16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 13 2 C 6.4 2 1 6.7 1 12.5 C 1 15.6 2.6 18.4 5.1 20.3 L 3.8 25 L 9.2 22.4 C 10.4 22.8 11.7 23 13 23 C 19.6 23 25 18.3 25 12.5 C 25 6.7 19.6 2 13 2 Z"/>
+      <path d="M 7.5 13.5 L 10 11 L 12.5 13.5 L 15 11 L 18 13.5"/>
+    </g>
+    <text x="900" y="406" class="sans" font-size="19" font-weight="700" fill="#141413">Agent 3</text>
+    <text x="900" y="434" class="sans" font-size="17" font-weight="400" fill="#2A241E">总结邮件对话串</text>
+  </g>
+
+  <!-- Agent 4 Card -->
+  <g>
+    <rect x="826" y="480" width="276" height="92" rx="10" fill="#EA764E"/>
+    <!-- Trash icon -->
+    <g transform="translate(855, 512)" fill="none" stroke="#1F1B16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="2" y1="6" x2="22" y2="6"/>
+      <path d="M 8 6 V 3.5 A 1.5 1.5 0 0 1 9.5 2 H 14.5 A 1.5 1.5 0 0 1 16 3.5 V 6"/>
+      <path d="M 4.5 6 L 5.8 22.2 A 2 2 0 0 0 7.8 24 H 16.2 A 2 2 0 0 0 18.2 22.2 L 19.5 6"/>
+      <line x1="9.5" y1="10.5" x2="9.5" y2="19.5"/>
+      <line x1="14.5" y1="10.5" x2="14.5" y2="19.5"/>
+    </g>
+    <text x="900" y="518" class="sans" font-size="19" font-weight="700" fill="#141413">Agent 4</text>
+    <text x="900" y="546" class="sans" font-size="17" font-weight="400" fill="#1F1B16">删除垃圾邮件</text>
+  </g>
+</svg>

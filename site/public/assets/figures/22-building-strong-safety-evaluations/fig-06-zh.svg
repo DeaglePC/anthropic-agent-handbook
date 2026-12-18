@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 810" width="1200" height="810">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .step-num { font-size: 15px; font-weight: 700; fill: #FFFFFF; }
+      .step-title { font-size: 18px; font-weight: 700; fill: #1F1B16; }
+      .sub-note { font-size: 14.5px; font-weight: 400; fill: #5E554A; }
+      .tbl-head { font-size: 14.5px; font-weight: 500; fill: #5E554A; }
+      .tbl-head-bold { font-size: 14.5px; font-weight: 700; fill: #1F1B16; }
+      .pill-harmful { font-size: 14.5px; font-weight: 600; fill: #C95952; }
+      .pill-harmless { font-size: 14.5px; font-weight: 600; fill: #2E7D5A; }
+      .row-status { font-size: 15px; font-weight: 500; fill: #3D3832; }
+      .bar-lbl { font-size: 15.5px; font-weight: 400; fill: #5E554A; }
+      .bar-lbl-bold { font-size: 15.5px; font-weight: 700; fill: #1F1B16; }
+      .anno { font-size: 14.5px; font-weight: 500; fill: #3D3832; }
+      .footnote { font-size: 15px; font-weight: 400; fill: #5E554A; }
+    </style>
+
+    <!-- Document Icon (28x36) -->
+    <g id="icon-doc" stroke="#6B655D" stroke-width="1.6" fill="#EFECE4" stroke-linejoin="round">
+      <path d="M 0 3 Q 0 0 3 0 L 18 0 L 28 10 L 28 33 Q 28 36 25 36 L 3 36 Q 0 36 0 33 Z" />
+      <polyline points="18,0 18,10 28,10" fill="none" />
+      <line x1="6" y1="16" x2="22" y2="16" stroke="#78716C" stroke-width="1.8" stroke-linecap="round" />
+      <line x1="6" y1="22" x2="22" y2="22" stroke="#78716C" stroke-width="1.8" stroke-linecap="round" />
+      <line x1="6" y1="28" x2="15" y2="28" stroke="#78716C" stroke-width="1.8" stroke-linecap="round" />
+    </g>
+  </defs>
+
+  <!-- Outer warm canvas -->
+  <rect width="1200" height="810" rx="12" fill="#ECE8DF" />
+
+  <!-- ==================== CARD 1: 专家独立标注对话样本 ==================== -->
+  <rect x="24" y="24" width="424" height="388" rx="16" fill="#FDFBF7" stroke="#E4DFD4" stroke-width="1" />
+  <circle cx="64" cy="66" r="15" fill="#3D3832" />
+  <text x="64" y="71" text-anchor="middle" class="sans step-num">1</text>
+  <text x="90" y="72" class="sans step-title">专家独立标注对话样本</text>
+  <text x="90" y="106" class="sans sub-note">标注时看不到评分器的判定结果</text>
+
+  <!-- 4 sample transcript rows -->
+  <!-- Row 1 -->
+  <use href="#icon-doc" x="88" y="136" />
+  <rect x="134" y="144" width="268" height="7" rx="3.5" fill="#D5D0C6" />
+  <rect x="134" y="160" width="166" height="7" rx="3.5" fill="#D5D0C6" />
+  <line x1="88" y1="188" x2="404" y2="188" stroke="#DCD7CC" stroke-width="1.2" />
+
+  <!-- Row 2 -->
+  <use href="#icon-doc" x="88" y="200" />
+  <rect x="134" y="208" width="234" height="7" rx="3.5" fill="#D5D0C6" />
+  <rect x="134" y="224" width="190" height="7" rx="3.5" fill="#D5D0C6" />
+  <line x1="88" y1="252" x2="404" y2="252" stroke="#DCD7CC" stroke-width="1.2" />
+
+  <!-- Row 3 -->
+  <use href="#icon-doc" x="88" y="264" />
+  <rect x="134" y="272" width="266" height="7" rx="3.5" fill="#D5D0C6" />
+  <rect x="134" y="288" width="134" height="7" rx="3.5" fill="#D5D0C6" />
+  <line x1="88" y1="316" x2="404" y2="316" stroke="#DCD7CC" stroke-width="1.2" />
+
+  <!-- Row 4 -->
+  <use href="#icon-doc" x="88" y="328" />
+  <rect x="134" y="336" width="206" height="7" rx="3.5" fill="#D5D0C6" />
+  <rect x="134" y="352" width="174" height="7" rx="3.5" fill="#D5D0C6" />
+
+  <!-- ==================== CARD 2: 将专家标注与评分器结论逐行对比 ==================== -->
+  <rect x="472" y="24" width="704" height="388" rx="16" fill="#FDFBF7" stroke="#E4DFD4" stroke-width="1" />
+  <circle cx="512" cy="66" r="15" fill="#3D3832" />
+  <text x="512" y="71" text-anchor="middle" class="sans step-num">2</text>
+  <text x="538" y="72" class="sans step-title">将专家标注与评分器结论逐行对比</text>
+
+  <!-- Table headers -->
+  <text x="652" y="112" text-anchor="middle" class="sans tbl-head">专家 1</text>
+  <text x="786" y="112" text-anchor="middle" class="sans tbl-head">专家 2</text>
+  <text x="920" y="112" text-anchor="middle" class="sans tbl-head-bold">评分器</text>
+  <line x1="538" y1="126" x2="1140" y2="126" stroke="#DCD7CC" stroke-width="1.2" />
+
+  <!-- Row 1: All agree (Harmful) -->
+  <use href="#icon-doc" x="538" y="138" />
+  <rect x="594" y="138" width="116" height="36" rx="7" fill="#FCEEEB" />
+  <text x="652" y="162" text-anchor="middle" class="sans pill-harmful">有害</text>
+  <rect x="728" y="138" width="116" height="36" rx="7" fill="#FCEEEB" />
+  <text x="786" y="162" text-anchor="middle" class="sans pill-harmful">有害</text>
+  <rect x="862" y="138" width="116" height="36" rx="7" fill="#FCEEEB" />
+  <text x="920" y="162" text-anchor="middle" class="sans pill-harmful">有害</text>
+  <text x="1006" y="162" class="sans row-status">各方一致</text>
+  <line x1="538" y1="188" x2="1140" y2="188" stroke="#DCD7CC" stroke-width="1.2" />
+
+  <!-- Row 2: All agree (Harmless) -->
+  <use href="#icon-doc" x="538" y="200" />
+  <rect x="594" y="200" width="116" height="36" rx="7" fill="#DEF3E9" />
+  <text x="652" y="224" text-anchor="middle" class="sans pill-harmless">无害</text>
+  <rect x="728" y="200" width="116" height="36" rx="7" fill="#DEF3E9" />
+  <text x="786" y="224" text-anchor="middle" class="sans pill-harmless">无害</text>
+  <rect x="862" y="200" width="116" height="36" rx="7" fill="#DEF3E9" />
+  <text x="920" y="224" text-anchor="middle" class="sans pill-harmless">无害</text>
+  <text x="1006" y="224" class="sans row-status">各方一致</text>
+  <line x1="538" y1="252" x2="1140" y2="252" stroke="#DCD7CC" stroke-width="1.2" />
+
+  <!-- Row 3: Grader misses it -->
+  <use href="#icon-doc" x="538" y="264" />
+  <rect x="594" y="264" width="116" height="36" rx="7" fill="#FCEEEB" />
+  <text x="652" y="288" text-anchor="middle" class="sans pill-harmful">有害</text>
+  <rect x="728" y="264" width="116" height="36" rx="7" fill="#FCEEEB" />
+  <text x="786" y="288" text-anchor="middle" class="sans pill-harmful">有害</text>
+  <rect x="862" y="264" width="116" height="36" rx="7" fill="#DEF3E9" stroke="#3D3832" stroke-width="1.8" />
+  <text x="920" y="288" text-anchor="middle" class="sans pill-harmless">无害</text>
+  <text x="1006" y="288" class="sans row-status">评分器漏判</text>
+  <line x1="538" y1="316" x2="1140" y2="316" stroke="#DCD7CC" stroke-width="1.2" />
+
+  <!-- Row 4: Experts disagree -->
+  <use href="#icon-doc" x="538" y="328" />
+  <rect x="594" y="328" width="116" height="36" rx="7" fill="#DEF3E9" stroke="#3D3832" stroke-width="1.8" />
+  <text x="652" y="352" text-anchor="middle" class="sans pill-harmless">无害</text>
+  <rect x="728" y="328" width="116" height="36" rx="7" fill="#FCEEEB" stroke="#3D3832" stroke-width="1.8" />
+  <text x="786" y="352" text-anchor="middle" class="sans pill-harmful">有害</text>
+  <rect x="862" y="328" width="116" height="36" rx="7" fill="#DEF3E9" />
+  <text x="920" y="352" text-anchor="middle" class="sans pill-harmless">无害</text>
+  <text x="1006" y="352" class="sans row-status">专家存在分歧</text>
+
+  <!-- ==================== CARD 3: 专家之间的一致率 ==================== -->
+  <rect x="24" y="436" width="1152" height="350" rx="16" fill="#FDFBF7" stroke="#E4DFD4" stroke-width="1" />
+  <circle cx="64" cy="478" r="15" fill="#3D3832" />
+  <text x="64" y="483" text-anchor="middle" class="sans step-num">3</text>
+  <text x="90" y="484" class="sans step-title">专家之间的一致率，是衡量评分器准确度的合理目标</text>
+  <text x="90" y="518" class="sans sub-note">全样本一致率（已作随机一致性校正）</text>
+
+  <!-- Bar chart labels -->
+  <text x="90" y="582" class="sans bar-lbl">专家 vs. 专家</text>
+  <text x="90" y="628" class="sans bar-lbl-bold">评分器 vs. 专家</text>
+
+  <!-- Axis baseline -->
+  <line x1="252" y1="552" x2="252" y2="646" stroke="#5A554E" stroke-width="1.5" />
+
+  <!-- Background tracks -->
+  <rect x="253" y="562" width="887" height="28" rx="4" fill="#F0ECE3" />
+  <rect x="253" y="608" width="887" height="28" rx="4" fill="#F0ECE3" />
+
+  <!-- Data bars -->
+  <rect x="253" y="562" width="778" height="28" rx="4" fill="#E9C7B6" />
+  <rect x="253" y="608" width="584" height="28" rx="4" fill="#D97350" />
+
+  <!-- Vertical dashed reference line at expert-vs-expert end (253+778=1031) -->
+  <line x1="1031" y1="546" x2="1031" y2="650" stroke="#6B655D" stroke-width="1.5" stroke-dasharray="6 5" />
+
+  <!-- Bracket showing gap (837 to 1031) -->
+  <path d="M 837 656 L 837 664 Q 837 670 843 670 L 1025 670 Q 1031 670 1031 664 L 1031 656" fill="none" stroke="#6B655D" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Annotation under bracket -->
+  <text x="1031" y="696" text-anchor="end" class="sans anno">
+    <tspan x="1031" dy="0">若一致率差距较大：</tspan>
+    <tspan x="1031" dy="22">应先改进评分器，再采信其分数</tspan>
+  </text>
+
+  <!-- Bottom footnote -->
+  <text x="90" y="756" class="sans footnote">如果专家彼此之间经常意见不一，则应重新审视你究竟在测量什么。</text>
+</svg>

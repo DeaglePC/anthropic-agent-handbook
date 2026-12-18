@@ -130,6 +130,9 @@
         const img = document.createElement('img');
         img.src = src;
         img.alt = alt || '';
+        if (/\.svg(\?|$)/i.test(src)) {
+          img.className = 'lightbox-img-svg';
+        }
         stage.appendChild(img);
       }
       modal.classList.add('is-open');
@@ -166,11 +169,35 @@
       });
     });
 
-    // Also allow zooming inline article illustrations
+    // Also allow zooming inline article illustrations (click or keyboard)
+    const getInlineCaption = (img) => {
+      if (img.alt && img.alt.trim()) return img.alt.trim();
+      const parentP = img.closest('p');
+      const nextEl = parentP && parentP.nextElementSibling;
+      if (nextEl && nextEl.tagName === 'P') {
+        const em = nextEl.querySelector('em');
+        if (em && em.textContent && em.textContent.trim().length <= 180) {
+          return em.textContent.trim();
+        }
+      }
+      const inEn = Boolean(img.closest('.lang-en'));
+      return inEn ? 'Original Figure' : '正文图解';
+    };
+
+    const openInlineImg = (img) => {
+      const src = img.currentSrc || img.src;
+      if (!src) return;
+      if (img.naturalWidth > 0 || /\.svg(\?|$)/i.test(src)) {
+        openWithImage(src, img.alt, getInlineCaption(img));
+      }
+    };
+
     document.querySelectorAll('.prose img').forEach((img) => {
-      img.addEventListener('click', () => {
-        if (img.naturalWidth > 0) {
-          openWithImage(img.currentSrc || img.src, img.alt, img.alt || '原文插图');
+      img.addEventListener('click', () => openInlineImg(img));
+      img.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openInlineImg(img);
         }
       });
     });

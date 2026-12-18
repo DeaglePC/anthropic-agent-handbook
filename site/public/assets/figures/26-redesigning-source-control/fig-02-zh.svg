@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 388" width="1200" height="388">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Warm Canvas -->
+  <rect width="1200" height="388" rx="12" fill="#FDFBF7" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Inner White Card -->
+  <rect x="24" y="20" width="1152" height="348" rx="14" fill="#FFFFFF" stroke="#E6E0D6" stroke-width="1.5"/>
+
+  <!-- Left Container: Jobs -->
+  <rect x="46" y="42" width="256" height="304" rx="12" fill="#F2EDE4" stroke="#6B655D" stroke-width="1.8"/>
+  <text x="68" y="75" class="sans" font-size="16" font-weight="600" fill="#5E554A">各类任务</text>
+
+  <!-- Inner Job Pills -->
+  <rect x="68" y="92" width="100" height="46" rx="10" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.6"/>
+  <text x="118" y="121" class="sans" font-size="15.5" font-weight="500" fill="#3D3833" text-anchor="middle">CI 任务</text>
+
+  <rect x="68" y="150" width="160" height="46" rx="10" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.6"/>
+  <text x="148" y="179" class="sans" font-size="15.5" font-weight="500" fill="#3D3833" text-anchor="middle">开发者环境</text>
+
+  <rect x="68" y="208" width="152" height="46" rx="10" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.6"/>
+  <text x="144" y="237" class="sans" font-size="15.5" font-weight="500" fill="#3D3833" text-anchor="middle">Agent 沙盒</text>
+
+  <rect x="68" y="266" width="124" height="46" rx="10" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.6"/>
+  <text x="130" y="295" class="sans" font-size="15.5" font-weight="500" fill="#3D3833" text-anchor="middle">科研任务</text>
+
+  <!-- Dashed Container: Per cluster -->
+  <rect x="332" y="42" width="628" height="136" rx="12" fill="none" stroke="#6B655D" stroke-width="1.8" stroke-dasharray="10 6"/>
+  <text x="354" y="73" class="sans" font-size="16" font-weight="600" fill="#5E554A">每个集群</text>
+
+  <!-- Top Row Boxes -->
+  <rect x="354" y="92" width="166" height="62" rx="10" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.8"/>
+  <text x="437" y="129" class="sans" font-size="16" font-weight="500" fill="#3D3833" text-anchor="middle">Packfile 缓存</text>
+
+  <rect x="564" y="92" width="166" height="62" rx="10" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.8"/>
+  <text x="647" y="129" class="sans" font-size="16" font-weight="500" fill="#3D3833" text-anchor="middle">镜像只读副本</text>
+
+  <rect x="774" y="92" width="166" height="62" rx="10" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.8"/>
+  <text x="857" y="129" class="sans" font-size="16" font-weight="500" fill="#3D3833" text-anchor="middle">镜像主节点</text>
+
+  <!-- Upstream Box (outside Per cluster) -->
+  <rect x="990" y="92" width="166" height="62" rx="10" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.8"/>
+  <text x="1073" y="129" class="sans" font-size="16" font-weight="500" fill="#3D3833" text-anchor="middle">上游主库</text>
+
+  <!-- Bottom Row Boxes -->
+  <rect x="354" y="264" width="166" height="82" rx="10" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.8"/>
+  <text x="437" y="311" class="sans" font-size="16" font-weight="500" fill="#3D3833" text-anchor="middle">节点快照种子</text>
+
+  <rect x="564" y="264" width="166" height="82" rx="10" fill="#FFFFFF" stroke="#6B655D" stroke-width="1.8"/>
+  <text x="586" y="299" class="sans" font-size="16" font-weight="600" fill="#3D3833">对象存储</text>
+  <text x="586" y="325" class="sans" font-size="14.5" fill="#6B655D">种子快照</text>
+
+  <!-- White Halo Gap over Dashed Border for Vertical Arrow -->
+  <rect x="637" y="170" width="20" height="16" fill="#FFFFFF"/>
+
+  <!-- Terracotta Arrows (Data / Cache & Seed Flow) -->
+  <g fill="none" stroke="#D46A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Jobs -> Packfile cache -->
+    <line x1="302" y1="123" x2="347" y2="123"/>
+    <polyline points="341,117 348,123 341,129"/>
+
+    <!-- Packfile cache -> Mirror replicas -->
+    <line x1="520" y1="123" x2="557" y2="123"/>
+    <polyline points="551,117 558,123 551,129"/>
+
+    <!-- Mirror replicas -> Blob storage -->
+    <line x1="647" y1="154" x2="647" y2="257"/>
+    <polyline points="641,251 647,258 653,251"/>
+
+    <!-- Blob storage -> Node seed -->
+    <line x1="564" y1="305" x2="527" y2="305"/>
+    <polyline points="533,299 526,305 533,311"/>
+
+    <!-- Node seed -> Jobs -->
+    <line x1="354" y1="305" x2="309" y2="305"/>
+    <polyline points="315,299 308,305 315,311"/>
+  </g>
+
+  <!-- Gray Arrows (Replication Flow) -->
+  <g fill="none" stroke="#6B655D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Mirror replicas -> Mirror primaries -->
+    <line x1="730" y1="123" x2="767" y2="123"/>
+    <polyline points="761,117 768,123 761,129"/>
+
+    <!-- Mirror primaries -> Upstream -->
+    <line x1="940" y1="123" x2="983" y2="123"/>
+    <polyline points="977,117 984,123 977,129"/>
+  </g>
+</svg>

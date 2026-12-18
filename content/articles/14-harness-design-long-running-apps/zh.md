@@ -94,9 +94,17 @@ Agent 之间的通信全部通过文件完成：一方写好文件，另一方�
 
 然而一旦开始逐项点击体验，问题便接踵而至。页面布局严重浪费空间，固定高度的面板让大半个视口都空荡荡的；工作流僵硬晦涩——我想往关卡里摆放内容时，系统提示我得先创建精灵和实体，界面上却毫无引导说明先后顺序。更致命的是，游戏本体压根跑不起来：实体确实显示在屏幕上了，但对任何按键输入毫无反应。翻看源码才发现，实体定义与游戏运行时之间的连接完全是断的，而界面上却没有任何报错提示。
 
-![打开单 Agent（Solo）模式所构建应用时的初始界面。](https://assets.claude.com/b9c44b2792676cbfe2a4880c04b3a66f129560bc.png?w=2560&q=70&fm=webp&fit=max)
+![单 Agent（Solo）模式构建的 2D 复古游戏制作工具 RETRO GAME MAKER 初始界面](../../assets/figures/14-harness-design-long-running-apps/fig-01-en.png)
 
 > 图注：打开单 Agent（Solo）模式所构建应用时的初始界面。
+
+![单 Agent（Solo）模式应用的精灵（Sprite）编辑器界面与大面积空白浪费](../../assets/figures/14-harness-design-long-running-apps/fig-02-en.png)
+
+> 图注：单 Agent（Solo）模式的精灵编辑器（SPRITES）实机截屏。界面包含基础的 16× 像素画布、左侧精灵列表（Sprite A/B）、底部单帧条（Frame 1/1）及右侧 16 色调色板；但受限于固定高度面板设计，下方近三分之一的视口被大片无意义黑底空白浪费，整体工具与取色体验也较为简陋。
+
+![单 Agent（Solo）模式应用中无法响应操作的损坏游玩测试模式界面](../../assets/figures/14-harness-design-long-running-apps/fig-03-en.png)
+
+> 图注：单 Agent（Solo）模式的游玩测试界面（PLAY，level 1）实机截屏。顶部虽展示 PAUSE、RESET、SCORE 与三颗红心生命值，但中央黑色游戏区仅在空荡画面中渲染出 2 个青色与 4 个红色方块实体——实体定义与游戏运行时的事件绑定实际处于断开状态，按键完全无响应且界面没有任何报错提示。
 
 评完 Solo 版本后，我将目光转向完整 Harness 的产出。这次运行同样始于那一句话提示词，但 Planner 将其扩展成了一份包含 16 项功能、横跨 10 个 Sprint 的完整规格书，野心远超 Solo 版本的尝试。除了核心编辑器和游玩模式外，规格书还规划了精灵动画系统、行为模板库、音效与背景音乐、AI 辅助精灵生成器和关卡设计师，以及支持生成分享链接的游戏导出功能。我还让 Planner 读取了我们的[前端设计 Skill](https://github.com/anthropics/claude-code/blob/main/plugins/frontend-design/skills/frontend-design/SKILL.md)，它在规划阶段就据此为应用建立了一套完整的视觉设计语言。在每个 Sprint 里，Generator 和 Evaluator 都会提前敲定合约，明确本轮的具体实现细节以及用于验收的可测试行为。
 
@@ -106,9 +114,25 @@ Agent 之间的通信全部通过文件完成：一方写好文件，另一方�
 
 由于我要求 Planner 把 AI 能力融入规格书，应用还内置了 Claude 集成，允许我直接用自然语言提示词生成游戏的各个部件，极大加快了创作效率。
 
-![完整 Harness 所构建应用的初始界面——创建新游戏。](https://assets.claude.com/a8bef95425966495629095a5cb38bde4a8b13558.png?w=2560&q=70&fm=webp&fit=max)
+![完整 Harness 构建的 RETROFORGE 应用新建项目配置弹窗界面](../../assets/figures/14-harness-design-long-running-apps/fig-04-en.png)
 
 > 图注：完整 Harness 所构建应用的初始界面——创建新游戏。
+
+![完整 Harness 应用 RETROFORGE 的全视口精灵编辑器与 AI 生成工具栏](../../assets/figures/14-harness-design-long-running-apps/fig-05-en.png)
+
+> 图注：完整 Harness 应用「RETROFORGE」的精灵编辑器实机截屏（对比 Solo 版图 2）。工作区充分利用整个视口且面板比例协调：左侧双列导航与绘图工具栏井然有序，底部配备完整 54 色 8-Bit 调色板与左右键双色槽，右侧提供 1x/2x/4x 多倍率实时预览，顶部还内置了调用 Claude 的「AI Generate」精灵生成入口。
+
+![完整 Harness 应用 RETROFORGE 内置的 Claude AI 关卡助手生成弹窗](../../assets/figures/14-harness-design-long-running-apps/fig-06-en.png)
+
+> 图注：完整 Harness 应用「RETROFORGE」的内置「AI LEVEL ASSISTANT」（AI 关卡助手）实机截屏。用户可直接输入自然语言提示词「create a castle with sprites guarding it」，选择整关（Full Level）或局部区域（Section）生成布局，即时预览包含 9 个实体站位的缩略方案，并支持一键重新生成（Try Another）或采纳应用（Accept & Apply）至后台五层关卡画布。
+
+![AI 关卡助手生成的城堡地图应用到 RETROFORGE 多层关卡编辑器后的界面](../../assets/figures/14-harness-design-long-running-apps/fig-07-en.png)
+
+> 图注：AI 生成的城堡关卡应用至「RETROFORGE」20×15 关卡编辑器后的实机截屏。画布完整呈现蓝色砖块城堡结构与多处红色「?」实体出生点占位标记，右侧配备五层图层管理（Background、Playfield、Collision、Foreground、Entity）及右下角实时联动缩略小地图（Minimap）；尚未预先创建瓦片与精灵时的「?」占位符也印证了文中所提的工作流引导改进空间。
+
+![完整 Harness 应用 RETROFORGE 可实际操控的游玩测试模式与实时调试信息界面](../../assets/figures/14-harness-design-long-running-apps/fig-08-en.png)
+
+> 图注：完整 Harness 应用「RETROFORGE」实机游玩测试模式截屏（对比 Solo 版图 3）。核心玩法链路已跑通，玩家可实时操控青色方块角色移动并查看左上角调试 HUD（位置 Pos、速度 Vel、状态 State、着地 Ground）及底部快捷键栏（暂停、重开、调试、变速）；画面同时真实保留了文中指出的待打磨细节——角色与地面存在轻微碰撞重叠，且 AI 生成的城堡高墙超出了跳跃高度。
 
 最大的分水岭出现在游玩测试模式中。这一次我真的可以操控角色移动并畅玩关卡。物理碰撞确实还略显粗糙——角色跳上平台后与平台发生了一点重叠，手感上不太自然——但最核心的玩法链路是通的，这是 Solo 版根本没能做到的。玩了一会儿之后，我也碰上了 AI 设计关卡的局限：前面出现了一堵高得跳不过去的墙，把我彻底卡死了。这说明还有一些常识性的细节与边界情况，后续可以通过 Harness 进一步打磨优化。
 

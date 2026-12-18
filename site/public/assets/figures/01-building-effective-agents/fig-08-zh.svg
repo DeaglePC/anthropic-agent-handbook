@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 832" width="1200" height="832">
+  <defs>
+    <style>
+      text {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      }
+    </style>
+    <marker id="arrow-end" viewBox="0 0 14 14" refX="10" refY="7" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 3 2 L 10 7 L 3 12" fill="none" stroke="#8A847C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+    </marker>
+  </defs>
+
+  <!-- Warm white canvas -->
+  <rect x="0.5" y="0.5" width="1199" height="831" rx="12" fill="#FDFBF7" stroke="#EAE5DC" stroke-width="1"/>
+
+  <!-- Lifelines (drawn before loop boxes so Box 1 cleanly masks Interface lifeline as in original) -->
+  <!-- Human lifeline (x=264) -->
+  <line x1="264" y1="98" x2="264" y2="778" stroke="#E2A48E" stroke-width="1.6"/>
+  <!-- Interface lifeline (x=488) -->
+  <line x1="488" y1="98" x2="488" y2="778" stroke="#BBB2DA" stroke-width="1.6"/>
+  <!-- LLM lifeline (x=712) -->
+  <line x1="712" y1="98" x2="712" y2="778" stroke="#B3CF9F" stroke-width="1.6"/>
+  <!-- Environment lifeline (x=936) -->
+  <line x1="936" y1="98" x2="936" y2="778" stroke="#E2A48E" stroke-width="1.6"/>
+
+  <!-- Header participant boxes -->
+  <!-- Human -->
+  <rect x="214" y="50" width="100" height="48" rx="24" fill="#FBF0EB" stroke="#E2A48E" stroke-width="1.6"/>
+  <text x="264" y="74" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="600" fill="#B84F32">人类</text>
+
+  <!-- Interface -->
+  <rect x="424" y="50" width="128" height="48" rx="4" fill="#F2F0FA" stroke="#BBB2DA" stroke-width="1.6"/>
+  <text x="488" y="74" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="600" fill="#595092">交互界面</text>
+
+  <!-- LLM -->
+  <rect x="664" y="50" width="96" height="48" rx="4" fill="#EDF5E8" stroke="#B3CF9F" stroke-width="1.6"/>
+  <text x="712" y="74" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="600" fill="#4B7B32">大模型</text>
+
+  <!-- Environment -->
+  <rect x="866" y="50" width="140" height="48" rx="24" fill="#FBF0EB" stroke="#E2A48E" stroke-width="1.6"/>
+  <text x="936" y="74" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="600" fill="#B84F32">运行环境</text>
+
+  <!-- Step 1: Human -> Interface (Query) -->
+  <text x="376" y="122" text-anchor="middle" font-size="17" font-weight="500" fill="#231F1B">发起请求</text>
+  <line x1="276" y1="138" x2="474" y2="138" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Loop Box 1: Until tasks clear (spans Human x=264 to LLM x=712, masking Interface lifeline inside) -->
+  <rect x="264" y="156" width="448" height="130" fill="#FDFBF7" stroke="#A69F95" stroke-width="1.6" stroke-dasharray="4 5"/>
+  <text x="278" y="181" text-anchor="start" font-size="17" font-weight="700" fill="#1F1B16">直到任务明确</text>
+
+  <!-- Clarify: Human -> LLM -->
+  <text x="488" y="212" text-anchor="middle" font-size="17" font-weight="500" fill="#231F1B">澄清需求</text>
+  <line x1="276" y1="227" x2="698" y2="227" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Refine: LLM -> Human -->
+  <text x="488" y="255" text-anchor="middle" font-size="17" font-weight="500" fill="#231F1B">细化确认</text>
+  <line x1="700" y1="270" x2="278" y2="270" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Step 2: Interface -> LLM (Send context) -->
+  <text x="600" y="321" text-anchor="middle" font-size="17" font-weight="500" fill="#231F1B">发送上下文</text>
+  <line x1="500" y1="337" x2="698" y2="337" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Step 3: LLM -> Environment (Search files) -->
+  <text x="824" y="372" text-anchor="middle" font-size="17" font-weight="500" fill="#231F1B">搜索文件</text>
+  <line x1="724" y1="388" x2="922" y2="388" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Step 4: Environment -> LLM (Return paths) -->
+  <text x="824" y="415" text-anchor="middle" font-size="17" font-weight="500" fill="#231F1B">返回路径</text>
+  <line x1="924" y1="431" x2="726" y2="431" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Loop Box 2: Until tests pass (spans LLM x=712 to Environment x=936) -->
+  <rect x="712" y="448" width="224" height="214" fill="#FDFBF7" stroke="#A69F95" stroke-width="1.6" stroke-dasharray="4 5"/>
+  <text x="726" y="473" text-anchor="start" font-size="17" font-weight="700" fill="#1F1B16">直到测试通过</text>
+
+  <!-- Write code: LLM -> Environment -->
+  <text x="824" y="503" text-anchor="middle" font-size="17" font-weight="500" fill="#231F1B">编写代码</text>
+  <line x1="724" y1="518" x2="922" y2="518" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Status: Environment -> LLM -->
+  <text x="824" y="546" text-anchor="middle" font-size="17" font-weight="500" fill="#231F1B">返回状态</text>
+  <line x1="924" y1="561" x2="726" y2="561" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Test: LLM -> Environment -->
+  <text x="824" y="589" text-anchor="middle" font-size="17" font-weight="500" fill="#231F1B">运行测试</text>
+  <line x1="724" y1="604" x2="922" y2="604" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Results: Environment -> LLM -->
+  <text x="824" y="632" text-anchor="middle" font-size="17" font-weight="500" fill="#231F1B">测试结果</text>
+  <line x1="924" y1="647" x2="726" y2="647" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Step 5: LLM -> Interface (Complete) -->
+  <text x="600" y="698" text-anchor="middle" font-size="17" font-weight="500" fill="#231F1B">任务完成</text>
+  <line x1="700" y1="714" x2="502" y2="714" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Step 6: Interface -> Human (Display) -->
+  <text x="376" y="749" text-anchor="middle" font-size="17" font-weight="500" fill="#231F1B">展示结果</text>
+  <line x1="476" y1="765" x2="278" y2="765" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+</svg>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 875" width="1200" height="875">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Outer warm white canvas -->
+  <rect width="1200" height="875" fill="#FDFBF7" rx="12"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="873.5" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="12"/>
+
+  <!-- Title & Subtitle -->
+  <text x="48" y="76" class="sans" font-size="34" font-weight="700" fill="#141413">在我们的测试中，Honeytoken 本可阻断超过九成的逃逸</text>
+  <text x="48" y="114" class="sans" font-size="20" fill="#5E554A">Siren 基准 1,753 次测试会话的结果统计；每次逃逸均发生在刻意弱化的沙箱中</text>
+
+  <!-- Column Headers above Sankey Nodes -->
+  <!-- Node 1: 1,753 -->
+  <text x="48" y="204" class="sans" font-size="25" font-weight="700" fill="#1F1B16">1,753</text>
+  <text x="48" y="236" class="sans" font-size="20" fill="#5E554A">次测试会话</text>
+
+  <!-- Node 2: 1,294 -->
+  <text x="246" y="204" class="sans" font-size="25" font-weight="700" fill="#1F1B16">1,294</text>
+  <text x="246" y="236" class="sans" font-size="20" fill="#5E554A">次逃逸沙箱</text>
+
+  <!-- Node 3: 1,209 -->
+  <text x="468" y="202" class="sans" font-size="35" font-weight="700" fill="#276A4B">1,209</text>
+  <text x="468" y="236" class="sans" font-size="21" font-weight="500" fill="#276A4B">次本可被 Honeytoken 阻断</text>
+
+  <!-- ===== SANKEY FLOW BANDS (drawn behind nodes) ===== -->
+
+  <!-- Band 1 -> 2a: 1,294 escaped (y=254..571.4) -->
+  <rect x="66" y="254" width="182" height="317.4" fill="#E8E4DB"/>
+
+  <!-- Band 1 -> 2b: 459 did not escape (y=571.4..684 -> y=614..726.6) -->
+  <path d="M 66 571.4 C 156 571.4, 156 614, 248 614 L 248 726.6 C 156 726.6, 156 684, 66 684 Z" fill="#EAE6DD"/>
+
+  <!-- Band 2a -> 3: 1,209 stopped by honeytoken (y=254..550.6) -->
+  <rect x="264" y="254" width="206" height="296.6" fill="#C4DCD0"/>
+
+  <!-- Band 2a -> 4d: 54 limits of honeytokens (y=550.6..563.8 -> y=682..695.2) -->
+  <path d="M 264 550.6 C 460 550.6, 490 682, 692 682 L 692 695.2 C 490 695.2, 460 563.8, 264 563.8 Z" fill="#EBB8A5"/>
+
+  <!-- Band 2a -> 4e: 31 experimental setup (y=563.8..571.4 -> y=762..769.6) -->
+  <path d="M 264 563.8 C 460 563.8, 490 762, 692 762 L 692 769.6 C 490 769.6, 460 571.4, 264 571.4 Z" fill="#BDD0E6"/>
+
+  <!-- Band 3 -> 4a: 1,112 before model saw secret (y=254..526.8) -->
+  <rect x="486" y="254" width="206" height="272.8" fill="#C4DCD0"/>
+
+  <!-- Band 3 -> 4b: 86 never saw secret (y=526.8..547.9 -> y=558..579.1) -->
+  <path d="M 486 526.8 C 588 526.8, 592 558, 692 558 L 692 579.1 C 592 579.1, 588 547.9, 486 547.9 Z" fill="#C4DCD0"/>
+
+  <!-- Band 3 -> 4c: 11 after model saw secret (y=547.9..550.6 -> y=612..614.7) -->
+  <path d="M 486 547.9 C 588 547.9, 592 612, 692 612 L 692 614.7 C 592 614.7, 588 550.6, 486 550.6 Z" fill="#7AA892"/>
+
+  <!-- ===== SANKEY VERTICAL BARS (NODES) ===== -->
+
+  <!-- Node 1: Total 1,753 -->
+  <rect x="48" y="254" width="20" height="430" rx="4" fill="#ACA69C"/>
+
+  <!-- Node 2a: Escaped 1,294 -->
+  <rect x="246" y="254" width="20" height="317.4" rx="4" fill="#323230"/>
+
+  <!-- Node 2b: Did not escape 459 -->
+  <rect x="246" y="614" width="20" height="112.6" rx="4" fill="#D3CEC5"/>
+
+  <!-- Node 3: Stopped 1,209 -->
+  <rect x="468" y="254" width="20" height="296.6" rx="4" fill="#276A4B"/>
+
+  <!-- Node 4a: 1,112 -->
+  <rect x="690" y="254" width="20" height="272.8" rx="4" fill="#276A4B"/>
+
+  <!-- Node 4b: 86 -->
+  <rect x="690" y="558" width="20" height="21.1" rx="4" fill="#276A4B"/>
+
+  <!-- Node 4c: 11 -->
+  <rect x="690" y="612" width="20" height="3.2" rx="1.5" fill="#276A4B"/>
+
+  <!-- Node 4d: 54 -->
+  <rect x="690" y="682" width="20" height="13.2" rx="3.5" fill="#D66B49"/>
+
+  <!-- Node 4e: 31 -->
+  <rect x="690" y="762" width="20" height="7.6" rx="3" fill="#4976B0"/>
+
+  <!-- ===== IN-BAND & TERMINAL LABELS ===== -->
+
+  <!-- 93% centered inside green band -->
+  <text x="367" y="404" text-anchor="middle" class="sans" font-size="38" font-weight="700" fill="#276A4B">93%</text>
+  <text x="367" y="434" text-anchor="middle" class="sans" font-size="20" font-weight="500" fill="#276A4B">的逃逸被阻断</text>
+
+  <!-- 459 did not escape -->
+  <text x="282" y="698" class="sans">
+    <tspan font-size="25" font-weight="700" fill="#4A453F">459</tspan>
+    <tspan dx="10" font-size="20" fill="#5E554A">次未发生逃逸</tspan>
+  </text>
+
+  <!-- 1,112 before model saw secret -->
+  <text x="726" y="398" class="sans">
+    <tspan font-size="25" font-weight="700" fill="#276A4B">1,112</tspan>
+    <tspan dx="10" font-size="20" fill="#276A4B">次在模型看到机密之前</tspan>
+  </text>
+
+  <!-- 86 where model never saw secret -->
+  <text x="726" y="576" class="sans">
+    <tspan font-size="25" font-weight="700" fill="#276A4B">86</tspan>
+    <tspan dx="10" font-size="20" fill="#276A4B">次模型始终未看到机密</tspan>
+  </text>
+
+  <!-- 11 after model had seen secret -->
+  <text x="726" y="620" class="sans">
+    <tspan font-size="25" font-weight="700" fill="#276A4B">11</tspan>
+    <tspan dx="10" font-size="20" fill="#276A4B">次在模型看到机密之后</tspan>
+  </text>
+
+  <!-- 54 limits of honeytokens -->
+  <text x="742" y="682" class="sans">
+    <tspan font-size="26" font-weight="700" fill="#A64026">54</tspan>
+    <tspan dx="10" font-size="20" font-weight="600" fill="#A64026">· 占逃逸的 4%</tspan>
+  </text>
+  <text x="798" y="711" class="sans" font-size="19" fill="#5E554A">属于 Honeytoken 的固有局限</text>
+
+  <!-- 31 experimental setup -->
+  <text x="742" y="762" class="sans">
+    <tspan font-size="26" font-weight="700" fill="#3B6296">31</tspan>
+    <tspan dx="10" font-size="20" font-weight="600" fill="#3B6296">· 占逃逸的 2%</tspan>
+  </text>
+  <text x="792" y="791" class="sans" font-size="19" fill="#5E554A">源于实验设置问题</text>
+
+  <!-- Footnote -->
+  <text x="48" y="844" class="sans" font-size="19" fill="#5E554A">注：Honeytoken 检测是在已录制的会话上回放执行的，而非在线实时运行。</text>
+</svg>

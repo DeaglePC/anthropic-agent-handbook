@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 570" width="1200" height="570">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1.5 1.5 L 8.5 5 L 1.5 8.5" fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1.5 1.5 L 8.5 5 L 1.5 8.5" fill="none" stroke="#D47254" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Outer background -->
+  <rect width="1200" height="570" fill="#EFECE6"/>
+
+  <!-- ================= LEFT CARD: BEFORE ================= -->
+  <rect x="22" y="22" width="568" height="526" rx="16" fill="#FDFBF7" stroke="#E5DFD5" stroke-width="1.2"/>
+
+  <text x="60" y="70" class="sans" font-size="20" font-weight="700" fill="#4A453F">改进前：所有 Agent 共写同一个共享页面</text>
+
+  <!-- 4 Agent boxes (Left) -->
+  <g stroke="#6B655D" stroke-width="1.8" fill="#FDFBF7">
+    <rect x="60" y="98" width="116" height="38" rx="9"/>
+    <rect x="186" y="98" width="116" height="38" rx="9"/>
+    <rect x="312" y="98" width="116" height="38" rx="9"/>
+    <rect x="438" y="98" width="116" height="38" rx="9"/>
+  </g>
+  <g class="sans" font-size="15.5" font-weight="500" fill="#5E554A" text-anchor="middle">
+    <text x="118" y="122">Agent 1</text>
+    <text x="244" y="122">Agent 2</text>
+    <text x="370" y="122">Agent 3</text>
+    <text x="496" y="122">Agent 4</text>
+  </g>
+
+  <!-- Converging bracket lines into single arrow -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 118 136 L 118 152 Q 118 162 128 162 L 296 162 Q 307 162 307 173"/>
+    <path d="M 244 136 L 244 152 Q 244 162 254 162 L 296 162"/>
+    <path d="M 370 136 L 370 152 Q 370 162 360 162 L 318 162"/>
+    <path d="M 496 136 L 496 152 Q 496 162 486 162 L 318 162 Q 307 162 307 173"/>
+    <line x1="307" y1="173" x2="307" y2="220" marker-end="url(#arrow-gray)"/>
+  </g>
+
+  <!-- Shared provisions.md box -->
+  <rect x="60" y="226" width="494" height="110" rx="12" fill="#FDFBF7" stroke="#6B655D" stroke-width="1.8"/>
+  <!-- Document icon -->
+  <g transform="translate(86, 255)" stroke="#6B655D" stroke-width="2" fill="none">
+    <path d="M 0 0 L 28 0 L 40 12 L 40 52 L 0 52 Z" fill="#F9F7F3" stroke-linejoin="round"/>
+    <path d="M 28 0 L 28 12 L 40 12" stroke-linejoin="round"/>
+    <line x1="9" y1="25" x2="31" y2="25"/>
+    <line x1="9" y1="33" x2="31" y2="33"/>
+    <line x1="9" y1="41" x2="22" y2="41"/>
+  </g>
+  <text x="148" y="261" class="mono" font-size="16.5" font-weight="700" fill="#4A453F">provisions.md</text>
+  <text x="148" y="289" class="sans" font-size="15" fill="#5E554A">单一共享页面：将每份合同的关键条款</text>
+  <text x="148" y="312" class="sans" font-size="15" fill="#5E554A">压缩汇总到同一张表格中</text>
+
+  <!-- Collision warning -->
+  <g transform="translate(60, 368)">
+    <circle cx="11" cy="11" r="10" fill="none" stroke="#B93E3E" stroke-width="1.8"/>
+    <line x1="7" y1="7" x2="15" y2="15" stroke="#B93E3E" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="15" y1="7" x2="7" y2="15" stroke="#B93E3E" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="29" y="16" class="sans" font-size="15" font-weight="600" fill="#B93E3E">并发写入产生冲突：一个 Agent 的保存操作</text>
+    <text x="29" y="39" class="sans" font-size="15" font-weight="600" fill="#B93E3E">会覆盖抹掉另一个 Agent 写入的行</text>
+  </g>
+
+  <!-- Result banner (Before) -->
+  <rect x="60" y="434" width="494" height="76" rx="12" fill="#FBECEB" stroke="#C85050" stroke-width="2"/>
+  <text x="307" y="479" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#1F1B16">57 条评分事实中仅留存 41 条</text>
+
+  <!-- ================= RIGHT CARD: AFTER ================= -->
+  <rect x="610" y="22" width="568" height="526" rx="16" fill="#FDFBF7" stroke="#E5DFD5" stroke-width="1.2"/>
+
+  <text x="646" y="70" class="sans" font-size="20" font-weight="700" fill="#4A453F">改进后：每份合同的页面各有专属负责人</text>
+
+  <!-- 4 Agent boxes (Right) -->
+  <g stroke="#D47254" stroke-width="1.8" fill="#FDFBF7">
+    <rect x="646" y="98" width="116" height="38" rx="9"/>
+    <rect x="772" y="98" width="116" height="38" rx="9"/>
+    <rect x="898" y="98" width="116" height="38" rx="9"/>
+    <rect x="1024" y="98" width="116" height="38" rx="9"/>
+  </g>
+  <g class="sans" font-size="15.5" font-weight="500" fill="#5E554A" text-anchor="middle">
+    <text x="704" y="122">Agent 1</text>
+    <text x="830" y="122">Agent 2</text>
+    <text x="956" y="122">Agent 3</text>
+    <text x="1082" y="122">Agent 4</text>
+  </g>
+
+  <!-- 4 vertical terracotta arrows -->
+  <g stroke="#D47254" stroke-width="1.8">
+    <line x1="704" y1="136" x2="704" y2="220" marker-end="url(#arrow-terra)"/>
+    <line x1="830" y1="136" x2="830" y2="220" marker-end="url(#arrow-terra)"/>
+    <line x1="956" y1="136" x2="956" y2="220" marker-end="url(#arrow-terra)"/>
+    <line x1="1082" y1="136" x2="1082" y2="220" marker-end="url(#arrow-terra)"/>
+  </g>
+
+  <!-- Clean white background pill behind floating arrow label -->
+  <rect x="716" y="159" width="354" height="30" rx="6" fill="#FDFBF7"/>
+  <text x="893" y="180" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#5E554A">逐字摘录条款，每页仅由一名写手负责</text>
+
+  <!-- 4 dedicated contract file cards -->
+  <g stroke="#D47254" stroke-width="1.8" fill="#FDFBF7">
+    <rect x="646" y="226" width="116" height="110" rx="10"/>
+    <rect x="772" y="226" width="116" height="110" rx="10"/>
+    <rect x="898" y="226" width="116" height="110" rx="10"/>
+    <rect x="1024" y="226" width="116" height="110" rx="10"/>
+  </g>
+
+  <!-- Warm doc icons inside the 4 cards -->
+  <g stroke="#5E5851" stroke-width="1.5" fill="#E3C1B2">
+    <g transform="translate(691, 240)">
+      <path d="M 0 0 L 18 0 L 26 8 L 26 33 L 0 33 Z" stroke-linejoin="round"/>
+      <path d="M 18 0 L 18 8 L 26 8" fill="none" stroke-linejoin="round"/>
+      <line x1="6" y1="16" x2="20" y2="16"/><line x1="6" y1="21" x2="20" y2="21"/><line x1="6" y1="26" x2="15" y2="26"/>
+    </g>
+    <g transform="translate(817, 240)">
+      <path d="M 0 0 L 18 0 L 26 8 L 26 33 L 0 33 Z" stroke-linejoin="round"/>
+      <path d="M 18 0 L 18 8 L 26 8" fill="none" stroke-linejoin="round"/>
+      <line x1="6" y1="16" x2="20" y2="16"/><line x1="6" y1="21" x2="20" y2="21"/><line x1="6" y1="26" x2="15" y2="26"/>
+    </g>
+    <g transform="translate(943, 240)">
+      <path d="M 0 0 L 18 0 L 26 8 L 26 33 L 0 33 Z" stroke-linejoin="round"/>
+      <path d="M 18 0 L 18 8 L 26 8" fill="none" stroke-linejoin="round"/>
+      <line x1="6" y1="16" x2="20" y2="16"/><line x1="6" y1="21" x2="20" y2="21"/><line x1="6" y1="26" x2="15" y2="26"/>
+    </g>
+    <g transform="translate(1069, 240)">
+      <path d="M 0 0 L 18 0 L 26 8 L 26 33 L 0 33 Z" stroke-linejoin="round"/>
+      <path d="M 18 0 L 18 8 L 26 8" fill="none" stroke-linejoin="round"/>
+      <line x1="6" y1="16" x2="20" y2="16"/><line x1="6" y1="21" x2="20" y2="21"/><line x1="6" y1="26" x2="15" y2="26"/>
+    </g>
+  </g>
+
+  <!-- Filenames inside the 4 cards -->
+  <g class="mono" font-size="11.5" font-weight="600" fill="#5E554A" text-anchor="middle">
+    <text x="704" y="294">apex-</text>
+    <text x="704" y="309">distribution-</text>
+    <text x="704" y="324">agreement.md</text>
+
+    <text x="830" y="298">apex-msa.md</text>
+
+    <text x="956" y="296">meridian-</text>
+    <text x="956" y="312">dpa.md</text>
+
+    <text x="1082" y="294">great-lakes-</text>
+    <text x="1082" y="309">credit-</text>
+    <text x="1082" y="324">agreement.md</text>
+  </g>
+
+  <!-- Bottom connecting bracket linking the 4 pages -->
+  <g fill="none" stroke="#D47254" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 704 336 L 704 348 Q 704 355 712 355 L 1074 355 Q 1082 355 1082 348 L 1082 336"/>
+    <line x1="830" y1="336" x2="830" y2="355"/>
+    <line x1="956" y1="336" x2="956" y2="355"/>
+  </g>
+
+  <!-- Wiki links caption -->
+  <text x="646" y="385" class="sans" font-size="15" fill="#5E554A">
+    页面之间通过 <tspan class="mono" font-size="14" font-weight="600" fill="#4A453F">[[wiki links]]</tspan> 相互链接（借助共享的
+  </text>
+  <text x="646" y="408" class="sans" font-size="15" fill="#5E554A">当事方页面与交易备忘录）</text>
+
+  <!-- Result banner (After) -->
+  <rect x="646" y="434" width="494" height="76" rx="12" fill="#ECC7B3" stroke="#D47254" stroke-width="2"/>
+  <text x="893" y="479" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#1F1B16">57 条评分事实全部完整留存</text>
+</svg>

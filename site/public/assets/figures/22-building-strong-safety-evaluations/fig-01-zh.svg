@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .title-main { font-size: 36px; font-weight: 700; fill: #141413; }
+      .col-head { font-size: 18px; font-weight: 700; fill: #3D3832; }
+      .card-title { font-size: 16px; font-weight: 700; fill: #1F1B16; }
+      .card-body { font-size: 14px; font-weight: 400; fill: #5E554A; }
+      .badge-num { font-size: 14px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+  </defs>
+
+  <!-- Outer warm canvas -->
+  <rect width="1200" height="660" rx="12" fill="#ECE8DF" />
+
+  <!-- Main Heading -->
+  <text x="600" y="66" text-anchor="middle" class="sans title-main">构建 AI 安全评测的实践建议</text>
+
+  <!-- Main Inner Panel -->
+  <rect x="24" y="104" width="1152" height="532" rx="16" fill="#FDFBF7" stroke="#E4DFD4" stroke-width="1" />
+
+  <!-- Column Headers & Connectors -->
+  <!-- Col 1 Header: Safety first -->
+  <text x="180" y="156" text-anchor="middle" class="sans col-head">安全优先</text>
+
+  <!-- Dashed arrow Col 1 -> Col 2 -->
+  <g stroke="#78716C" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="306" y1="150" x2="332" y2="150" stroke-dasharray="4 4" />
+    <polyline points="325,143 333,150 325,157" />
+  </g>
+
+  <!-- Col 2 Header: (1) Design -->
+  <circle cx="432" cy="150" r="13" fill="#D4714E" />
+  <text x="432" y="155" text-anchor="middle" class="sans badge-num">1</text>
+  <text x="454" y="156" class="sans col-head">设计</text>
+
+  <!-- Solid terracotta arrow Col 2 -> Col 3 -->
+  <g stroke="#D4714E" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="586" y1="150" x2="612" y2="150" />
+    <polyline points="605,143 613,150 605,157" />
+  </g>
+
+  <!-- Col 3 Header: (2) Run -->
+  <circle cx="712" cy="150" r="13" fill="#D4714E" />
+  <text x="712" y="155" text-anchor="middle" class="sans badge-num">2</text>
+  <text x="734" y="156" class="sans col-head">执行</text>
+
+  <!-- Solid terracotta arrow Col 3 -> Col 4 -->
+  <g stroke="#D4714E" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="866" y1="150" x2="892" y2="150" />
+    <polyline points="885,143 893,150 885,157" />
+  </g>
+
+  <!-- Col 4 Header: (3) Report -->
+  <circle cx="992" cy="150" r="13" fill="#D4714E" />
+  <text x="992" y="155" text-anchor="middle" class="sans badge-num">3</text>
+  <text x="1014" y="156" class="sans col-head">报告</text>
+
+  <!-- ==================== COLUMN 1: 安全优先 ==================== -->
+  <!-- Card 1.1 -->
+  <rect x="60" y="182" width="240" height="114" rx="10" fill="#EFECE4" stroke="#CCC5B8" stroke-width="1.3" />
+  <text x="78" y="214" class="sans card-title">组建技能互补的团队</text>
+  <text x="78" y="244" class="sans card-body">
+    <tspan x="78" dy="0">尽早引入领域专家</tspan>
+    <tspan x="78" dy="22">与方法论专家。</tspan>
+  </text>
+
+  <!-- Card 1.2 -->
+  <rect x="60" y="314" width="240" height="104" rx="10" fill="#EFECE4" stroke="#CCC5B8" stroke-width="1.3" />
+  <text x="78" y="346" class="sans card-title">安全地运行评测</text>
+  <text x="78" y="376" class="sans card-body">
+    <tspan x="78" dy="0">确保测试环境安全受控。</tspan>
+  </text>
+
+  <!-- ==================== COLUMN 2: 1 设计 ==================== -->
+  <!-- Card 2.1 -->
+  <rect x="340" y="182" width="240" height="136" rx="10" fill="#FFFFFF" stroke="#5A554E" stroke-width="1.4" />
+  <text x="358" y="214" class="sans card-title">让设计与研究问题匹配</text>
+  <text x="358" y="244" class="sans card-body">
+    <tspan x="358" dy="0">基准对比仅属观察性结果；</tspan>
+    <tspan x="358" dy="22">要得出因果结论，</tspan>
+    <tspan x="358" dy="22">必须采用因果对照设计。</tspan>
+  </text>
+
+  <!-- Card 2.2 -->
+  <rect x="340" y="336" width="240" height="124" rx="10" fill="#FFFFFF" stroke="#5A554E" stroke-width="1.4" />
+  <text x="358" y="368" class="sans card-title">测量你真正关心的概念</text>
+  <text x="358" y="398" class="sans card-body">
+    <tspan x="358" dy="0">先明确界定待测构念；</tspan>
+    <tspan x="358" dy="22">同时衡量两个方向的失效。</tspan>
+  </text>
+
+  <!-- Card 2.3 -->
+  <rect x="340" y="478" width="240" height="124" rx="10" fill="#FFFFFF" stroke="#5A554E" stroke-width="1.4" />
+  <text x="358" y="510" class="sans card-title">确保结果具备泛化能力</text>
+  <text x="358" y="540" class="sans card-body">
+    <tspan x="358" dy="0">任务立足真实行为，覆盖</tspan>
+    <tspan x="358" dy="22">多元风格、语言与轮次。</tspan>
+  </text>
+
+  <!-- ==================== COLUMN 3: 2 执行 ==================== -->
+  <!-- Card 3.1 -->
+  <rect x="620" y="182" width="240" height="136" rx="10" fill="#FFFFFF" stroke="#5A554E" stroke-width="1.4" />
+  <text x="638" y="214" class="sans card-title">保持度量的内部效度</text>
+  <text x="638" y="244" class="sans card-body">
+    <tspan x="638" dy="0">实施随机化处理、排查</tspan>
+    <tspan x="638" dy="22">数据污染，并严格校准</tspan>
+    <tspan x="638" dy="22">你的评分器。</tspan>
+  </text>
+
+  <!-- Card 3.2 -->
+  <rect x="620" y="336" width="240" height="116" rx="10" fill="#FFFFFF" stroke="#5A554E" stroke-width="1.4" />
+  <text x="638" y="368" class="sans card-title">预先注册分析方案</text>
+  <text x="638" y="398" class="sans card-body">
+    <tspan x="638" dy="0">在看到评测数据之前，</tspan>
+    <tspan x="638" dy="22">先敲定统计分析计划。</tspan>
+  </text>
+
+  <!-- ==================== COLUMN 4: 3 报告 ==================== -->
+  <!-- Card 4.1 -->
+  <rect x="900" y="182" width="240" height="116" rx="10" fill="#FFFFFF" stroke="#5A554E" stroke-width="1.4" />
+  <text x="918" y="214" class="sans card-title">完整报告统计信息</text>
+  <text x="918" y="244" class="sans card-body">
+    <tspan x="918" dy="0">呈现不确定性区间、校正</tspan>
+    <tspan x="918" dy="22">方法及无变化的结果。</tspan>
+  </text>
+
+  <!-- Card 4.2 -->
+  <rect x="900" y="316" width="240" height="116" rx="10" fill="#FFFFFF" stroke="#5A554E" stroke-width="1.4" />
+  <text x="918" y="348" class="sans card-title">详尽记录一切配置</text>
+  <text x="918" y="378" class="sans card-body">
+    <tspan x="918" dy="0">提供充足的运行细节，</tspan>
+    <tspan x="918" dy="22">确保他人能够完整复现。</tspan>
+  </text>
+
+  <!-- Card 4.3 -->
+  <rect x="900" y="450" width="240" height="132" rx="10" fill="#FFFFFF" stroke="#5A554E" stroke-width="1.4" />
+  <text x="918" y="482" class="sans card-title">负责任地披露缺陷</text>
+  <text x="918" y="512" class="sans card-body">
+    <tspan x="918" dy="0">及时上报发现的问题，</tspan>
+    <tspan x="918" dy="22">并在公开发表前留出</tspan>
+    <tspan x="918" dy="22">合理的修复窗口。</tspan>
+  </text>
+</svg>

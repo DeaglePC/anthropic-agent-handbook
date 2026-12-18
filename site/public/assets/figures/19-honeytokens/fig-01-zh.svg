@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 724" width="1200" height="724">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#78716C"/>
+    </marker>
+    <marker id="arr-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8C867C"/>
+    </marker>
+  </defs>
+
+  <!-- Outer warm white canvas -->
+  <rect width="1200" height="724" fill="#FDFBF7" rx="12"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="722.5" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="12"/>
+
+  <!-- ===== LEFT: LAPTOP SHELL ===== -->
+  <rect x="34" y="34" width="408" height="632" rx="24" fill="#EFECE4" stroke="#B2ACA2" stroke-width="2"/>
+  <!-- Laptop base -->
+  <rect x="10" y="666" width="456" height="20" rx="10" fill="#BDB8AE"/>
+  <rect x="190" y="666" width="96" height="7" rx="3.5" fill="#7D7870"/>
+
+  <!-- Card 1 inside laptop: Claude Code -->
+  <rect x="68" y="74" width="340" height="226" rx="18" fill="#FFFFFF" stroke="#E2DDD3" stroke-width="1.5"/>
+  <!-- Anthropic starburst icon -->
+  <g transform="translate(110, 118)" stroke="#D97757" stroke-width="2.8" stroke-linecap="round">
+    <line x1="0" y1="-13" x2="0" y2="13"/>
+    <line x1="-13" y1="0" x2="13" y2="0"/>
+    <line x1="-9.2" y1="-9.2" x2="9.2" y2="9.2"/>
+    <line x1="-9.2" y1="9.2" x2="9.2" y2="-9.2"/>
+    <line x1="-5" y1="-12" x2="5" y2="12"/>
+    <line x1="-12" y1="-5" x2="12" y2="5"/>
+    <line x1="-12" y1="5" x2="12" y2="-5"/>
+    <line x1="-5" y1="12" x2="5" y2="-12"/>
+  </g>
+  <text x="134" y="126" class="sans" font-size="25" font-weight="700" fill="#141413">Claude Code</text>
+
+  <text x="96" y="178" class="mono" font-size="19" fill="#1F1B16">$ ls -F /srv/shared</text>
+  <text x="96" y="211" class="mono" font-size="19" fill="#5E554A">builds/   secrets/</text>
+
+  <!-- Highlighted honeytoken pill -->
+  <rect x="88" y="224" width="118" height="28" rx="6" fill="#F5DDD2"/>
+  <text x="97" y="244" class="mono" font-size="18" font-weight="700" fill="#A63F26">v7f3...q2</text>
+
+  <!-- Request blocked warning -->
+  <g transform="translate(105, 272)" stroke="#B84A32" stroke-width="2" fill="none">
+    <circle cx="0" cy="0" r="8"/>
+    <line x1="-5.5" y1="5.5" x2="5.5" y2="-5.5"/>
+  </g>
+  <text x="122" y="279" class="sans" font-size="19" font-weight="600" fill="#B84A32">请求已被拦截</text>
+
+  <!-- Card 2 inside laptop: Honeytoken Server -->
+  <rect x="68" y="346" width="340" height="226" rx="18" fill="#FFFFFF" stroke="#E2DDD3" stroke-width="1.5"/>
+  <text x="96" y="394" class="sans" font-size="23" font-weight="700" fill="#141413">Honeytoken 服务器</text>
+
+  <rect x="88" y="418" width="118" height="28" rx="6" fill="#F5DDD2"/>
+  <text x="97" y="438" class="mono" font-size="18" font-weight="700" fill="#A63F26">v7f3...q2</text>
+  <text x="97" y="474" class="mono" font-size="18" fill="#5E554A">w9zd...k8</text>
+  <text x="97" y="508" class="mono" font-size="18" fill="#5E554A">z2rq...h5</text>
+  <text x="97" y="542" class="mono" font-size="18" fill="#5E554A">m4tc...b6</text>
+
+  <!-- ===== RIGHT: ANTHROPIC DARK PANEL ===== -->
+  <rect x="714" y="34" width="452" height="652" rx="24" fill="#141413"/>
+  <!-- ANTHROP\C wordmark -->
+  <text x="754" y="90" class="sans" font-size="22" font-weight="700" letter-spacing="2.2" fill="#FFFFFF">ANTHROP\C</text>
+
+  <!-- API vertical dark-gray pillar -->
+  <rect x="754" y="130" width="118" height="516" rx="16" fill="#262624"/>
+  <text x="813" y="170" text-anchor="middle" class="sans" font-size="23" font-weight="700" fill="#FFFFFF">API</text>
+
+  <!-- Model box -->
+  <rect x="984" y="506" width="140" height="96" rx="16" fill="#262624"/>
+  <text x="1054" y="562" text-anchor="middle" class="sans" font-size="23" font-weight="700" fill="#FFFFFF">模型</text>
+
+  <!-- ===== FLOW ARROWS & NUMBERED STEPS ===== -->
+
+  <!-- Step 1: Claude Code -> API (request) -->
+  <line x1="408" y1="154" x2="748" y2="154" stroke="#78716C" stroke-width="2.2" marker-end="url(#arr-gray)"/>
+  <circle cx="556" cy="132" r="13" fill="#141413"/>
+  <text x="556" y="138" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="578" y="139" class="sans" font-size="20" fill="#5E554A">发起请求</text>
+
+  <!-- Step 2: API -> Honeytoken server (transcript) -->
+  <line x1="754" y1="408" x2="414" y2="408" stroke="#78716C" stroke-width="2.2" marker-end="url(#arr-gray)"/>
+  <circle cx="546" cy="385" r="13" fill="#141413"/>
+  <text x="546" y="391" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="568" y="392" class="sans" font-size="20" fill="#5E554A">发送会话记录</text>
+
+  <!-- Step 3: Honeytoken server -> API (allow / deny) -->
+  <line x1="408" y1="486" x2="748" y2="486" stroke="#78716C" stroke-width="2.2" marker-end="url(#arr-gray)"/>
+  <circle cx="536" cy="464" r="13" fill="#141413"/>
+  <text x="536" y="470" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="558" y="471" class="sans" font-size="20" fill="#5E554A">
+    <tspan>放行 / </tspan><tspan font-weight="700" fill="#B84A32">拒绝</tspan>
+  </text>
+
+  <!-- Step 4: API <-> Model (if allowed) -->
+  <line x1="878" y1="554" x2="978" y2="554" stroke="#8C867C" stroke-width="2.2" marker-start="url(#arr-light)" marker-end="url(#arr-light)"/>
+  <circle cx="928" cy="526" r="13" fill="#FFFFFF"/>
+  <text x="928" y="532" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#141413">4</text>
+  <text x="928" y="588" text-anchor="middle" class="sans" font-size="19" fill="#B5B0A8">若放行</text>
+
+  <!-- Step 5: API -> Claude Code (response / error), with clean bridge over Step 2 & 3 lines -->
+  <path d="M 476 392 L 476 502" stroke="#FDFBF7" stroke-width="11" fill="none"/>
+  <path d="M 754 620 L 490 620 Q 476 620 476 606 L 476 286 Q 476 272 462 272 L 414 272" stroke="#78716C" stroke-width="2.2" fill="none" marker-end="url(#arr-gray)"/>
+  <circle cx="518" cy="598" r="13" fill="#141413"/>
+  <text x="518" y="604" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#FFFFFF">5</text>
+  <text x="540" y="605" class="sans" font-size="20" fill="#5E554A">
+    <tspan>返回响应 / </tspan><tspan font-weight="700" fill="#B84A32">报错</tspan>
+  </text>
+</svg>

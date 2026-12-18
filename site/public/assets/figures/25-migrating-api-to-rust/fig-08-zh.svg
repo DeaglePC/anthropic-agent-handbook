@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 776" width="1200" height="776">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#6E685F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Warm white background -->
+  <rect width="1200" height="776" fill="#FDFBF7" rx="14"/>
+  <rect x="1" y="1" width="1198" height="774" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="14"/>
+
+  <!-- ==================== TIER 1: PYTHON vs RUST CHECKPOINTS ==================== -->
+  <!-- Row labels -->
+  <text class="sans" x="80" y="114" font-size="17" font-weight="700" fill="#1F1B16">Python</text>
+  <text class="sans" x="80" y="248" font-size="17" font-weight="700" fill="#1F1B16">Rust</text>
+
+  <!-- Python Row Boxes (y=76, h=64) -->
+  <rect x="172" y="76" width="118" height="64" rx="10" fill="#FDFBF7" stroke="#8E887E" stroke-width="1.8"/>
+  <text class="sans" x="231" y="114" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">解析</text>
+
+  <line x1="290" y1="108" x2="322" y2="108" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <rect x="330" y="76" width="138" height="64" rx="10" fill="#FDFBF7" stroke="#8E887E" stroke-width="1.8"/>
+  <text class="sans" x="399" y="114" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">校验</text>
+
+  <line x1="468" y1="108" x2="500" y2="108" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <rect x="508" y="76" width="172" height="64" rx="10" fill="#FDFBF7" stroke="#8E887E" stroke-width="1.8"/>
+  <text class="sans" x="594" y="114" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">构造提示词</text>
+
+  <line x1="680" y1="108" x2="712" y2="108" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <rect x="720" y="76" width="170" height="64" rx="10" fill="#E8E4DA" stroke="#8E887E" stroke-width="1.8"/>
+  <text class="sans" x="805" y="104" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">模型</text>
+  <text class="sans" x="805" y="126" text-anchor="middle" font-size="14" fill="#4A453F">只调用一次</text>
+
+  <line x1="890" y1="108" x2="922" y2="108" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <rect x="930" y="76" width="190" height="64" rx="10" fill="#FDFBF7" stroke="#8E887E" stroke-width="1.8"/>
+  <text class="sans" x="1025" y="114" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">处理输出</text>
+
+  <!-- Rust Row Boxes (y=210, h=64) -->
+  <rect x="172" y="210" width="118" height="64" rx="10" fill="#E6EFFA" stroke="#2D74C4" stroke-width="2"/>
+  <text class="sans" x="231" y="248" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">解析</text>
+
+  <line x1="290" y1="242" x2="322" y2="242" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <rect x="330" y="210" width="138" height="64" rx="10" fill="#E6EFFA" stroke="#2D74C4" stroke-width="2"/>
+  <text class="sans" x="399" y="248" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">校验</text>
+
+  <line x1="468" y1="242" x2="500" y2="242" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <rect x="508" y="210" width="172" height="64" rx="10" fill="#E6EFFA" stroke="#2D74C4" stroke-width="2"/>
+  <text class="sans" x="594" y="248" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">构造提示词</text>
+
+  <!-- Output replayed dashed elbow arrow -->
+  <path d="M 750 140 L 750 232 Q 750 242 760 242 L 922 242" fill="none" stroke="#6E685F" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <text class="sans" x="836" y="229" text-anchor="middle" font-size="14.5" fill="#6B655D">输出回放</text>
+
+  <rect x="930" y="210" width="190" height="64" rx="10" fill="#E6EFFA" stroke="#2D74C4" stroke-width="2"/>
+  <text class="sans" x="1025" y="248" text-anchor="middle" font-size="16" font-weight="700" fill="#1F1B16">处理输出</text>
+
+  <!-- Vertical Checkpoint Connectors & Dots (y=140..210) -->
+  <!-- Parse: Same -->
+  <line x1="208" y1="140" x2="208" y2="210" stroke="#8E887E" stroke-width="1.8"/>
+  <circle cx="208" cy="175" r="9.5" fill="#1E8A5B"/>
+  <text class="sans" x="226" y="180.5" font-size="15" font-weight="500" fill="#1F1B16">一致</text>
+
+  <!-- Validate: Same -->
+  <line x1="366" y1="140" x2="366" y2="210" stroke="#8E887E" stroke-width="1.8"/>
+  <circle cx="366" cy="175" r="9.5" fill="#1E8A5B"/>
+  <text class="sans" x="384" y="180.5" font-size="15" font-weight="500" fill="#1F1B16">一致</text>
+
+  <!-- Build prompt: First to differ -->
+  <line x1="542" y1="140" x2="542" y2="210" stroke="#8E887E" stroke-width="1.8"/>
+  <circle cx="542" cy="175" r="9.5" fill="#B63232"/>
+  <text class="sans" x="560" y="180.5" font-size="15" font-weight="700" fill="#1F1B16">首个差异点</text>
+
+  <!-- Process output: Same -->
+  <line x1="964" y1="140" x2="964" y2="210" stroke="#8E887E" stroke-width="1.8"/>
+  <circle cx="964" cy="175" r="9.5" fill="#1E8A5B"/>
+  <text class="sans" x="982" y="180.5" font-size="15" font-weight="500" fill="#1F1B16">一致</text>
+
+  <!-- ==================== TIER 2: THE TWO PROMPTS (DASHED BOX) ==================== -->
+  <rect x="80" y="320" width="1040" height="222" rx="14" fill="none" stroke="#968F83" stroke-width="1.8" stroke-dasharray="6 5"/>
+
+  <!-- Downward arrow from Build prompt into Tier 2 -->
+  <line x1="542" y1="274" x2="542" y2="366" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Tier 2 header row -->
+  <text class="sans" x="104" y="358" font-size="17" font-weight="700" fill="#1F1B16">两份提示词</text>
+  <text class="sans" x="1096" y="358" text-anchor="end" font-size="16" fill="#1F1B16">
+    <tspan font-weight="400">已逐字节比对，但正文文本</tspan><tspan font-weight="700">不写入记录</tspan>
+  </text>
+
+  <!-- Sub-headers above pieces -->
+  <text class="sans" x="308" y="396" font-size="15" font-weight="600" fill="#1F1B16">片段 2</text>
+  <text class="sans" x="560" y="396" font-size="15.5" font-weight="700" fill="#1F1B16">第 17 字节</text>
+  <text class="sans" x="976" y="396" text-anchor="end" font-size="14.5" fill="#6B655D">长度相同，仅键顺序不同</text>
+
+  <!-- Python Prompt Row (y=408..458) -->
+  <text class="sans" x="104" y="439" font-size="16.5" font-weight="700" fill="#1F1B16">Python</text>
+  <rect x="192" y="408" width="104" height="50" rx="8" fill="#FDFBF7" stroke="#8E887E" stroke-width="1.6"/>
+  <text class="sans" x="244" y="439" text-anchor="middle" font-size="15" fill="#1F1B16">片段 1</text>
+
+  <rect x="304" y="408" width="680" height="50" rx="8" fill="#FDFBF7" stroke="#8E887E" stroke-width="1.6"/>
+  <!-- Aligned precisely around x=542 (byte 17 boundary!) -->
+  <text class="mono" x="537" y="439" text-anchor="end" font-size="15.5" fill="#1F1B16">{"properties": {"</text>
+  <text class="mono" x="548" y="439" text-anchor="start" font-size="15.5" fill="#1F1B16">
+    <tspan font-weight="700">reasoning</tspan>": {...}, "<tspan font-weight="700">answer</tspan>": {...}}, ...}
+  </text>
+
+  <rect x="992" y="408" width="104" height="50" rx="8" fill="#FDFBF7" stroke="#8E887E" stroke-width="1.6"/>
+  <text class="sans" x="1044" y="439" text-anchor="middle" font-size="15" fill="#1F1B16">片段 3</text>
+
+  <!-- Rust Prompt Row (y=472..522) -->
+  <text class="sans" x="104" y="503" font-size="16.5" font-weight="700" fill="#1F1B16">Rust</text>
+  <rect x="192" y="472" width="104" height="50" rx="8" fill="#E6EFFA" stroke="#2D74C4" stroke-width="1.8"/>
+  <text class="sans" x="244" y="503" text-anchor="middle" font-size="15" fill="#1F1B16">片段 1</text>
+
+  <rect x="304" y="472" width="680" height="50" rx="8" fill="#E6EFFA" stroke="#2D74C4" stroke-width="1.8"/>
+  <!-- Aligned precisely around x=542 (byte 17 boundary!) -->
+  <text class="mono" x="537" y="503" text-anchor="end" font-size="15.5" fill="#1F1B16">{"properties": {"</text>
+  <text class="mono" x="548" y="503" text-anchor="start" font-size="15.5" fill="#1F1B16">
+    <tspan font-weight="700">answer</tspan>": {...}, "<tspan font-weight="700">reasoning</tspan>": {...}}, ...}
+  </text>
+
+  <rect x="992" y="472" width="104" height="50" rx="8" fill="#E6EFFA" stroke="#2D74C4" stroke-width="1.8"/>
+  <text class="sans" x="1044" y="503" text-anchor="middle" font-size="15" fill="#1F1B16">片段 3</text>
+
+  <!-- Vertical Red Byte-17 Diff Line + Top Dot -->
+  <line x1="542" y1="398" x2="542" y2="522" stroke="#B63232" stroke-width="3"/>
+  <circle cx="542" cy="391" r="8" fill="#B63232"/>
+
+  <!-- ==================== TIER 3: DIFF RECORD -> CLAUDE AGENT ==================== -->
+  <line x1="542" y1="528" x2="542" y2="588" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text class="sans" x="558" y="574" font-size="15" fill="#6B655D">差异记录：只记位置，不记内容</text>
+
+  <!-- Record Card (Left) -->
+  <rect x="80" y="596" width="714" height="102" rx="14" fill="#EBE7DE" stroke="#8E887E" stroke-width="1.8"/>
+
+  <!-- Col 1: Step -->
+  <text class="sans" x="104" y="636" font-size="14.5" fill="#5E554A">步骤</text>
+  <text class="sans" x="104" y="668" font-size="17" font-weight="700" fill="#1F1B16">构造提示词</text>
+  <line x1="226" y1="616" x2="226" y2="678" stroke="#C8C1B6" stroke-width="1.5"/>
+
+  <!-- Col 2: Piece -->
+  <text class="sans" x="248" y="636" font-size="14.5" fill="#5E554A">片段</text>
+  <text class="sans" x="248" y="668" font-size="17" font-weight="700" fill="#1F1B16">第 2/3 段</text>
+  <line x1="354" y1="616" x2="354" y2="678" stroke="#C8C1B6" stroke-width="1.5"/>
+
+  <!-- Col 3: Lengths, bytes -->
+  <text class="sans" x="376" y="636" font-size="14.5" fill="#5E554A">长度（字节）</text>
+  <text class="sans" x="376" y="668" font-size="17" font-weight="700" fill="#1F1B16">190 与 190</text>
+  <line x1="504" y1="616" x2="504" y2="678" stroke="#C8C1B6" stroke-width="1.5"/>
+
+  <!-- Col 4: First difference -->
+  <text class="sans" x="526" y="636" font-size="14.5" fill="#5E554A">首个差异</text>
+  <circle cx="536" cy="662" r="8" fill="#B63232"/>
+  <text class="sans" x="552" y="668" font-size="17" font-weight="700" fill="#1F1B16">第 17 字节</text>
+  <line x1="668" y1="616" x2="668" y2="678" stroke="#C8C1B6" stroke-width="1.5"/>
+
+  <!-- Col 5: Text -->
+  <text class="sans" x="692" y="636" font-size="14.5" fill="#5E554A">正文文本</text>
+  <text class="sans" x="692" y="668" font-size="17" font-weight="700" fill="#1F1B16">无</text>
+
+  <!-- Arrow to Claude Agent -->
+  <line x1="794" y1="647" x2="834" y2="647" stroke="#6E685F" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Claude Agent Card (Right) -->
+  <rect x="842" y="596" width="278" height="102" rx="14" fill="#EFEBFB" stroke="#6754C8" stroke-width="2"/>
+  <text class="sans" x="981" y="630" text-anchor="middle" font-size="17.5" font-weight="700" fill="#1F1B16">Claude Agent</text>
+  <text class="sans" x="981" y="656" text-anchor="middle" font-size="14.5" fill="#4A453F">根据差异记录</text>
+  <text class="sans" x="981" y="678" text-anchor="middle" font-size="14.5" fill="#4A453F">反向定位源码问题</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326">
+  <defs>
+    <style>
+      .dir {
+        font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+        font-size: 22px;
+        font-weight: 600;
+        fill: #2A2520;
+      }
+      .file {
+        font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+        font-size: 21px;
+        font-weight: 400;
+        fill: #4A453F;
+      }
+      .comment {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 18px;
+        font-weight: 400;
+        fill: #847B70;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer canvas -->
+  <rect x="0" y="0" width="1200" height="326" rx="12" fill="#FDFBF7"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="324.5" rx="12" fill="none" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Inner card -->
+  <rect x="24" y="22" width="1152" height="282" rx="16" fill="#FFFFFF" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Tree connector lines -->
+  <g stroke="#8C857B" stroke-width="2" fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- Vertical stem from /email-agent/ to conversations/ -->
+    <path d="M 94 94 L 94 128 L 116 128"/>
+    <!-- Vertical guide line under /email-agent/ matching original left bar -->
+    <line x1="94" y1="146" x2="94" y2="262"/>
+    <!-- Connectors for 3 files under conversations/ -->
+    <path d="M 138 148 L 138 172 L 160 172"/>
+    <path d="M 138 172 L 138 216 L 160 216"/>
+    <path d="M 138 216 L 138 260 L 160 260"/>
+  </g>
+
+  <!-- Directory & file labels -->
+  <text x="80" y="84" class="dir">/email-agent/</text>
+  <text x="128" y="135" class="dir">conversations/</text>
+  <text x="172" y="179" class="file">2025-09-project-alpha-discussion.md</text>
+  <text x="172" y="223" class="file">2025-09-customer-support-thread.md</text>
+  <text x="172" y="267" class="file">2025-08-vendor-negotiations.md</text>
+
+  <!-- Subtle vertical divider -->
+  <line x1="704" y1="62" x2="704" y2="274" stroke="#EFEAE2" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Chinese annotations -->
+  <text x="730" y="84" class="comment"># 邮件 Agent 根目录</text>
+  <text x="730" y="135" class="comment"># 历史往来邮件存储目录</text>
+  <text x="730" y="179" class="comment"># Alpha 项目讨论记录</text>
+  <text x="730" y="223" class="comment"># 客户支持邮件往来</text>
+  <text x="730" y="267" class="comment"># 供应商商务谈判记录</text>
+</svg>

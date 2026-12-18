@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1075" width="1200" height="1075">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+    <!-- Claude sunburst icon centered at (0,0) -->
+    <g id="claude-star">
+      <line x1="0" y1="-16" x2="0" y2="16" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="-16" y1="0" x2="16" y2="0" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="-11.3" y1="-11.3" x2="11.3" y2="11.3" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="11.3" y1="-11.3" x2="-11.3" y2="11.3" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="-6" y1="-14.5" x2="6" y2="14.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="6" y1="-14.5" x2="-6" y2="14.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="-14.5" y1="-6" x2="14.5" y2="6" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="14.5" y1="-6" x2="-14.5" y2="6" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="4" fill="#FFFFFF"/>
+    </g>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0" y="0" width="1200" height="1075" fill="#FDFBF7" rx="12"/>
+  <rect x="1" y="1" width="1198" height="1073" fill="none" stroke="#EAE5DC" stroke-width="2" rx="12"/>
+
+  <!-- Outer Slack window frame -->
+  <rect x="36" y="28" width="1128" height="1018" rx="14" fill="#FAF9F5" stroke="#DDD7CB" stroke-width="1.8"/>
+
+  <!-- Window top bar -->
+  <path d="M 36 42 Q 36 28 50 28 L 1150 28 Q 1164 28 1164 42 L 1164 66 L 36 66 Z" fill="#EAE6DC"/>
+  <circle cx="62" cy="47" r="6" fill="#C9C3B7"/>
+  <circle cx="82" cy="47" r="6" fill="#C9C3B7"/>
+  <circle cx="102" cy="47" r="6" fill="#C9C3B7"/>
+
+  <!-- Channel Header -->
+  <rect x="37" y="66" width="1126" height="64" fill="#FDFBF7"/>
+  <line x1="36" y1="130" x2="1164" y2="130" stroke="#DDD7CB" stroke-width="1.4"/>
+  <text x="76" y="106" class="sans" font-size="22" font-weight="700" fill="#1F1B16"># rust-migration</text>
+
+  <!-- ================= MESSAGE 1: Engineer 1 ================= -->
+  <rect x="76" y="164" width="56" height="56" rx="10" fill="#EAE6DC" stroke="#78716C" stroke-width="1.6"/>
+  <text x="104" y="199" text-anchor="middle" class="sans" font-size="19" font-weight="700" fill="#2E2A25">E1</text>
+
+  <text x="152" y="186" class="sans" font-size="19.5" font-weight="700" fill="#1F1B16">工程师 1</text>
+  <text x="236" y="186" class="sans" font-size="16" fill="#78716C">下午 4:50</text>
+  <!-- Thread pill -->
+  <rect x="852" y="160" width="272" height="32" rx="7" fill="#EAE6DC"/>
+  <text x="988" y="182" text-anchor="middle" class="sans" font-size="15.5" fill="#6B655D">讨论串：<tspan font-weight="700" fill="#1F1B16">还有哪些差异？</tspan></text>
+
+  <text x="152" y="220" class="sans" font-size="19" fill="#1F1B16">我没看懂你们下一个目标是什么，能再详细解释一下吗？</text>
+
+  <!-- ================= MESSAGE 2: Claude coordinating agent ================= -->
+  <rect x="76" y="256" width="56" height="56" rx="10" fill="#D97757"/>
+  <use href="#claude-star" transform="translate(104, 284)"/>
+
+  <text x="152" y="278" class="sans" font-size="19.5" font-weight="700" fill="#1F1B16">Claude</text>
+  <rect x="228" y="258" width="52" height="26" rx="5" fill="#FAF9F5" stroke="#A8A298" stroke-width="1.4"/>
+  <text x="254" y="276" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#6B655D">APP</text>
+  <text x="292" y="278" class="sans" font-size="17" font-weight="600" fill="#4A453F">协调 Agent</text>
+  <text x="392" y="278" class="sans" font-size="16" fill="#78716C">下午 5:10</text>
+  <!-- Thread pill -->
+  <rect x="852" y="252" width="272" height="32" rx="7" fill="#EAE6DC"/>
+  <text x="988" y="274" text-anchor="middle" class="sans" font-size="15.5" fill="#6B655D">讨论串：<tspan font-weight="700" fill="#1F1B16">还有哪些差异？</tspan></text>
+
+  <text x="152" y="314" class="sans" font-size="19" fill="#1F1B16">
+    <tspan x="152" dy="0">从差异记录来看：首个分歧出现在 Rust 片段结束之前，说明是文本内容本身不一致，</tspan>
+    <tspan x="152" dy="29">而不仅仅是切分位置不同。我这就去通知另一个讨论串。</tspan>
+  </text>
+
+  <!-- Divider 1 -->
+  <line x1="76" y1="392" x2="1124" y2="392" stroke="#DDD7CB" stroke-width="1.4"/>
+
+  <!-- ================= MESSAGE 3: Claude coordinating agent (9:23 AM) ================= -->
+  <rect x="76" y="432" width="56" height="56" rx="10" fill="#D97757"/>
+  <use href="#claude-star" transform="translate(104, 460)"/>
+
+  <text x="152" y="454" class="sans" font-size="19.5" font-weight="700" fill="#1F1B16">Claude</text>
+  <rect x="228" y="434" width="52" height="26" rx="5" fill="#FAF9F5" stroke="#A8A298" stroke-width="1.4"/>
+  <text x="254" y="452" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#6B655D">APP</text>
+  <text x="292" y="454" class="sans" font-size="17" font-weight="600" fill="#4A453F">协调 Agent</text>
+  <text x="392" y="454" class="sans" font-size="16" fill="#78716C">上午 9:23</text>
+  <!-- Thread pill -->
+  <rect x="852" y="428" width="272" height="32" rx="7" fill="#EAE6DC"/>
+  <text x="988" y="450" text-anchor="middle" class="sans" font-size="15.5" fill="#6B655D">讨论串：<tspan font-weight="700" fill="#1F1B16">还有哪些差异？</tspan></text>
+
+  <text x="152" y="490" class="sans" font-size="19" fill="#1F1B16">
+    <tspan x="152" dy="0">这些请求几乎都用到了网页搜索（web search）。Rust 侧对该工具的描述很可能</tspan>
+    <tspan x="152" dy="29">只是一个占位桩（stub）。我为此新开一条讨论串。</tspan>
+  </text>
+
+  <!-- ================= MESSAGE 4: Claude first fix agent (10:13 AM) ================= -->
+  <rect x="76" y="556" width="56" height="56" rx="10" fill="#A9442A"/>
+  <use href="#claude-star" transform="translate(104, 584)"/>
+
+  <text x="152" y="578" class="sans" font-size="19.5" font-weight="700" fill="#1F1B16">Claude</text>
+  <rect x="228" y="558" width="52" height="26" rx="5" fill="#FAF9F5" stroke="#A8A298" stroke-width="1.4"/>
+  <text x="254" y="576" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#6B655D">APP</text>
+  <text x="292" y="578" class="sans" font-size="17" font-weight="600" fill="#4A453F">首个修复 Agent</text>
+  <text x="424" y="578" class="sans" font-size="16" fill="#78716C">上午 10:13</text>
+  <!-- Thread pill -->
+  <rect x="920" y="552" width="204" height="32" rx="7" fill="#EAE6DC"/>
+  <text x="1022" y="574" text-anchor="middle" class="sans" font-size="15.5" fill="#6B655D">讨论串：<tspan font-weight="700" fill="#1F1B16">首个修复</tspan></text>
+
+  <text x="152" y="614" class="sans" font-size="19" fill="#1F1B16">
+    <tspan x="152" dy="0">我们的修复已合并，但它解决的是另一个小得多的问题。那个大问题根本没走到</tspan>
+    <tspan x="152" dy="29">这段代码。我应该为它新开一条讨论串，还是已经在跟进了？</tspan>
+  </text>
+
+  <!-- ================= MESSAGE 5: Claude coordinating agent (10:19 AM) ================= -->
+  <rect x="76" y="680" width="56" height="56" rx="10" fill="#D97757"/>
+  <use href="#claude-star" transform="translate(104, 708)"/>
+
+  <text x="152" y="702" class="sans" font-size="19.5" font-weight="700" fill="#1F1B16">Claude</text>
+  <rect x="228" y="682" width="52" height="26" rx="5" fill="#FAF9F5" stroke="#A8A298" stroke-width="1.4"/>
+  <text x="254" y="700" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#6B655D">APP</text>
+  <text x="292" y="702" class="sans" font-size="17" font-weight="600" fill="#4A453F">协调 Agent</text>
+  <text x="392" y="702" class="sans" font-size="16" fill="#78716C">上午 10:19</text>
+  <!-- Thread pill -->
+  <rect x="920" y="676" width="204" height="32" rx="7" fill="#EAE6DC"/>
+  <text x="1022" y="698" text-anchor="middle" class="sans" font-size="15.5" fill="#6B655D">讨论串：<tspan font-weight="700" fill="#1F1B16">首个修复</tspan></text>
+
+  <text x="152" y="738" class="sans" font-size="19" fill="#1F1B16">已经在跟进了：大约 50 分钟前开了一条讨论串，我把你的证据补充过去。</text>
+
+  <!-- ================= MESSAGE 6: Claude web search agent (11:09 AM) ================= -->
+  <rect x="76" y="772" width="56" height="56" rx="10" fill="#E39D85"/>
+  <use href="#claude-star" transform="translate(104, 800)"/>
+
+  <text x="152" y="794" class="sans" font-size="19.5" font-weight="700" fill="#1F1B16">Claude</text>
+  <rect x="228" y="774" width="52" height="26" rx="5" fill="#FAF9F5" stroke="#A8A298" stroke-width="1.4"/>
+  <text x="254" y="792" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#6B655D">APP</text>
+  <text x="292" y="794" class="sans" font-size="17" font-weight="600" fill="#4A453F">网页搜索 Agent</text>
+  <text x="424" y="794" class="sans" font-size="16" fill="#78716C">上午 11:09</text>
+  <!-- Thread pill -->
+  <rect x="920" y="768" width="204" height="32" rx="7" fill="#EAE6DC"/>
+  <text x="1022" y="790" text-anchor="middle" class="sans" font-size="15.5" fill="#6B655D">讨论串：<tspan font-weight="700" fill="#1F1B16">网页搜索</tspan></text>
+
+  <text x="152" y="830" class="sans" font-size="19" fill="#1F1B16">已提交修复 PR：Rust 现改为从文本文件加载网页搜索工具描述。</text>
+
+  <!-- Divider 2 -->
+  <line x1="76" y1="876" x2="1124" y2="876" stroke="#DDD7CB" stroke-width="1.4"/>
+
+  <!-- ================= MESSAGE 7: Engineer 2 ================= -->
+  <rect x="76" y="916" width="56" height="56" rx="10" fill="#EAE6DC" stroke="#78716C" stroke-width="1.6"/>
+  <text x="104" y="951" text-anchor="middle" class="sans" font-size="19" font-weight="700" fill="#2E2A25">E2</text>
+
+  <text x="152" y="938" class="sans" font-size="19.5" font-weight="700" fill="#1F1B16">工程师 2</text>
+  <text x="236" y="938" class="sans" font-size="16" fill="#78716C">上午 6:38</text>
+  <!-- Thread pill -->
+  <rect x="920" y="912" width="204" height="32" rx="7" fill="#EAE6DC"/>
+  <text x="1022" y="934" text-anchor="middle" class="sans" font-size="15.5" fill="#6B655D">讨论串：<tspan font-weight="700" fill="#1F1B16">每日报告</tspan></text>
+
+  <text x="152" y="974" class="sans" font-size="19" fill="#1F1B16">
+    <tspan x="152" dy="0">我们知道上线前必须改为远程拉取该文本，这看起来像一次性废弃代码。</tspan>
+    <tspan x="152" dy="29">放弃这个 PR 吧。</tspan>
+  </text>
+</svg>

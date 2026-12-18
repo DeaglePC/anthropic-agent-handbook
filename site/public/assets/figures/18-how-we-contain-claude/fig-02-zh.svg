@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Full warm-white canvas -->
+  <rect x="0" y="0" width="1200" height="675" rx="12" fill="#FDFBF7" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Main Title -->
+  <text x="600" y="68" text-anchor="middle" class="sans" font-size="34" font-weight="700" fill="#1F1B16">AI Agent 防御的核心组件</text>
+
+  <!-- Inner White Card -->
+  <rect x="28" y="108" width="1144" height="538" rx="16" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+
+  <!-- Center Outer Container: Environment -->
+  <rect x="348" y="222" width="504" height="304" rx="14" fill="#ECE8E0" stroke="#9B958B" stroke-width="2"/>
+  <text x="600" y="274" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#4A453F">运行环境</text>
+  <text x="600" y="302" text-anchor="middle" class="sans" font-size="17" font-weight="400" fill="#6B655D">硬性上限</text>
+
+  <!-- Center Inner Dashed Container: Model -->
+  <rect x="422" y="334" width="356" height="136" rx="12" fill="#E6E2D9" stroke="#8C867C" stroke-width="2" stroke-dasharray="9 6"/>
+  <text x="600" y="394" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#4A453F">模型</text>
+  <text x="600" y="424" text-anchor="middle" class="sans" font-size="17" font-weight="400" fill="#6B655D">概率性防线</text>
+
+  <!-- Left Label + External Box -->
+  <text x="193" y="314" text-anchor="middle" class="sans" font-size="18" font-weight="600" fill="#4A453F">外部输入</text>
+  <rect x="76" y="334" width="234" height="136" rx="12" fill="#FCEFEF" stroke="#CC5B5B" stroke-width="2"/>
+  <text x="193" y="394" text-anchor="middle" class="sans" font-size="21" font-weight="700" fill="#C44848">外部系统</text>
+  <text x="193" y="424" text-anchor="middle" class="sans" font-size="17" font-weight="400" fill="#C44848">审计、扫描</text>
+
+  <!-- Right Label + External Box -->
+  <text x="1007" y="314" text-anchor="middle" class="sans" font-size="18" font-weight="600" fill="#4A453F">动作输出</text>
+  <rect x="890" y="334" width="234" height="136" rx="12" fill="#FCEFEF" stroke="#CC5B5B" stroke-width="2"/>
+  <text x="1007" y="394" text-anchor="middle" class="sans" font-size="21" font-weight="700" fill="#C44848">外部系统</text>
+  <text x="1007" y="424" text-anchor="middle" class="sans" font-size="17" font-weight="400" fill="#C44848">审计、扫描</text>
+
+  <!-- Left Arrow (External -> crosses Environment wall -> Model) -->
+  <line x1="310" y1="402" x2="408" y2="402" stroke="#787269" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 396 390 L 409 402 L 396 414" fill="none" stroke="#787269" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right Arrow (Model -> crosses Environment wall -> External) -->
+  <line x1="792" y1="402" x2="884" y2="402" stroke="#787269" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 872 390 L 885 402 L 872 414" fill="none" stroke="#787269" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

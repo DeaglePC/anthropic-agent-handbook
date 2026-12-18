@@ -76,7 +76,7 @@ You can add content to your `CLAUDE.md` manually or press the `#` key to give Cl
 
 At Anthropic, we occasionally run `CLAUDE.md` files through the [prompt improver](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/prompt-improver) and often tune instructions (e.g. adding emphasis with "IMPORTANT" or "YOU MUST") to improve adherence.
 
-![Claude Code tool allowlist](https://assets.claude.com/6961243cc6409e41ba93895faded4f4bc1772366.png?w=2560&q=70&fm=webp&fit=max)
+![Claude Code tool allowlist](../../assets/figures/03-claude-code-best-practices/fig-01-en.png)
 
 ### c. Curate Claude's list of allowed tools
 
@@ -183,7 +183,7 @@ Similar to the testing workflow, you can provide Claude with visual targets:
 
 Like humans, Claude's outputs tend to improve significantly with iteration. While the first version might be good, after 2-3 iterations it will typically look much better. Give Claude the tools to see its outputs for best results.
 
-![Safe yolo mode](https://assets.claude.com/6ea59a36fe82c2b300bceaf3b880a4b4852c552d.png?w=2560&q=70&fm=webp&fit=max)
+![Safe yolo mode](../../assets/figures/03-claude-code-best-practices/fig-02-en.png)
 
 ### d. Safe YOLO mode
 
@@ -204,7 +204,7 @@ When onboarding to a new codebase, use Claude Code for learning and exploration.
 
 At Anthropic, using Claude Code in this way has become our core onboarding workflow, significantly improving ramp-up time and reducing load on other engineers. No special prompting is required! Simply ask questions, and Claude will explore the code to find answers.
 
-![Use Claude to interact with git](https://assets.claude.com/a08ea13c2359aac0eceacebf2e15f81e8e8ec8d2.png?w=2560&q=70&fm=webp&fit=max)
+![Use Claude to interact with git](../../assets/figures/03-claude-code-best-practices/fig-03-en.png)
 
 ### f. Use Claude to interact with git
 
@@ -249,7 +249,7 @@ For example:
 
 Claude can infer intent, but it can't read minds. Specificity leads to better alignment with expectations.
 
-![Give Claude images](https://assets.claude.com/75e1b57a0b696e7aafeca1ed5fa6ba7c601a5953.png?w=2560&q=70&fm=webp&fit=max)
+![Give Claude images](../../assets/figures/03-claude-code-best-practices/fig-04-en.png)
 
 ### b. Give Claude images
 
@@ -261,13 +261,13 @@ Claude excels with images and diagrams through several methods:
 
 This is particularly useful when working with design mocks as reference points for UI development, and visual charts for analysis and debugging. If you are not adding visuals to context, it can still be helpful to be clear with Claude about how important it is for the result to be visually appealing.
 
-![Mention files you want Claude to look at or work on](https://assets.claude.com/7372868757dd17b6f2d3fef98d499d7991d89800.png?w=2560&q=70&fm=webp&fit=max)
+![Mention files you want Claude to look at or work on](../../assets/figures/03-claude-code-best-practices/fig-05-en.png)
 
 ### c. Mention files you want Claude to look at or work on
 
 Use tab-completion to quickly reference files or folders anywhere in your repository, helping Claude find or update the right resources.
 
-![Give Claude URLs](https://assets.claude.com/e071de707f209bbaa7f16b593cc7ed0739875dae.png?w=2560&q=70&fm=webp&fit=max)
+![Give Claude URLs](../../assets/figures/03-claude-code-best-practices/fig-06-en.png)
 
 ### d. Give Claude URLs
 

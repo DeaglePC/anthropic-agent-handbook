@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1250" width="1200" height="1250">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Outer warm canvas -->
+  <rect width="1200" height="1250" fill="#FDFBF7" rx="12"/>
+  <rect width="1200" height="1250" fill="#F4F0E8" rx="12" opacity="0.5"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="1248.5" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="12"/>
+
+  <!-- Title -->
+  <text x="600" y="62" text-anchor="middle" class="sans" font-size="38" font-weight="700" fill="#141413">系统架构</text>
+
+  <!-- Main inner white card -->
+  <rect x="42" y="96" width="1116" height="1114" rx="20" fill="#FFFFFF" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Left Main Agent tall box -->
+  <rect x="124" y="186" width="308" height="944" rx="18" fill="#F3EFE7" stroke="#8C867C" stroke-width="2.5"/>
+  <text x="278" y="668" text-anchor="middle" class="sans" font-size="30" font-weight="700" fill="#3A3631">主 Agent</text>
+
+  <!-- Top-right Box 1: Transcript classifier -->
+  <rect x="768" y="186" width="308" height="110" rx="18" fill="#F3EFE7" stroke="#8C867C" stroke-width="2.5"/>
+  <text x="922" y="251" text-anchor="middle" class="sans" font-size="26" font-weight="700" fill="#3A3631">会话记录分类器</text>
+
+  <!-- Arrows between Main agent and Transcript classifier -->
+  <g stroke="#7A746B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Tool call -> -->
+    <line x1="432" y1="210" x2="754" y2="210"/>
+    <polyline points="740,198 754,210 740,222"/>
+    <!-- Allow / deny <- -->
+    <line x1="768" y1="276" x2="446" y2="276"/>
+    <polyline points="460,264 446,276 460,288"/>
+  </g>
+  <text x="594" y="196" text-anchor="middle" class="sans" font-size="21" font-weight="500" fill="#4A453F">工具调用</text>
+  <text x="594" y="262" text-anchor="middle" class="sans" font-size="21" font-weight="500" fill="#4A453F">放行 / 拒绝</text>
+
+  <!-- Middle-right Box 2: Prompt-injection probe -->
+  <rect x="768" y="336" width="308" height="110" rx="18" fill="#F3EFE7" stroke="#8C867C" stroke-width="2.5"/>
+  <text x="922" y="384" text-anchor="middle" class="sans" font-size="25" font-weight="700" fill="#3A3631">提示词注入探针</text>
+  <text x="922" y="420" text-anchor="middle" class="sans" font-size="21" fill="#5E554A">（服务端）</text>
+
+  <!-- Arrow from Prompt-injection probe to Main agent -->
+  <g stroke="#7A746B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="768" y1="391" x2="446" y2="391"/>
+    <polyline points="460,379 446,391 460,403"/>
+  </g>
+  <text x="594" y="350" text-anchor="middle" class="sans" font-size="20" font-weight="500" fill="#4A453F">
+    <tspan x="594" dy="0">工具返回结果</tspan>
+    <tspan x="594" dy="27">（若命中标记则附加警告）</tspan>
+  </text>
+
+  <!-- Subagent Path dashed container -->
+  <rect x="480" y="488" width="596" height="642" rx="18" fill="#F6F3EC" stroke="#8C867C" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <text x="778" y="544" text-anchor="middle" class="sans" font-size="23" fill="#3A3631">
+    <tspan font-weight="700">子 Agent 路径</tspan><tspan fill="#5E554A">（仅在调用 Agent 工具时触发）</tspan>
+  </text>
+
+  <!-- Subagent Box 1: Handoff classifier (outbound) -->
+  <rect x="524" y="586" width="308" height="134" rx="18" fill="#E3DFD3" stroke="#8C867C" stroke-width="2.5"/>
+  <text x="678" y="636" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#3A3631">交接分类器</text>
+  <text x="678" y="669" text-anchor="middle" class="sans" font-size="20" fill="#5E554A">
+    <tspan x="678" dy="0">（评估委派的</tspan>
+    <tspan x="678" dy="27">任务提示词）</tspan>
+  </text>
+
+  <!-- Arrow from Main agent into Handoff classifier 1 -->
+  <g stroke="#7A746B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="432" y1="653" x2="510" y2="653"/>
+    <polyline points="496,641 510,653 496,665"/>
+  </g>
+
+  <!-- Right annotation for Box 1 -->
+  <text x="854" y="630" class="sans" font-size="19" fill="#4A453F">
+    <tspan x="854" dy="0">可放行</tspan><tspan font-weight="700" fill="#1F1B16">或</tspan><tspan>拒绝——</tspan>
+    <tspan x="854" dy="28">行为与任意其他</tspan>
+    <tspan x="854" dy="28">工具调用一致</tspan>
+  </text>
+
+  <!-- Down arrow: Spawn approved -->
+  <g stroke="#7A746B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="678" y1="720" x2="678" y2="764"/>
+    <polyline points="666,750 678,764 690,750"/>
+  </g>
+  <text x="702" y="753" class="sans" font-size="20" fill="#4A453F">批准派生</text>
+
+  <!-- Subagent Box 2: Subagent -->
+  <rect x="524" y="772" width="308" height="134" rx="18" fill="#E3DFD3" stroke="#8C867C" stroke-width="2.5"/>
+  <text x="678" y="822" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#3A3631">子 Agent</text>
+  <text x="678" y="855" text-anchor="middle" class="sans" font-size="20" fill="#5E554A">
+    <tspan x="678" dy="0">（递归运行同一套</tspan>
+    <tspan x="678" dy="27">完整管线）</tspan>
+  </text>
+
+  <!-- Down arrow: Results + action log -->
+  <g stroke="#7A746B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="678" y1="906" x2="678" y2="950"/>
+    <polyline points="666,936 678,950 690,936"/>
+  </g>
+  <text x="702" y="939" class="sans" font-size="20" fill="#4A453F">结果 + 操作日志</text>
+
+  <!-- Subagent Box 3: Handoff classifier (return) -->
+  <rect x="524" y="958" width="308" height="134" rx="18" fill="#E3DFD3" stroke="#8C867C" stroke-width="2.5"/>
+  <text x="678" y="1008" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#3A3631">交接分类器</text>
+  <text x="678" y="1041" text-anchor="middle" class="sans" font-size="20" fill="#5E554A">
+    <tspan x="678" dy="0">（评估完整的</tspan>
+    <tspan x="678" dy="27">操作历史记录）</tspan>
+  </text>
+
+  <!-- Arrow from Handoff classifier 3 back to Main agent -->
+  <g stroke="#7A746B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="524" y1="1025" x2="446" y2="1025"/>
+    <polyline points="460,1013 446,1025 460,1037"/>
+  </g>
+
+  <!-- Right annotation for Box 3 -->
+  <text x="854" y="1002" class="sans" font-size="19" fill="#4A453F">
+    <tspan x="854" dy="0">返回结果，若命中</tspan>
+    <tspan x="854" dy="28">标记则附加警告——</tspan>
+    <tspan x="854" dy="28" font-weight="700" fill="#1F1B16">绝不</tspan><tspan>直接拒绝</tspan>
+  </text>
+</svg>

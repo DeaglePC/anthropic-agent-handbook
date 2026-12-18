@@ -69,7 +69,7 @@ TOOL CALL: salesforce.updateRecord(
 
 此外，面对长文档或复杂数据结构时，模型在工具调用之间人工「搬运拷贝」数据，也更容易出现抄漏或改错的失误。
 
-![展示 MCP 客户端、MCP 服务器与 LLM 之间消息循环交互方式的架构示意图。](https://assets.claude.com/9ecf165020005c09a22a9472cee6309555485619.png?w=2560&q=70&fm=webp&fit=max)
+![大模型、MCP 客户端上下文窗口与 MCP 服务器之间的传统消息循环架构图](../../assets/figures/11-code-execution-with-mcp/fig-01-zh.svg)
 
 > 图注：传统 MCP 客户端会将所有工具定义装入模型上下文窗口，并维持一个消息循环，使每一次工具调用与返回结果都在各步操作之间反复经过模型。
 

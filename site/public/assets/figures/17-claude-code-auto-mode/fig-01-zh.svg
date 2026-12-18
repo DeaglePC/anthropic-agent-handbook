@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Outer warm canvas -->
+  <rect width="1200" height="1200" fill="#FDFBF7" rx="12"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="1198.5" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="12"/>
+
+  <!-- Subtle outer frame tone matching original chart layout -->
+  <rect x="0" y="0" width="1200" height="1200" fill="#F4F0E8" rx="12" opacity="0.45"/>
+
+  <!-- Inner white plot card -->
+  <rect x="172" y="42" width="988" height="1008" rx="22" fill="#FFFFFF" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Y-Axis (vertical arrow pointing up) -->
+  <g stroke="#1F1B16" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="128" y1="1032" x2="128" y2="58"/>
+    <polyline points="114,74 128,58 142,74"/>
+  </g>
+  <text x="64" y="545" text-anchor="middle" transform="rotate(-90 64 545)" class="sans" font-size="36" font-weight="500" fill="#1F1B16">安全性 / 安全防护</text>
+
+  <!-- X-Axis (horizontal arrow pointing right) -->
+  <g stroke="#1F1B16" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="188" y1="1092" x2="1142" y2="1092"/>
+    <polyline points="1126,1078 1142,1092 1126,1106"/>
+  </g>
+  <text x="665" y="1154" text-anchor="middle" class="sans" font-size="36" font-weight="500" fill="#1F1B16">任务自主性</text>
+
+  <!-- Legend Box (Top-left inside plot) -->
+  <rect x="206" y="68" width="286" height="272" rx="14" fill="#F5F2EB" stroke="#EAE5DC" stroke-width="1"/>
+  <text x="232" y="106" class="sans" font-size="24" font-weight="600" fill="#1F1B16">维护摩擦成本</text>
+
+  <!-- Legend items -->
+  <g class="sans" font-size="24" fill="#1F1B16">
+    <circle cx="250" cy="144" r="21" fill="#D2CEC6"/>
+    <text x="284" y="153">无</text>
+
+    <circle cx="250" cy="198" r="21" fill="#EFC46E"/>
+    <text x="284" y="207">低</text>
+
+    <circle cx="250" cy="252" r="21" fill="#DC7451"/>
+    <text x="284" y="261">中</text>
+
+    <circle cx="250" cy="306" r="21" fill="#802220"/>
+    <text x="284" y="315">高</text>
+  </g>
+
+  <!-- Data Point 1: Sandboxing -->
+  <g>
+    <circle cx="826" cy="140" r="21" fill="#802220"/>
+    <text x="826" y="204" text-anchor="middle" class="sans" font-size="26" font-weight="600" fill="#1F1B16">沙箱隔离（Sandboxing）</text>
+    <text x="826" y="236" text-anchor="middle" class="sans" font-size="18" fill="#6B655D">
+      <tspan x="826" dy="0">配置代理服务器规则</tspan>
+      <tspan x="826" dy="25">及网络白名单与黑名单</tspan>
+    </text>
+  </g>
+
+  <!-- Data Point 2: Manual permission prompts -->
+  <g>
+    <circle cx="398" cy="546" r="21" fill="#DC7451"/>
+    <text x="398" y="610" text-anchor="middle" class="sans" font-size="26" font-weight="600" fill="#1F1B16">人工权限弹窗</text>
+    <text x="398" y="642" text-anchor="middle" class="sans" font-size="18" fill="#6B655D">长期维护静态的放行与拒绝名单</text>
+  </g>
+
+  <!-- Data Point 3: Auto mode + upward dashed trajectory -->
+  <g>
+    <!-- Target dashed circle -->
+    <circle cx="934" cy="330" r="21" fill="none" stroke="#1F1B16" stroke-width="3" stroke-dasharray="6 6"/>
+    <!-- Dashed vertical arrow -->
+    <line x1="934" y1="506" x2="934" y2="366" stroke="#1F1B16" stroke-width="3" stroke-dasharray="7 7"/>
+    <polyline points="922,380 934,366 946,380" fill="none" stroke="#1F1B16" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Current dot -->
+    <circle cx="934" cy="546" r="21" fill="#EFC46E"/>
+    <text x="934" y="610" text-anchor="middle" class="sans" font-size="26" font-weight="600" fill="#1F1B16">自动模式（Auto Mode）</text>
+    <text x="934" y="642" text-anchor="middle" class="sans" font-size="18" fill="#6B655D">
+      <tspan x="934" dy="0">随环境或安全态势变化</tspan>
+      <tspan x="934" dy="25">更新分类器系统提示词</tspan>
+    </text>
+  </g>
+
+  <!-- Data Point 4: Bypass permissions -->
+  <g>
+    <circle cx="1024" cy="856" r="21" fill="#D2CEC6"/>
+    <text x="1024" y="920" text-anchor="middle" class="sans" font-size="26" font-weight="600" fill="#1F1B16">
+      <tspan x="1024" dy="0">跳过</tspan>
+      <tspan x="1024" dy="34">权限检查</tspan>
+    </text>
+  </g>
+</svg>

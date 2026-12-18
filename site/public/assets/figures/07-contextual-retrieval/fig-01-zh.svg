@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1F1B16" flood-opacity="0.08"/>
+    </filter>
+    <filter id="badgeShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#1F1B16" flood-opacity="0.18"/>
+    </filter>
+    <!-- Crisp open chevron arrowheads -->
+    <marker id="arrowGrey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1.5 1.5 L 8.5 5 L 1.5 8.5" fill="none" stroke="#8C857B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <!-- Reusable mini document icon -->
+    <g id="docIcon">
+      <path d="M 0 3 C 0 1.3 1.3 0 3 0 L 20 0 L 29 9 L 29 36 C 29 37.7 27.7 39 26 39 L 3 39 C 1.3 39 0 37.7 0 36 Z" fill="#F8F7F4" stroke="#B5AFA6" stroke-width="1.3"/>
+      <path d="M 20 0 L 20 7 C 20 8.1 20.9 9 22 9 L 29 9" fill="none" stroke="#B5AFA6" stroke-width="1.2"/>
+      <line x1="6" y1="22" x2="23" y2="22" stroke="#D5D0C7" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="6" y1="27" x2="23" y2="27" stroke="#D5D0C7" stroke-width="1.4" stroke-linecap="round"/>
+      <line x1="6" y1="32" x2="18" y2="32" stroke="#D5D0C7" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <!-- Reusable Claude starburst badge (34x34 centered at 0,0) -->
+    <g id="claudeBadge" filter="url(#badgeShadow)">
+      <rect x="-17" y="-17" width="34" height="34" rx="7" fill="#D96B43"/>
+      <g stroke="#FDFBF7" stroke-width="2.1" stroke-linecap="round">
+        <line x1="0" y1="-10.5" x2="0" y2="-3.2"/>
+        <line x1="0" y1="3.2" x2="0" y2="10.5"/>
+        <line x1="-10.5" y1="0" x2="-3.2" y2="0"/>
+        <line x1="3.2" y1="0" x2="10.5" y2="0"/>
+        <line x1="-7.4" y1="-7.4" x2="-2.3" y2="-2.3"/>
+        <line x1="2.3" y1="2.3" x2="7.4" y2="7.4"/>
+        <line x1="7.4" y1="-7.4" x2="2.3" y2="-2.3"/>
+        <line x1="-2.3" y1="2.3" x2="-7.4" y2="7.4"/>
+        <line x1="-4.1" y1="-9.8" x2="-1.4" y2="-3.2"/>
+        <line x1="1.4" y1="3.2" x2="4.1" y2="9.8"/>
+        <line x1="9.8" y1="-4.1" x2="3.2" y2="-1.4"/>
+        <line x1="-3.2" y1="1.4" x2="-9.8" y2="4.1"/>
+      </g>
+      <circle cx="0" cy="0" r="2.2" fill="#FDFBF7"/>
+    </g>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1200" height="675" fill="#FDFBF7" rx="12"/>
+  <rect x="0.5" y="0.5" width="1199" height="674" fill="none" stroke="#EAE5DC" rx="12"/>
+
+  <!-- Subtle warm outer tint matching Anthropic canvas -->
+  <rect x="16" y="16" width="1168" height="643" fill="#F4F1EA" rx="10"/>
+
+  <!-- Main Title -->
+  <text x="600" y="68" text-anchor="middle" class="sans" font-size="36" font-weight="700" fill="#141413">标准 RAG 架构</text>
+
+  <!-- Left Panel: PREPROCESSING -->
+  <rect x="38" y="106" width="556" height="530" rx="14" fill="#FFFFFF" stroke="#E8E3D9" stroke-width="1.2"/>
+  <text x="316" y="150" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#1F1B16" letter-spacing="1.5">预处理阶段</text>
+
+  <!-- Right Panel: RUNTIME -->
+  <rect x="606" y="106" width="556" height="530" rx="14" fill="#FFFFFF" stroke="#E8E3D9" stroke-width="1.2"/>
+  <text x="884" y="150" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#1F1B16" letter-spacing="1.5">运行时阶段</text>
+
+  <!-- Corpus Box -->
+  <g transform="translate(70, 338)">
+    <rect x="0" y="0" width="188" height="174" rx="8" fill="#FDFBF7" stroke="#A69F95" stroke-width="1.5"/>
+    <text x="94" y="25" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#1F1B16">语料库</text>
+    <!-- 4 columns x 5 stacked documents with depth fade -->
+    <g transform="translate(18, 36)">
+      <!-- Row 1 (faintest, back) -->
+      <g opacity="0.18">
+        <use href="#docIcon" x="0" y="0"/>
+        <use href="#docIcon" x="41" y="0"/>
+        <use href="#docIcon" x="82" y="0"/>
+        <use href="#docIcon" x="123" y="0"/>
+      </g>
+      <!-- Row 2 -->
+      <g opacity="0.32">
+        <use href="#docIcon" x="0" y="21"/>
+        <use href="#docIcon" x="41" y="21"/>
+        <use href="#docIcon" x="82" y="21"/>
+        <use href="#docIcon" x="123" y="21"/>
+      </g>
+      <!-- Row 3 -->
+      <g opacity="0.52">
+        <use href="#docIcon" x="0" y="42"/>
+        <use href="#docIcon" x="41" y="42"/>
+        <use href="#docIcon" x="82" y="42"/>
+        <use href="#docIcon" x="123" y="42"/>
+      </g>
+      <!-- Row 4 -->
+      <g opacity="0.75">
+        <use href="#docIcon" x="0" y="63"/>
+        <use href="#docIcon" x="41" y="63"/>
+        <use href="#docIcon" x="82" y="63"/>
+        <use href="#docIcon" x="123" y="63"/>
+      </g>
+      <!-- Row 5 (front) -->
+      <g opacity="1">
+        <use href="#docIcon" x="0" y="84"/>
+        <use href="#docIcon" x="41" y="84"/>
+        <use href="#docIcon" x="82" y="84"/>
+        <use href="#docIcon" x="123" y="84"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Arrows from Corpus to Embedding Model & TF-IDF -->
+  <path d="M 258 425 L 304 425 Q 318 425 318 411 L 318 359 Q 318 345 332 345 L 350 345" fill="none" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+  <path d="M 304 425 Q 318 425 318 439 L 318 494 Q 318 508 332 508 L 350 508" fill="none" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+  <text x="288" y="446" text-anchor="middle" class="sans" font-size="14" fill="#5E554A">文本块</text>
+
+  <!-- Node: Embedding Model -->
+  <g transform="translate(352, 303)">
+    <rect x="0" y="0" width="112" height="84" rx="7" fill="#EAE6DD" stroke="#78716C" stroke-width="1.5"/>
+    <text x="56" y="37" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">Embedding</text>
+    <text x="56" y="60" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">模型</text>
+  </g>
+
+  <!-- Node: TF-IDF -->
+  <g transform="translate(352, 466)">
+    <rect x="0" y="0" width="112" height="84" rx="7" fill="#EAE6DD" stroke="#78716C" stroke-width="1.5"/>
+    <text x="56" y="48" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#1F1B16">TF-IDF</text>
+  </g>
+
+  <!-- Arrows: Embedding -> Vector DB, TF-IDF -> TF-IDF index -->
+  <line x1="464" y1="345" x2="546" y2="345" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+  <text x="505" y="366" text-anchor="middle" class="sans" font-size="14" fill="#5E554A">向量表示</text>
+
+  <line x1="464" y1="508" x2="546" y2="508" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+  <text x="505" y="529" text-anchor="middle" class="sans" font-size="14" fill="#5E554A">TF-IDF</text>
+  <text x="505" y="547" text-anchor="middle" class="sans" font-size="14" fill="#5E554A">编码</text>
+
+  <!-- Node: Vector Database (straddling/right side of left panel like original) -->
+  <g transform="translate(548, 303)">
+    <rect x="0" y="0" width="112" height="84" rx="7" fill="#EAE6DD" stroke="#78716C" stroke-width="1.5"/>
+    <text x="56" y="48" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#1F1B16">向量数据库</text>
+  </g>
+
+  <!-- Node: TF-IDF Index -->
+  <g transform="translate(548, 466)">
+    <rect x="0" y="0" width="112" height="84" rx="7" fill="#EAE6DD" stroke="#78716C" stroke-width="1.5"/>
+    <text x="56" y="37" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">TF-IDF</text>
+    <text x="56" y="60" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">索引</text>
+  </g>
+
+  <!-- User Query Icon & Routing Arrows -->
+  <g transform="translate(668, 188)">
+    <circle cx="0" cy="0" r="18" fill="none" stroke="#6B655D" stroke-width="2"/>
+    <circle cx="0" cy="-4.5" r="5.2" fill="none" stroke="#6B655D" stroke-width="1.8"/>
+    <path d="M -10.5 11.5 C -9 4.5 -5 2 0 2 C 5 2 9 4.5 10.5 11.5" fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="0" y="39" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#1F1B16">用户查询</text>
+  </g>
+
+  <!-- Query -> Vector DB arrow -->
+  <path d="M 668 236 L 668 264 Q 668 278 654 278 L 636 278 Q 622 278 622 292 L 622 300" fill="none" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+  <!-- Query -> TF-IDF Index arrow -->
+  <path d="M 668 264 L 668 428 Q 668 442 654 442 L 636 442 Q 622 442 622 456 L 622 463" fill="none" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+
+  <!-- Merge Arrows: Vector DB & TF-IDF Index -> Rank Fusion -->
+  <path d="M 660 345 L 696 345 Q 710 345 710 359 L 710 412 Q 710 426 724 426 L 776 426" fill="none" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+  <path d="M 660 508 L 696 508 Q 710 508 710 494 L 710 440 Q 710 426 724 426" fill="none" stroke="#8C857B" stroke-width="1.6"/>
+
+  <!-- Node: Rank Fusion -->
+  <g transform="translate(778, 384)">
+    <rect x="0" y="0" width="112" height="84" rx="7" fill="#EAE6DD" stroke="#78716C" stroke-width="1.5"/>
+    <text x="56" y="48" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#1F1B16">排序融合</text>
+  </g>
+
+  <!-- Arrow: Rank Fusion -> Generative Model -->
+  <line x1="890" y1="426" x2="958" y2="426" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+  <text x="924" y="447" text-anchor="middle" class="sans" font-size="14" fill="#5E554A">Top-K</text>
+  <text x="924" y="465" text-anchor="middle" class="sans" font-size="14" fill="#5E554A">文本块</text>
+
+  <!-- Node: Generative Model + Claude Badge -->
+  <g transform="translate(960, 384)">
+    <rect x="0" y="0" width="112" height="84" rx="7" fill="#EAE6DD" stroke="#78716C" stroke-width="1.5"/>
+    <text x="56" y="51" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#1F1B16">生成模型</text>
+    <use href="#claudeBadge" x="56" y="-2"/>
+  </g>
+
+  <!-- Arrow: Generative Model -> Response -->
+  <line x1="1072" y1="426" x2="1146" y2="426" stroke="#8C857B" stroke-width="1.6" marker-end="url(#arrowGrey)"/>
+  <text x="1110" y="448" text-anchor="middle" class="sans" font-size="14" fill="#5E554A">生成回答</text>
+</svg>

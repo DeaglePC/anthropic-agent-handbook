@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 710" width="1200" height="710">
+  <defs>
+    <style>
+      .title {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 32px;
+        font-weight: 700;
+        fill: #141413;
+      }
+      .axis-title {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 23px;
+        font-weight: 600;
+        fill: #1F1B16;
+      }
+      .tick {
+        font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+        font-size: 16px;
+        font-weight: 500;
+        fill: #4A453F;
+      }
+      .legend-txt {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 16.5px;
+        font-weight: 500;
+        fill: #1F1B16;
+      }
+    </style>
+  </defs>
+
+  <!-- Warm canvas background -->
+  <rect x="0" y="0" width="1200" height="710" rx="12" fill="#FDFBF7"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="708.5" rx="12" fill="none" stroke="#EAE5DC" stroke-width="1.5"/>
+
+  <!-- Chart Title -->
+  <text x="600" y="74" text-anchor="middle" class="title">Claude 3.7 Sonnet 在 τ-Bench 航空领域任务上的表现</text>
+
+  <!-- Subtle horizontal gridlines -->
+  <g stroke="#EDE7DD" stroke-width="1.2" stroke-dasharray="4 4">
+    <line x1="150" y1="516" x2="1100" y2="516"/>
+    <line x1="150" y1="456" x2="1100" y2="456"/>
+    <line x1="150" y1="396" x2="1100" y2="396"/>
+    <line x1="150" y1="336" x2="1100" y2="336"/>
+    <line x1="150" y1="276" x2="1100" y2="276"/>
+    <line x1="150" y1="216" x2="1100" y2="216"/>
+    <line x1="150" y1="156" x2="1100" y2="156"/>
+  </g>
+
+  <!-- Axes -->
+  <g stroke="#2A2520" stroke-width="2.2" fill="none" stroke-linecap="square">
+    <line x1="150" y1="156" x2="150" y2="576"/>
+    <line x1="150" y1="576" x2="1100" y2="576"/>
+  </g>
+
+  <!-- Y-axis ticks & labels (0 to 0.7) -->
+  <g stroke="#2A2520" stroke-width="2">
+    <line x1="139" y1="576" x2="150" y2="576"/>
+    <line x1="139" y1="516" x2="150" y2="516"/>
+    <line x1="139" y1="456" x2="150" y2="456"/>
+    <line x1="139" y1="396" x2="150" y2="396"/>
+    <line x1="139" y1="336" x2="150" y2="336"/>
+    <line x1="139" y1="276" x2="150" y2="276"/>
+    <line x1="139" y1="216" x2="150" y2="216"/>
+    <line x1="139" y1="156" x2="150" y2="156"/>
+  </g>
+  <g text-anchor="end" class="tick">
+    <text x="130" y="582">0</text>
+    <text x="130" y="522">0.1</text>
+    <text x="130" y="462">0.2</text>
+    <text x="130" y="402">0.3</text>
+    <text x="130" y="342">0.4</text>
+    <text x="130" y="282">0.5</text>
+    <text x="130" y="222">0.6</text>
+    <text x="130" y="162">0.7</text>
+  </g>
+
+  <!-- X-axis ticks & labels (k = 1..5) -->
+  <g stroke="#2A2520" stroke-width="2">
+    <line x1="150.0" y1="576" x2="150.0" y2="587"/>
+    <line x1="387.5" y1="576" x2="387.5" y2="587"/>
+    <line x1="625.0" y1="576" x2="625.0" y2="587"/>
+    <line x1="862.5" y1="576" x2="862.5" y2="587"/>
+    <line x1="1100.0" y1="576" x2="1100.0" y2="587"/>
+  </g>
+  <g text-anchor="middle" class="tick">
+    <text x="150.0" y="612">1</text>
+    <text x="387.5" y="612">2</text>
+    <text x="625.0" y="612">3</text>
+    <text x="862.5" y="612">4</text>
+    <text x="1100.0" y="612">5</text>
+  </g>
+
+  <!-- Axis titles -->
+  <text x="64" y="366" text-anchor="middle" transform="rotate(-90 64 366)" class="axis-title">Pass^k 成功率</text>
+  <text x="625" y="662" text-anchor="middle" class="axis-title">试验次数 k</text>
+
+  <!-- Data Series Curves (exact Fritsch-Carlson monotone cubic splines from τ-Bench table) -->
+  <!-- 3. Think only (Amber) -->
+  <path d="M 150.0 333.6 C 229.2 363.6, 308.3 401.8, 387.5 423.6 C 466.7 445.4, 545.8 453.0, 625.0 464.4 C 704.2 475.8, 783.3 483.4, 862.5 492.0 C 941.7 500.6, 1020.8 508.0, 1100.0 516.0" fill="none" stroke="#F0A732" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- 4. Baseline (Blue) -->
+  <path d="M 150.0 376.8 C 229.2 402.0, 308.3 434.0, 387.5 452.4 C 466.7 470.8, 545.8 478.2, 625.0 487.2 C 704.2 496.2, 783.3 501.6, 862.5 506.4 C 941.7 511.2, 1020.8 512.8, 1100.0 516.0" fill="none" stroke="#2D8BD6" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- 2. Extended thinking (Coral/Orange-Red) -->
+  <path d="M 150.0 328.8 C 229.2 353.2, 308.3 384.0, 387.5 402.0 C 466.7 420.0, 545.8 427.0, 625.0 436.8 C 704.2 446.6, 783.3 453.6, 862.5 460.8 C 941.7 468.0, 1020.8 473.6, 1100.0 480.0" fill="none" stroke="#DE643A" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- 1. Think + Prompt (Deep Purple) -->
+  <path d="M 150.0 225.6 C 229.2 253.6, 308.3 289.6, 387.5 309.6 C 466.7 329.6, 545.8 336.8, 625.0 345.6 C 704.2 354.4, 783.3 358.0, 862.5 362.4 C 941.7 366.8, 1020.8 368.8, 1100.0 372.0" fill="none" stroke="#5342A3" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Data Points -->
+  <!-- Think only (Amber) -->
+  <g fill="#F0A732">
+    <circle cx="150.0" cy="333.6" r="8.5"/>
+    <circle cx="387.5" cy="423.6" r="8.5"/>
+    <circle cx="625.0" cy="464.4" r="8.5"/>
+    <circle cx="862.5" cy="492.0" r="8.5"/>
+    <circle cx="1100.0" cy="516.0" r="8.5"/>
+  </g>
+  <!-- Baseline (Blue) -->
+  <g fill="#2D8BD6">
+    <circle cx="150.0" cy="376.8" r="8.5"/>
+    <circle cx="387.5" cy="452.4" r="8.5"/>
+    <circle cx="625.0" cy="487.2" r="8.5"/>
+    <circle cx="862.5" cy="506.4" r="8.5"/>
+    <circle cx="1100.0" cy="516.0" r="8.5"/>
+  </g>
+  <!-- Extended thinking (Coral/Orange-Red) -->
+  <g fill="#DE643A">
+    <circle cx="150.0" cy="328.8" r="8.5"/>
+    <circle cx="387.5" cy="402.0" r="8.5"/>
+    <circle cx="625.0" cy="436.8" r="8.5"/>
+    <circle cx="862.5" cy="460.8" r="8.5"/>
+    <circle cx="1100.0" cy="480.0" r="8.5"/>
+  </g>
+  <!-- Think + Prompt (Deep Purple) -->
+  <g fill="#5342A3">
+    <circle cx="150.0" cy="225.6" r="8.5"/>
+    <circle cx="387.5" cy="309.6" r="8.5"/>
+    <circle cx="625.0" cy="345.6" r="8.5"/>
+    <circle cx="862.5" cy="362.4" r="8.5"/>
+    <circle cx="1100.0" cy="372.0" r="8.5"/>
+  </g>
+
+  <!-- Legend Box (top right, clear of all curves) -->
+  <g>
+    <rect x="772" y="144" width="328" height="152" rx="10" fill="#FFFFFF" stroke="#C8C0B4" stroke-width="1.5"/>
+
+    <circle cx="800" cy="178" r="8" fill="#5342A3"/>
+    <text x="812" y="184" class="legend-txt">「Think」工具 + 优化提示词</text>
+
+    <circle cx="800" cy="212" r="8" fill="#DE643A"/>
+    <text x="820" y="218" class="legend-txt">Extended Thinking（扩展思考）</text>
+
+    <circle cx="800" cy="246" r="8" fill="#F0A732"/>
+    <text x="820" y="252" class="legend-txt">仅「Think」工具</text>
+
+    <circle cx="800" cy="280" r="8" fill="#2D8BD6"/>
+    <text x="820" y="286" class="legend-txt">基线方案（Baseline）</text>
+  </g>
+</svg>

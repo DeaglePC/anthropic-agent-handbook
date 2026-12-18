@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 895" width="1200" height="895">
+  <defs>
+    <marker id="arrow-right" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M2,2 L10,6 L2,10" fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      .sans { font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="1200" height="895" rx="12" fill="#FDFBF7" stroke="#EAE5DC" stroke-width="1"/>
+
+  <!-- Main Title -->
+  <text x="600" y="56" text-anchor="middle" class="sans" font-size="28" font-weight="700" fill="#1F1B16">编程式工具调用（Programmatic Tool Calling）执行流程</text>
+
+  <!-- Inner Panel -->
+  <rect x="24" y="84" width="1152" height="786" rx="16" fill="#F8F6F0" stroke="#E5DFD3" stroke-width="1.2"/>
+
+  <!-- Actor Header Boxes -->
+  <!-- User -->
+  <rect x="82" y="114" width="116" height="50" rx="8" fill="#E3EDF7" stroke="#5B7FA3" stroke-width="1.5"/>
+  <text x="140" y="146" text-anchor="middle" class="sans" font-size="19" font-weight="600" fill="#2E3B4A">用户</text>
+  <line x1="140" y1="164" x2="140" y2="202" stroke="#6B655D" stroke-width="1.6" stroke-dasharray="6 5"/>
+
+  <!-- API -->
+  <rect x="388" y="114" width="116" height="50" rx="8" fill="#F3ECE1" stroke="#8C857A" stroke-width="1.5"/>
+  <text x="446" y="146" text-anchor="middle" class="sans" font-size="19" font-weight="600" fill="#3F3A33">API</text>
+  <line x1="446" y1="164" x2="446" y2="202" stroke="#6B655D" stroke-width="1.6" stroke-dasharray="6 5"/>
+
+  <!-- Claude -->
+  <rect x="1004" y="114" width="116" height="50" rx="8" fill="#F2CEC0" stroke="#B86B4E" stroke-width="1.5"/>
+  <text x="1062" y="146" text-anchor="middle" class="sans" font-size="19" font-weight="600" fill="#4A291C">Claude</text>
+  <line x1="1062" y1="164" x2="1062" y2="202" stroke="#6B655D" stroke-width="1.6" stroke-dasharray="6 5"/>
+
+  <!-- Vertical Activation Bars -->
+  <!-- User bar -->
+  <rect x="130" y="202" width="20" height="632" rx="3" fill="#B2D1F2" stroke="#5B7FA3" stroke-width="1.4"/>
+
+  <!-- API bar -->
+  <rect x="436" y="202" width="20" height="632" rx="3" fill="#DDD7CB" stroke="#8C857A" stroke-width="1.4"/>
+
+  <!-- Code Execution Tool bar -->
+  <rect x="742" y="378" width="20" height="284" rx="3" fill="#9EDCC1" stroke="#4D8A70" stroke-width="1.4"/>
+  <!-- Dashed connector to Code Execution Tool label box -->
+  <line x1="762" y1="520" x2="812" y2="520" stroke="#6B655D" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="812" y="488" width="200" height="64" rx="10" fill="#E6F4EE" stroke="#4D8A70" stroke-width="1.5"/>
+  <text x="912" y="516" text-anchor="middle" class="sans" font-size="17" font-weight="600" fill="#1F3D31">代码执行工具</text>
+  <text x="912" y="538" text-anchor="middle" class="mono" font-size="12.5" fill="#4B6E5F">Code Execution Tool</text>
+
+  <!-- Claude upper & lower bars -->
+  <rect x="1052" y="202" width="20" height="190" rx="3" fill="#D97757" stroke="#9C4F35" stroke-width="1.4"/>
+  <line x1="1062" y1="398" x2="1062" y2="616" stroke="#6B655D" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <rect x="1052" y="622" width="20" height="212" rx="3" fill="#D97757" stroke="#9C4F35" stroke-width="1.4"/>
+
+  <!-- Sequence Messages (12 arrows) -->
+  <g class="sans" font-size="14.5" font-weight="500" fill="#4A453F">
+    <!-- 1. User -> API: Request -->
+    <line x1="150" y1="244" x2="430" y2="244" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+    <text x="290" y="233" text-anchor="middle">发起请求</text>
+
+    <!-- 2. API -> Claude: Sampling -->
+    <line x1="456" y1="278" x2="1046" y2="278" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+    <text x="752" y="267" text-anchor="middle">模型推理（Sampling）</text>
+
+    <!-- 3. Claude -> API: Claude generates Python script -->
+    <line x1="1052" y1="330" x2="462" y2="330" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+    <text x="756" y="319" text-anchor="middle">Claude 生成包含自定义工具调用的 Python 脚本</text>
+
+    <!-- 4. API -> CodeExec: Run script in container -->
+    <line x1="456" y1="414" x2="736" y2="414" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+    <text x="596" y="403" text-anchor="middle">在容器中运行脚本</text>
+
+    <!-- 5. CodeExec -> API: Script pauses at custom tool call -->
+    <line x1="742" y1="466" x2="462" y2="466" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+    <text x="602" y="455" text-anchor="middle">脚本在自定义工具调用处暂停</text>
+
+    <!-- 6. API -> User: Response with custom tool call -->
+    <line x1="436" y1="506" x2="156" y2="506" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+    <text x="296" y="495" text-anchor="middle">返回自定义工具调用请求</text>
+
+    <!-- 7. User -> API: Request with custom tool result -->
+    <line x1="150" y1="554" x2="430" y2="554" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+    <text x="290" y="543" text-anchor="middle">提交自定义工具执行结果</text>
+
+    <!-- 8. API -> CodeExec: Resume script with custom tool result -->
+    <line x1="456" y1="600" x2="736" y2="600" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+    <text x="596" y="572" text-anchor="middle">
+      <tspan x="596" dy="0">传入自定义工具结果</tspan>
+      <tspan x="596" dy="19">并恢复脚本执行</tspan>
+    </text>
+
+    <!-- 9. CodeExec -> API: Script result -->
+    <line x1="742" y1="646" x2="462" y2="646" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+    <text x="602" y="635" text-anchor="middle">返回脚本执行结果</text>
+
+    <!-- 10. API -> Claude: Sampling with script result -->
+    <line x1="456" y1="712" x2="1046" y2="712" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+    <text x="752" y="701" text-anchor="middle">携脚本结果再次推理</text>
+
+    <!-- 11. Claude -> API: Claude interprets script result -->
+    <line x1="1052" y1="762" x2="462" y2="762" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+    <text x="756" y="751" text-anchor="middle">Claude 解读脚本结果</text>
+
+    <!-- 12. API -> User: Response -->
+    <line x1="436" y1="810" x2="156" y2="810" stroke="#6B655D" stroke-width="1.7" marker-end="url(#arrow-right)"/>
+    <text x="296" y="799" text-anchor="middle">返回最终响应</text>
+  </g>
+</svg>

@@ -24,7 +24,9 @@ AI Agent 的未来图景，是模型能够无缝驾驭成百上千种工具：�
 
 基于我们的实战经验，我们相信这些新特性将为你用 Claude 构建的应用打开全新的想象空间。
 
-![视频封面预览图](https://i.ytimg.com/vi/2MJDdzSXL74/maxresdefault.jpg)
+![Sonnet 4.5 传统工具调用与启用高级工具调用机制的 Opus 4.5 对比演示视频封面](../../assets/figures/10-advanced-tool-use/fig-01-en.jpg)
+
+> 图注：视频实机对比演示了传统工具调用（左，Sonnet 4.5，上下文占用 46%、累计计费 1,207,000 Token）与启用高级工具调用机制及编程式工具调用（右，Opus 4.5，上下文仅占 5.9%、累计计费 146,000 Token）在解谜任务中的显著效率差距。
 
 ## Tool Search Tool（工具检索工具）
 
@@ -46,7 +48,7 @@ MCP 工具定义提供了关键的上下文信息，但随着接入的服务器�
 
 Tool Search Tool 不再预先加载全部工具定义，而是按需动态检索工具。Claude 只会看到当前任务真正需要的那几个工具。
 
-![Tool Search Tool 原理与上下文占用对比示意图](https://assets.claude.com/f359296f770706608901eadaffbff4ca0b67874c.png?w=2560&q=70&fm=webp&fit=max)
+![传统预加载方案与 Tool Search Tool 上下文窗口占用对比图](../../assets/figures/10-advanced-tool-use/fig-02-zh.svg)
 
 > 图注：与 Claude 传统预加载方案仅剩 122,800 个可用 Token 相比，Tool Search Tool 保留了高达 191,300 个上下文 Token 空间。
 
@@ -168,7 +170,7 @@ Claude 本身极其擅长写代码。让它用 Python 来显式表达编排逻�
 
 各次工具调用的结果不再直接回传给 Claude，而是由 Claude 编写一段 Python 脚本统一编排整个流程。脚本运行在 Code Execution 工具（隔离沙箱环境）中，每当需要获取业务工具结果时便暂挂等待；你通过 API 返回的工具结果会直接交由脚本代码处理，而不消耗模型上下文。脚本随即继续执行，最终只有脚本输出的精炼结论会呈现在 Claude 面前。
 
-![Programmatic Tool Calling 执行流程图](https://assets.claude.com/65737d69a3290ed5c1f3c3b8dc873645a9dcc2eb.png?w=2560&q=70&fm=webp&fit=max)
+![编程式工具调用（Programmatic Tool Calling）完整执行时序图](../../assets/figures/10-advanced-tool-use/fig-03-zh.svg)
 
 > 图注：Programmatic Tool Calling 让 Claude 可以通过代码编排工具（并支持并发调用），无需逐次与模型进行 API 往返。
 

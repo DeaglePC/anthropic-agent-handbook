@@ -12,7 +12,9 @@
 
 为了对其进行极限压测，我安排了 16 个 Agent 从零开始用 Rust 编写一个能够编译 Linux 内核的 C Compiler。历经近 2,000 次 Claude Code 会话、消耗约 20,000 美元 API 成本后，这支 Agent 团队交付了一个 10 万行代码的编译器，能够在 x86、ARM 和 RISC-V 架构上成功构建 Linux 6.9 内核。
 
-![视频封面图](https://i.ytimg.com/vi/vNeIQS9GsZ8/maxresdefault.jpg)
+![由 16 个并行 Claude 编写的 Rust C 编译器成功编译并启动 RISC-V Linux 内核的视频封面](../../assets/figures/24-building-c-compiler/fig-01-en.jpg)
+
+> 图注：官方演示视频封面，展示终端窗口（appuser@6a2fdd602d4b:/workspace/code）中由 Claude 自研 C 编译器构建的 Linux 6.9（RISC-V）内核启动日志——依次完成 e1000e 网卡、goldfish_rtc 时钟与 riscv-pmu-sbi 驱动初始化，释放 36320K initmem 并拉起 /init 进程，最终成功进入可交互的 Root Shell 提示符（~ #）。
 
 [这个编译器本身就是一件颇具看点的成果](https://github.com/anthropics/claudes-c-compiler)，但本文的重点是我围绕「长周期自主 Agent 团队」设计运行脚手架（harness）所积累的经验：如何编写测试以便在没有人工监督的情况下让 Agent 保持正确方向，如何组织任务让多个 Agent 真正并行推进，以及这种范式的能力天花板在哪里。
 

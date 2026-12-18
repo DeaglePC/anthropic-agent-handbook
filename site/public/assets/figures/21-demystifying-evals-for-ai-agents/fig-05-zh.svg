@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <style>
+      .title {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 32px;
+        font-weight: 700;
+        fill: #141413;
+      }
+      .ann-title {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 16.5px;
+        font-weight: 700;
+        fill: #1F1B16;
+      }
+      .ann-body {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 14.5px;
+        font-weight: 400;
+        fill: #5E554A;
+      }
+    </style>
+
+    <!-- Physical Masks for True Transparent Swiss Cheese Holes -->
+    <mask id="mask-slice-3">
+      <rect x="0" y="0" width="1200" height="675" fill="white"/>
+      <circle cx="616" cy="414" r="28" fill="black"/>
+      <circle cx="616" cy="578" r="28" fill="black"/>
+    </mask>
+    <mask id="mask-slice-2">
+      <rect x="0" y="0" width="1200" height="675" fill="white"/>
+      <circle cx="508" cy="306" r="28" fill="black"/>
+      <circle cx="344" cy="470" r="38" fill="black"/>
+    </mask>
+    <mask id="mask-slice-1">
+      <rect x="0" y="0" width="1200" height="675" fill="white"/>
+      <circle cx="234" cy="196" r="17" fill="black"/>
+      <circle cx="398" cy="196" r="28" fill="black"/>
+      <circle cx="234" cy="360" r="39" fill="black"/>
+      <circle cx="398" cy="360" r="28" fill="black"/>
+    </mask>
+  </defs>
+
+  <!-- Outer Canvas Background -->
+  <rect width="1200" height="675" fill="#FDFBF7" rx="12"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="673.5" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="12"/>
+
+  <!-- Main Title -->
+  <text x="600" y="58" text-anchor="middle" class="title">全局视角：质量保障的“瑞士奶酪模型”</text>
+
+  <!-- Inner Panel -->
+  <rect x="24" y="96" width="1152" height="554" fill="#FAF8F4" stroke="#E5DFD4" stroke-width="1" rx="16"/>
+
+  <!-- ==================== Right-side Connector Lines (drawn behind slices) ==================== -->
+  <g stroke="#78716C" stroke-width="1.6">
+    <!-- Connector 1 -> Slice 1 -->
+    <line x1="454" y1="198" x2="806" y2="198"/>
+    <!-- Connector 2 -> Slice 2 -->
+    <line x1="562" y1="316" x2="806" y2="316"/>
+    <!-- Connector 3 -> Slice 3 -->
+    <line x1="672" y1="432" x2="806" y2="432"/>
+  </g>
+
+  <!-- ==================== DEPTH 0: Behind Slice 3 ==================== -->
+  <!-- Arrow 4 passing through Slice 3's top-right hole (616,414) and escaping past Slice 3 right edge (672,470) -->
+  <g fill="none" stroke="#C84B4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="590" y1="388" x2="736" y2="534"/>
+    <path d="M 736 523 L 736 534 L 725 534"/>
+  </g>
+
+  <!-- ==================== DEPTH 1: Slice 3 (Back / Ivory) ==================== -->
+  <rect x="398" y="360" width="274" height="274" fill="#F9F4EA" stroke="#6B655D" stroke-width="1.6" rx="8" mask="url(#mask-slice-3)"/>
+  <!-- Hole outlines for Slice 3 -->
+  <circle cx="616" cy="414" r="28" fill="none" stroke="#6B655D" stroke-width="1.6"/>
+  <circle cx="616" cy="578" r="28" fill="none" stroke="#6B655D" stroke-width="1.6"/>
+  <!-- Red Blocked Badge on Slice 3 -->
+  <g stroke="#D14D43" stroke-width="1.9" fill="none" stroke-linecap="round">
+    <circle cx="452" cy="578" r="28"/>
+    <line x1="442" y1="568" x2="462" y2="588"/>
+    <line x1="462" y1="568" x2="442" y2="588"/>
+  </g>
+
+  <!-- ==================== DEPTH 2: Between Slice 2 and Slice 3 ==================== -->
+  <g fill="none" stroke="#C84B4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Arrow 3 passing through Slice 2's bottom-left hole (344,470) to Slice 3's X (452,578) -->
+    <line x1="312" y1="438" x2="424" y2="550"/>
+    <path d="M 424 539 L 424 550 L 413 550"/>
+    <!-- Arrow 4 passing through Slice 2's top-right hole (508,306) to Slice 3's hole entry (596,394) -->
+    <line x1="482" y1="280" x2="598" y2="396"/>
+  </g>
+
+  <!-- ==================== DEPTH 3: Slice 2 (Middle / Warm Cream-Amber) ==================== -->
+  <rect x="288" y="252" width="274" height="274" fill="#F7DFB6" stroke="#6B655D" stroke-width="1.6" rx="8" mask="url(#mask-slice-2)"/>
+  <!-- Hole outlines for Slice 2 -->
+  <circle cx="508" cy="306" r="28" fill="none" stroke="#6B655D" stroke-width="1.6"/>
+  <circle cx="344" cy="470" r="38" fill="none" stroke="#6B655D" stroke-width="1.6"/>
+  <!-- Red Blocked Badge on Slice 2 -->
+  <g stroke="#D14D43" stroke-width="1.9" fill="none" stroke-linecap="round">
+    <circle cx="508" cy="470" r="28"/>
+    <line x1="498" y1="460" x2="518" y2="480"/>
+    <line x1="518" y1="460" x2="498" y2="480"/>
+  </g>
+
+  <!-- ==================== DEPTH 4: Between Slice 1 and Slice 2 ==================== -->
+  <g fill="none" stroke="#C84B4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Arrow 3 passing through Slice 1's bottom-left hole (234,360) toward Slice 2's hole -->
+    <line x1="202" y1="328" x2="322" y2="448"/>
+    <!-- Arrow 4 passing through Slice 1's top-right hole (398,196) toward Slice 2's hole (exact y = x - 202) -->
+    <line x1="376" y1="174" x2="492" y2="290"/>
+  </g>
+
+  <!-- ==================== DEPTH 5: Slice 1 (Front / Golden Amber) ==================== -->
+  <rect x="180" y="142" width="274" height="274" fill="#F3C880" stroke="#6B655D" stroke-width="1.6" rx="8" mask="url(#mask-slice-1)"/>
+  <!-- Hole outlines for Slice 1 -->
+  <circle cx="234" cy="196" r="17" fill="none" stroke="#6B655D" stroke-width="1.6"/>
+  <circle cx="398" cy="196" r="28" fill="none" stroke="#6B655D" stroke-width="1.6"/>
+  <circle cx="234" cy="360" r="39" fill="none" stroke="#6B655D" stroke-width="1.6"/>
+  <circle cx="398" cy="360" r="28" fill="none" stroke="#6B655D" stroke-width="1.6"/>
+  <!-- Red Blocked Badge on Slice 1 -->
+  <g stroke="#D14D43" stroke-width="1.9" fill="none" stroke-linecap="round">
+    <circle cx="234" cy="274" r="28"/>
+    <line x1="224" y1="264" x2="244" y2="284"/>
+    <line x1="244" y1="264" x2="224" y2="284"/>
+  </g>
+
+  <!-- ==================== DEPTH 6: In Front of Slice 1 ==================== -->
+  <g fill="none" stroke="#C84B4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Arrow 1: Blocked on Slice 1 -->
+    <line x1="92" y1="132" x2="206" y2="246"/>
+    <path d="M 206 235 L 206 246 L 195 246"/>
+
+    <!-- Arrow 2: Passes through Slice 1 holes -> Blocked on Slice 2 (exact y = x - 38) -->
+    <line x1="168" y1="130" x2="480" y2="442"/>
+    <path d="M 480 431 L 480 442 L 469 442"/>
+
+    <!-- Arrow 3 front segment: Enters Slice 1 bottom-left hole -->
+    <line x1="92" y1="218" x2="212" y2="338"/>
+
+    <!-- Arrow 4 front segment: Enters Slice 1 top-right hole (exact y = x - 202) -->
+    <line x1="328" y1="126" x2="380" y2="178"/>
+  </g>
+
+  <!-- ==================== Right-side Pin Dots & Annotations ==================== -->
+  <!-- Pin 1: Automated evals -->
+  <circle cx="812" cy="198" r="6" fill="#F3C880" stroke="#6B655D" stroke-width="1.6"/>
+  <text x="834" y="203" class="ann-title">自动化评测：</text>
+  <text x="834" y="231" class="ann-body">
+    <tspan x="834" dy="0">提供一致的量化评估，建立性能基线，</tspan>
+    <tspan x="834" dy="22">并在部署上线前及时拦截能力退化</tspan>
+  </text>
+
+  <!-- Pin 2: Manual transcript review, early access programs -->
+  <circle cx="812" cy="316" r="6" fill="#F7DFB6" stroke="#6B655D" stroke-width="1.6"/>
+  <text x="834" y="321" class="ann-title">人工轨迹审阅、早期试用计划：</text>
+  <text x="834" y="349" class="ann-body">
+    <tspan x="834" dy="0">捕捉细微的失效模式，以及</tspan>
+    <tspan x="834" dy="22">意料之外的用户或 Agent 行为</tspan>
+  </text>
+
+  <!-- Pin 3: Production monitoring, A/B testing, user feedback -->
+  <circle cx="812" cy="432" r="6" fill="#F9F4EA" stroke="#6B655D" stroke-width="1.6"/>
+  <text x="834" y="437" class="ann-title">线上监控、A/B 测试、用户反馈：</text>
+  <text x="834" y="465" class="ann-body">
+    <tspan x="834" dy="0">在大规模真实使用中暴露罕见</tspan>
+    <tspan x="834" dy="22">边界情况与真实交互模式</tspan>
+  </text>
+</svg>

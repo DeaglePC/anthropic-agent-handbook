@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500">
+  <defs>
+    <style>
+      text {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      }
+    </style>
+    <marker id="arrow-end" viewBox="0 0 14 14" refX="10" refY="7" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 3 2 L 10 7 L 3 12" fill="none" stroke="#8A847C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+    </marker>
+  </defs>
+
+  <!-- Warm white canvas -->
+  <rect x="0.5" y="0.5" width="1199" height="499" rx="12" fill="#FDFBF7" stroke="#EAE5DC" stroke-width="1"/>
+
+  <!-- Arrows -->
+  <!-- In -> Generator -->
+  <line x1="234" y1="250" x2="306" y2="250" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Generator -> Evaluator (upper arc: Solution) -->
+  <path d="M 484 190 Q 558 122 632 190" fill="none" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Evaluator -> Generator (lower arc: Rejected + Feedback) -->
+  <path d="M 632 310 Q 558 378 484 310" fill="none" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Evaluator -> Out (Accepted) -->
+  <line x1="802" y1="250" x2="948" y2="250" stroke="#8A847C" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow-end)"/>
+
+  <!-- Nodes -->
+  <!-- In -->
+  <rect x="144" y="220" width="76" height="60" rx="30" fill="#FBF0EB" stroke="#E2A48E" stroke-width="1.6"/>
+  <text x="182" y="250" text-anchor="middle" dominant-baseline="central" font-size="21" font-weight="600" fill="#B84F32">输入</text>
+
+  <!-- LLM Call Generator -->
+  <rect x="320" y="208" width="150" height="84" rx="4" fill="#EDF5E8" stroke="#B3CF9F" stroke-width="1.6"/>
+  <text x="395" y="236" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="600" fill="#4B7B32">大模型调用</text>
+  <text x="395" y="266" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="600" fill="#4B7B32">生成器</text>
+
+  <!-- LLM Call Evaluator -->
+  <rect x="646" y="208" width="144" height="84" rx="4" fill="#EDF5E8" stroke="#B3CF9F" stroke-width="1.6"/>
+  <text x="718" y="236" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="600" fill="#4B7B32">大模型调用</text>
+  <text x="718" y="266" text-anchor="middle" dominant-baseline="central" font-size="19" font-weight="600" fill="#4B7B32">评估器</text>
+
+  <!-- Out -->
+  <rect x="962" y="220" width="80" height="60" rx="30" fill="#FBF0EB" stroke="#E2A48E" stroke-width="1.6"/>
+  <text x="1002" y="250" text-anchor="middle" dominant-baseline="central" font-size="21" font-weight="600" fill="#B84F32">输出</text>
+
+  <!-- Labels -->
+  <text x="558" y="136" text-anchor="middle" font-size="19" font-weight="500" fill="#231F1B">生成方案</text>
+  <text x="558" y="376" text-anchor="middle" font-size="19" font-weight="500" fill="#231F1B">
+    <tspan x="558" dy="0">驳回 +</tspan>
+    <tspan x="558" dy="26">反馈意见</tspan>
+  </text>
+  <text x="875" y="286" text-anchor="middle" font-size="19" font-weight="500" fill="#231F1B">已采纳</text>
+</svg>

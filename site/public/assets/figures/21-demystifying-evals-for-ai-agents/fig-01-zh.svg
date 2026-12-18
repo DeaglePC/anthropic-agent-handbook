@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 742" width="1200" height="742">
+  <defs>
+    <style>
+      .title {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 32px;
+        font-weight: 700;
+        fill: #141413;
+      }
+      .row-label {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 21px;
+        font-weight: 600;
+        fill: #5E554A;
+      }
+      .card-title {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        fill: #1F1B16;
+      }
+      .card-body {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 14.5px;
+        font-weight: 400;
+        fill: #4A453F;
+      }
+      .box-title {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 20px;
+        font-weight: 600;
+        fill: #5E554A;
+      }
+      .mono {
+        font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+        font-size: 13.5px;
+        font-weight: 400;
+        fill: #3A3530;
+      }
+      .note-text {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        fill: #5E554A;
+      }
+      .pill-text {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 15px;
+        font-weight: 600;
+        fill: #4A453F;
+      }
+      .done-text {
+        font-family: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        fill: #5A3A2E;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Canvas Background -->
+  <rect width="1200" height="742" fill="#FDFBF7" rx="12"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="740.5" fill="none" stroke="#EAE5DC" stroke-width="1.5" rx="12"/>
+
+  <!-- Main Title -->
+  <text x="600" y="58" text-anchor="middle" class="title">对比：单轮评测 vs Agent 评测</text>
+
+  <!-- ==================== ROW 1: Single-turn ==================== -->
+  <rect x="24" y="96" width="1152" height="222" fill="#F5F2EB" stroke="#E5DFD4" stroke-width="1" rx="16"/>
+  <text x="104" y="214" text-anchor="middle" class="row-label">单轮评测</text>
+
+  <!-- Prompt Card -->
+  <rect x="184" y="124" width="218" height="84" fill="#EFEBE2" stroke="#78716C" stroke-width="1.5" rx="8"/>
+  <text x="200" y="150" class="card-title">提示词（Prompt）</text>
+  <text x="200" y="174" class="card-body">
+    <tspan x="200" dy="0">{ANIMAL} 一共有</tspan>
+    <tspan x="200" dy="21">多少根脚趾？</tspan>
+  </text>
+
+  <!-- Data Card -->
+  <rect x="184" y="224" width="218" height="68" fill="#EFEBE2" stroke="#78716C" stroke-width="1.5" rx="8"/>
+  <text x="200" y="250" class="card-title">数据（Data）</text>
+  <text x="200" y="274" class="mono">ANIMAL = 猫</text>
+
+  <!-- Merging Arrow: Prompt + Data -> LLM -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 402 166 L 434 166 Q 446 166 446 178 L 446 198 Q 446 210 458 210 L 548 210"/>
+    <path d="M 402 258 L 434 258 Q 446 258 446 246 L 446 222 Q 446 210 458 210"/>
+    <path d="M 541 203 L 550 210 L 541 217"/>
+  </g>
+
+  <!-- LLM Box -->
+  <rect x="560" y="124" width="216" height="168" fill="#E3F2EC" stroke="#6B655D" stroke-width="1.5" rx="8"/>
+  <text x="578" y="152" class="box-title">大模型（LLM）</text>
+
+  <!-- 3x3 Neural Network Icon inside LLM Box -->
+  <g stroke="#5E554A" stroke-width="1.5">
+    <!-- Connections Col 1 -> Col 2 -->
+    <line x1="630" y1="186" x2="668" y2="186"/>
+    <line x1="630" y1="186" x2="668" y2="220"/>
+    <line x1="630" y1="220" x2="668" y2="186"/>
+    <line x1="630" y1="220" x2="668" y2="220"/>
+    <line x1="630" y1="220" x2="668" y2="254"/>
+    <line x1="630" y1="254" x2="668" y2="220"/>
+    <line x1="630" y1="254" x2="668" y2="254"/>
+    <!-- Connections Col 2 -> Col 3 -->
+    <line x1="668" y1="186" x2="706" y2="186"/>
+    <line x1="668" y1="186" x2="706" y2="220"/>
+    <line x1="668" y1="220" x2="706" y2="186"/>
+    <line x1="668" y1="220" x2="706" y2="220"/>
+    <line x1="668" y1="220" x2="706" y2="254"/>
+    <line x1="668" y1="254" x2="706" y2="220"/>
+    <line x1="668" y1="254" x2="706" y2="254"/>
+    <!-- Nodes -->
+    <g fill="#A8DAC7" stroke="#5E554A" stroke-width="1.5">
+      <circle cx="630" cy="186" r="11"/>
+      <circle cx="630" cy="220" r="11"/>
+      <circle cx="630" cy="254" r="11"/>
+      <circle cx="668" cy="186" r="11"/>
+      <circle cx="668" cy="220" r="11"/>
+      <circle cx="668" cy="254" r="11"/>
+      <circle cx="706" cy="186" r="11"/>
+      <circle cx="706" cy="220" r="11"/>
+      <circle cx="706" cy="254" r="11"/>
+    </g>
+  </g>
+
+  <!-- Arrow: LLM -> Response -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="776" y1="210" x2="808" y2="210"/>
+    <path d="M 801 203 L 810 210 L 801 217"/>
+  </g>
+
+  <!-- Response Pill -->
+  <rect x="818" y="187" width="104" height="46" fill="#EFEBE2" stroke="#78716C" stroke-width="1.5" rx="8"/>
+  <text x="870" y="216" text-anchor="middle" class="pill-text">模型回复</text>
+
+  <!-- Arrow: Response -> Grading Logic -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="922" y1="210" x2="954" y2="210"/>
+    <path d="M 947 203 L 956 210 L 947 217"/>
+  </g>
+
+  <!-- Grading Logic Card (Row 1) -->
+  <rect x="964" y="176" width="186" height="68" fill="#EFEBE2" stroke="#78716C" stroke-width="1.5" rx="8"/>
+  <text x="980" y="202" class="card-title">评分逻辑</text>
+  <text x="980" y="226" class="mono">response == 18</text>
+
+  <!-- ==================== ROW 2: Agent ==================== -->
+  <rect x="24" y="334" width="1152" height="384" fill="#F5F2EB" stroke="#E5DFD4" stroke-width="1" rx="16"/>
+  <text x="104" y="532" text-anchor="middle" class="row-label">Agent 评测</text>
+
+  <!-- Tools Card -->
+  <rect x="184" y="358" width="218" height="98" fill="#EFEBE2" stroke="#78716C" stroke-width="1.5" rx="8"/>
+  <text x="200" y="384" class="card-title">工具（Tools）</text>
+  <text x="200" y="407" class="mono">
+    <tspan x="200" dy="0">web_search_tool()</tspan>
+    <tspan x="200" dy="19">file_edit_tool()</tspan>
+    <tspan x="200" dy="19">database_mcp_tool()</tspan>
+  </text>
+
+  <!-- Environment Card -->
+  <rect x="184" y="472" width="218" height="114" fill="#EFEBE2" stroke="#78716C" stroke-width="1.5" rx="8"/>
+  <text x="200" y="497" class="card-title">运行环境</text>
+  <text x="200" y="520" class="card-body">
+    <tspan x="200" dy="0">已安装 Python</tspan>
+    <tspan x="200" dy="20">已配置开发环境</tspan>
+    <tspan x="200" dy="20">具备互联网访问</tspan>
+    <tspan x="200" dy="20">沙箱隔离运行</tspan>
+  </text>
+
+  <!-- Task Card -->
+  <rect x="184" y="602" width="218" height="88" fill="#EFEBE2" stroke="#78716C" stroke-width="1.5" rx="8"/>
+  <text x="200" y="628" class="card-title">任务（Task）</text>
+  <text x="200" y="652" class="card-body">
+    <tspan x="200" dy="0">编写一个 MCP 服务器</tspan>
+    <tspan x="200" dy="21">以连接至我的应用</tspan>
+  </text>
+
+  <!-- Merging Arrows: Tools + Environment + Task -> Agent -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top straight from Tools to Agent -->
+    <line x1="402" y1="407" x2="548" y2="407"/>
+    <path d="M 541 400 L 550 407 L 541 414"/>
+    <!-- Environment merges up into Tools line -->
+    <path d="M 402 529 L 434 529 Q 446 529 446 517 L 446 419 Q 446 407 458 407"/>
+    <!-- Task merges up into vertical trunk -->
+    <path d="M 402 646 L 434 646 Q 446 646 446 634 L 446 517"/>
+  </g>
+
+  <!-- Feedback Arrow: Agent -> Environment ("环境更新") -->
+  <!-- Gap mask over the vertical trunk at x=446, y=552 so crossing is super crisp -->
+  <line x1="446" y1="543" x2="446" y2="561" stroke="#F5F2EB" stroke-width="6"/>
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="560" y1="552" x2="412" y2="552"/>
+    <path d="M 419 545 L 410 552 L 419 559"/>
+  </g>
+  <!-- Environment update circle node & label -->
+  <circle cx="486" cy="552" r="8" fill="#DCE6F0" stroke="#5B7FA3" stroke-width="1.8"/>
+  <text x="486" y="582" text-anchor="middle" class="note-text">环境更新</text>
+
+  <!-- Agent Box -->
+  <rect x="560" y="358" width="216" height="228" fill="#E3F2EC" stroke="#6B655D" stroke-width="1.5" rx="8"/>
+  <text x="578" y="388" class="box-title">Agent</text>
+  <text x="578" y="418" class="mono">
+    <tspan x="578" dy="0">read_file('file.py')</tspan>
+    <tspan x="578" dy="20">web_search(MCP Docs)</tspan>
+    <tspan x="578" dy="20">read_file(file2.py)</tspan>
+    <tspan x="578" dy="20">edit_file(file2.py)</tspan>
+    <tspan x="578" dy="20">...</tspan>
+    <tspan x="578" dy="20">bash(pytest)</tspan>
+  </text>
+  <!-- Highlight pill "我完成了！" -->
+  <rect x="576" y="544" width="84" height="26" fill="#F2C6B4" rx="4"/>
+  <text x="618" y="562" text-anchor="middle" class="done-text">我完成了！</text>
+
+  <!-- Arrow: Agent -> Grading Logic -->
+  <g fill="none" stroke="#6B655D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="776" y1="407" x2="954" y2="407"/>
+    <path d="M 947 400 L 956 407 L 947 414"/>
+  </g>
+
+  <!-- Grading Logic Card (Row 2) -->
+  <rect x="964" y="358" width="186" height="118" fill="#EFEBE2" stroke="#78716C" stroke-width="1.5" rx="8"/>
+  <text x="980" y="384" class="card-title">评分逻辑</text>
+  <text x="980" y="408" class="card-body">
+    <tspan x="980" dy="0">运行一组单元测试，</tspan>
+    <tspan x="980" dy="21">确保该 MCP 服务器</tspan>
+    <tspan x="980" dy="21">能够真正正常运行</tspan>
+  </text>
+</svg>
