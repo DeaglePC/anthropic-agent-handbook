@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Anthropic AI Agent 工程全书 — 26 篇官方实战长文双语精译开源中文学习站",
+  "description": "Anthropic AI Agent 工程全书 — 27 篇官方实战长文双语精译开源中文学习站",
   "scripts": {
     "build": "node site/build.mjs",
     "dev": "node site/build.mjs && npx serve dist -l 4173",

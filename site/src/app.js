@@ -59,7 +59,7 @@
   }
 
   function syncReadUI(readSet) {
-    const total = Number(document.body.dataset.totalArticles || 26);
+    const total = Number(document.body.dataset.totalArticles || 27);
     const doneCount = readSet.size;
     const ratio = total > 0 ? Math.min(1, doneCount / total) : 0;
     const pct = Math.round(ratio * 100);

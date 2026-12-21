@@ -429,10 +429,11 @@ function renderDiagramPlate({ src, alt, caption, svgCode, eager = false }) {
 /* --------------------------------------------------------------------------
    Homepage Generator (dist/index.html)
    -------------------------------------------------------------------------- */
-function buildHomepage(manifest, articles, totalZhChars) {
+function buildHomepage(manifest, articles, totalZhChars, diagramCount) {
   const totalCount = articles.length;
+  const stageCount = manifest.stages.length;
   const newCount = articles.filter((a) => a.isNewlyAdded).length;
-  const updatedDate = (manifest.updatedAt || '2026-12-18').slice(0, 10);
+  const updatedDate = (manifest.updatedAt || '2026-12-21').slice(0, 10);
 
   const stageMap = new Map(manifest.stages.map((s) => [s.stage, s]));
 
@@ -542,8 +543,7 @@ function buildHomepage(manifest, articles, totalZhChars) {
 
   return `${renderHead({
     title: `${manifest.handbookTitle} — ${manifest.handbookSubtitle}`,
-    description:
-      '系统收录 Anthropic 工程与安全团队公开发表的 26 篇 AI Agent 核心实战长文，提供完整中英双语精译、6 阶段学习路线图、手绘原理图解与官网自动同步脚本。',
+    description: `系统收录 Anthropic 工程与安全团队公开发表的 ${totalCount} 篇 AI Agent 核心实战长文，提供完整中英双语精译、${stageCount} 阶段学习路线图、手绘原理图解与官网自动同步脚本。`,
     assetPrefix: './',
   })}
 <body data-total-articles="${totalCount}">
@@ -554,7 +554,7 @@ function buildHomepage(manifest, articles, totalZhChars) {
       <div class="masthead-grid">
         <div>
           <h1 class="masthead-title">${escapeHtml(manifest.handbookTitle)}</h1>
-          <p class="masthead-desc">系统收录 Anthropic 工程与安全团队公开发表的 26 篇 AI Agent 核心实战长文，按真实工程落地顺序组织为 6 个递进阶段，提供无删减中英双语对照、一线实战避坑导读与 7 张手绘原理图解。</p>
+          <p class="masthead-desc">系统收录 Anthropic 工程与安全团队公开发表的 ${totalCount} 篇 AI Agent 核心实战长文，按真实工程落地顺序组织为 ${stageCount} 个递进阶段，提供无删减中英双语对照、一线实战避坑导读与 ${diagramCount} 张手绘原理图解。</p>
         </div>
         <div class="masthead-meta">
           <div class="masthead-meta-row">
@@ -567,7 +567,7 @@ function buildHomepage(manifest, articles, totalZhChars) {
           </div>
           <div class="masthead-meta-row">
             <span>最新补齐收录</span>
-            <span class="masthead-meta-val">${newCount} 篇（含蜜罐与记忆）</span>
+            <span class="masthead-meta-val">${newCount} 篇（含 SWE-bench、蜜罐与记忆）</span>
           </div>
           <div class="masthead-meta-row">
             <span>全部原文权限</span>
@@ -583,7 +583,7 @@ function buildHomepage(manifest, articles, totalZhChars) {
         <div class="stat-label">官方长文全收录（HTTP 200 核验）</div>
       </div>
       <div class="stat-cell">
-        <div class="stat-value">06</div>
+        <div class="stat-value">${String(stageCount).padStart(2, '0')}</div>
         <div class="stat-label">从入门到超大规模的递进阶段</div>
       </div>
       <div class="stat-cell">
@@ -591,7 +591,7 @@ function buildHomepage(manifest, articles, totalZhChars) {
         <div class="stat-label">中文精译 / 双栏对照 / 英文原文</div>
       </div>
       <div class="stat-cell">
-        <div class="stat-value">07 图</div>
+        <div class="stat-value">${String(diagramCount).padStart(2, '0')} 图</div>
         <div class="stat-label">暖白纸本钢笔淡彩高清原理图</div>
       </div>
     </section>
@@ -600,7 +600,7 @@ function buildHomepage(manifest, articles, totalZhChars) {
       <div class="section-head">
         <div>
           <h2 id="overview-heading" class="section-title">全景架构路线图</h2>
-          <p class="section-sub">先花一分钟看清 6 大阶段与 26 篇文章的依赖顺序，点击画面可全屏放大查看细节</p>
+          <p class="section-sub">先花一分钟看清 ${stageCount} 大阶段与 ${totalCount} 篇文章的依赖顺序，点击画面可全屏放大查看细节</p>
         </div>
         <span class="mono" style="font-size:12px;color:var(--ink-3)">PLATE 00</span>
       </div>
@@ -629,7 +629,7 @@ function buildHomepage(manifest, articles, totalZhChars) {
       <div class="controls-top">
         <div class="search-box">
           ${ICONS.search}
-          <label for="handbook-search" class="sr-only">检索 26 篇文章标题、关键词与要点</label>
+          <label for="handbook-search" class="sr-only">检索 ${totalCount} 篇文章标题、关键词与要点</label>
           <input id="handbook-search" class="search-input" type="search" placeholder="搜索文章标题、关键词、MCP、Harness、蜜罐或编号..." autocomplete="off" />
           <kbd class="search-kbd">/</kbd>
         </div>
@@ -674,7 +674,8 @@ function buildHomepage(manifest, articles, totalZhChars) {
    -------------------------------------------------------------------------- */
 function buildArticlePage(manifest, article, index, allArticles, stageObj, zhRaw, enRaw) {
   const totalCount = allArticles.length;
-  const updatedDate = (manifest.updatedAt || '2026-12-18').slice(0, 10);
+  const updatedDate = (manifest.updatedAt || '2026-12-21').slice(0, 10);
+  const isCustomArticleDiagram = Boolean(article.stageDiagram && article.stageDiagram !== stageObj.diagram);
   const prev = index > 0 ? allArticles[index - 1] : null;
   const next = index < allArticles.length - 1 ? allArticles[index + 1] : null;
 
@@ -761,13 +762,13 @@ function buildArticlePage(manifest, article, index, allArticles, stageObj, zhRaw
     <section class="section-band" style="padding:24px 0" aria-labelledby="plate-heading">
       <div class="section-head" style="margin-bottom:12px">
         <div>
-          <h2 id="plate-heading" class="section-title" style="font-size:17px">所属阶段核心原理图解</h2>
+          <h2 id="plate-heading" class="section-title" style="font-size:17px">${isCustomArticleDiagram ? '本文专属核心原理图解' : '所属阶段核心原理图解'}</h2>
         </div>
-        <span class="mono" style="font-size:12px;color:var(--ink-3)">STAGE ${escapeHtml(stageObj.code)} PLATE</span>
+        <span class="mono" style="font-size:12px;color:var(--ink-3)">${isCustomArticleDiagram ? `ARTICLE ${escapeHtml(article.id)} PLATE` : `STAGE ${escapeHtml(stageObj.code)} PLATE`}</span>
       </div>
       ${renderDiagramPlate({
         src: `../../${article.stageDiagram}`,
-        alt: `阶段 ${stageObj.code} ${stageObj.titleZh} 核心原理图解`,
+        alt: isCustomArticleDiagram ? `${article.titleZh} 核心原理图解` : `阶段 ${stageObj.code} ${stageObj.titleZh} 核心原理图解`,
         caption: article.diagramCaptionZh || stageObj.diagramCaptionZh,
         svgCode: stageObj.code,
       })}
@@ -848,7 +849,7 @@ function buildArticlePage(manifest, article, index, allArticles, stageObj, zhRaw
               <span class="article-nav-title">${escapeHtml(next.titleZh)}</span>
             </a>`
           : `<a class="article-nav-link article-nav-next" href="../../">
-              <span class="article-nav-dir"><span>全书 26 篇完结</span>${ICONS.arrowRight}</span>
+              <span class="article-nav-dir"><span>全书 ${totalCount} 篇完结</span>${ICONS.arrowRight}</span>
               <span class="article-nav-title">返回目录检查学习进度</span>
             </a>`
       }
@@ -861,7 +862,7 @@ function buildArticlePage(manifest, article, index, allArticles, stageObj, zhRaw
 </html>`;
 }
 
-function build404Page(manifest) {
+function build404Page(manifest, totalCount) {
   return `${renderHead({
     title: `页面未找到 — ${manifest.handbookTitle}`,
     description: '返回 Anthropic AI Agent 工程全书首页目录。',
@@ -870,7 +871,7 @@ function build404Page(manifest) {
 <body>
   <main class="page-wrap" style="padding-top:64px">
     <h1 class="masthead-title" style="font-size:28px">页面未找到</h1>
-    <p class="masthead-desc" style="margin-bottom:24px">你访问的路径不存在或已更新，请返回全书目录浏览 26 篇双语文章。</p>
+    <p class="masthead-desc" style="margin-bottom:24px">你访问的路径不存在或已更新，请返回全书目录浏览 ${totalCount} 篇双语文章。</p>
     <a class="ui-btn" href="./">返回首页目录</a>
   </main>
 </body>
@@ -897,7 +898,14 @@ function main() {
   fs.copyFileSync(path.join(SRC_DIR, 'app.js'), path.join(DIST_DIR, 'assets', 'app.js'));
   copyDirRecursive(PUBLIC_DIR, DIST_DIR);
 
-  // Load all 26 articles & verify files
+  // Discover diagram assets copied into dist/assets/diagrams
+  const diagDir = path.join(DIST_DIR, 'assets', 'diagrams');
+  const diagFiles = fs.existsSync(diagDir)
+    ? fs.readdirSync(diagDir).filter((f) => /\.(png|webp|jpg|svg)$/i.test(f)).sort()
+    : [];
+  const diagramCount = diagFiles.length || manifest.stages.length + 1;
+
+  // Load all articles & verify files
   let totalZhChars = 0;
   let totalEnWords = 0;
   const loaded = [];
@@ -929,10 +937,10 @@ function main() {
   const allMetas = loaded.map((x) => x.meta);
 
   // Write homepage
-  const indexHtml = buildHomepage(manifest, allMetas, totalZhChars);
+  const indexHtml = buildHomepage(manifest, allMetas, totalZhChars, diagramCount);
   fs.writeFileSync(path.join(DIST_DIR, 'index.html'), indexHtml, 'utf8');
 
-  // Write 26 standalone article pages
+  // Write standalone article pages
   for (let i = 0; i < loaded.length; i += 1) {
     const { meta, enRaw, zhRaw } = loaded[i];
     const stageObj = stagesById.get(meta.stage) || manifest.stages[0];
@@ -943,14 +951,10 @@ function main() {
   }
 
   // Write 404.html & .nojekyll
-  fs.writeFileSync(path.join(DIST_DIR, '404.html'), build404Page(manifest), 'utf8');
+  fs.writeFileSync(path.join(DIST_DIR, '404.html'), build404Page(manifest, allMetas.length), 'utf8');
   fs.writeFileSync(path.join(DIST_DIR, '.nojekyll'), '', 'utf8');
 
-  // Report diagram & inline figure assets copied
-  const diagDir = path.join(DIST_DIR, 'assets', 'diagrams');
-  const diagFiles = fs.existsSync(diagDir)
-    ? fs.readdirSync(diagDir).filter((f) => /\.(png|webp|jpg|svg)$/i.test(f)).sort()
-    : [];
+  // Report inline figure assets copied
 
   const figDir = path.join(DIST_DIR, 'assets', 'figures');
   let figTotal = 0;

@@ -1,6 +1,6 @@
 # Anthropic AI Agent 工程全书（中文开源学习站）
 
-系统收录 Anthropic 工程与安全团队公开发表的 **26 篇 AI Agent 核心实战长文**：完整英文原文归档、无删减中文精译、中英双栏对照、一线工程实战避坑笔记、7 张 16:9 暖白纸本手绘原理图解，以及面向官网目录的自动巡检同步脚本。
+系统收录 Anthropic 工程与安全团队公开发表的 **27 篇 AI Agent 核心实战长文**：完整英文原文归档、无删减中文精译、中英双栏对照、一线工程实战避坑笔记、暖白纸本手绘原理图解，以及面向官网目录的自动巡检同步脚本。
 
 - 在线阅读站（GitHub Pages）：<https://deaglepc.github.io/anthropic-agent-handbook/>
 - 源码与双语语料仓库：<https://github.com/DeaglePC/anthropic-agent-handbook>
@@ -9,14 +9,14 @@
 
 ## 核心特性
 
-- **26 篇官方全文 100% 核验收录**：覆盖 2024 年 9 月至 2026 年 12 月全部核心 Agent 工程与安全长文（全部 HTTP 200 官方免费原文，特别补齐 6 篇高价值官方实战文，包括 `Claude Code Best Practices`、`Claude Agent SDK`、`Agent Memory`、`Think Tool (含 2025.12.15 Extended Thinking 更新)`、`Honeytokens` 与 `Safety Evaluations`）。
+- **27 篇官方全文 100% 核验收录**：覆盖 2024 年 9 月至 2026 年 12 月全部核心 Agent 工程与安全长文（全部 HTTP 200 官方免费原文，特别补齐 7 篇高价值官方实战文，包括 `Claude Code Best Practices`、`Claude Agent SDK`、`Agent Memory`、`Think Tool (含 2025.12.15 Extended Thinking 更新)`、`Honeytokens`、`Safety Evaluations` 与 `SWE-bench Verified with Claude 3.5 Sonnet`）。
 - **无删减双语精译 + 章节精准对齐**：每篇提供「中文精译 / 中英双栏对照 / 英文原文」三模式无缝切换，支持吸顶目录大纲、阅读进度条、代码块一键复制与 `localStorage` 已读进度追踪。
-- **7 张 16:9 手绘编辑风原理图解**：涵盖六阶段总览图及各阶段核心架构图，点击支持全屏灯箱放大查看。
+- **8 张 16:9 手绘编辑风原理图解**：涵盖六阶段总览图、各阶段核心架构图及第 27 篇 SWE-bench 专属原理图，点击支持全屏灯箱放大查看。
 - **零依赖官网定期同步脚本**：`scripts/sync_anthropic.py` 仅使用 Python 3 标准库，自动巡检 `https://www.anthropic.com/engineering` 新增文章并支持 `--apply` 一键归档初始化。
 
 ---
 
-## 六阶段学习目录（26 篇全收录）
+## 六阶段学习目录（27 篇全收录）
 
 ### 阶段 01：基础架构与上手（01–04）
 | 编号 | 中文标题 | 英文原题 | 发布日期 | 目录 |
@@ -58,7 +58,7 @@
 | 19 | 用蜜罐诱饵（Honeytokens）遏制越权 AI Agent（最新补齐） | Containing AI agents with honeytokens | 2026-12-03 | `content/articles/19-honeytokens/` |
 | 20 | 基于可信虚拟机的机密推理（Confidential Inference） | Confidential Inference via trusted VMs | 2025-06-18 | `content/articles/20-confidential-inference-trusted-vms/` |
 
-### 阶段 06：评测与超大规模工程实战（21–26）
+### 阶段 06：评测与超大规模工程实战（21–27）
 | 编号 | 中文标题 | 英文原题 | 发布日期 | 目录 |
 | :---: | :--- | :--- | :---: | :--- |
 | 21 | 揭秘 AI Agent 评测体系设计 | Demystifying evals for AI agents | 2026-01-09 | `content/articles/21-demystifying-evals-for-ai-agents/` |
@@ -67,6 +67,7 @@
 | 24 | 用 16 个并行 Claude 从零写出 C 编译器 | Building a C compiler with a team of parallel Claudes | 2026-02-05 | `content/articles/24-building-c-compiler/` |
 | 25 | 用 Agent 团队将 Messages API 迁移至 Rust | Migrating our Messages API to Rust | 2026-11-25 | `content/articles/25-migrating-api-to-rust/` |
 | 26 | 在 Anthropic 重构源代码版本控制 | Redesigning source control at Anthropic | 2026-10-13 | `content/articles/26-redesigning-source-control/` |
+| 27 | 用 Claude 3.5 Sonnet 刷新 SWE-bench Verified 纪录：极简 Agent 脚手架与工具防错设计（最新补齐） | Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet | 2025-01-06 | `content/articles/27-swe-bench-sonnet/` |
 
 ---
 
@@ -112,9 +113,9 @@ python3 scripts/sync_anthropic.py --fetch-all
 ```text
 .
 ├── content/
-│   ├── manifest.json                  # 全书阶段配置、快速路线与 26 篇文章总索引
+│   ├── manifest.json                  # 全书阶段配置、快速路线与 27 篇文章总索引
 │   └── articles/
-│       └── 01..26-<slug>/
+│       └── 01..27-<slug>/
 │           ├── meta.json              # 元信息、中文要点、一线实战避坑与配图路径
 │           ├── original.md            # 官方英文完整正文归档
 │           └── zh.md                  # 与原文结构 1:1 对齐的完整中文精译
@@ -122,7 +123,7 @@ python3 scripts/sync_anthropic.py --fetch-all
 │   └── sync_anthropic.py              # 零依赖官网索引巡检与正文提取脚本
 ├── site/
 │   ├── build.mjs                      # 静态站点构建器（输出至 dist/）
-│   ├── public/assets/diagrams/        # 7 张 16:9 暖白纸本钢笔淡彩高清原理图
+│   ├── public/assets/diagrams/        # 8 张 16:9 暖白纸本钢笔淡彩高清原理图
 │   └── src/
 │       ├── styles.css                 # 双主题编辑纸本 / 石墨深色样式系统
 │       ├── app.js                     # 搜索、筛选、进度追踪、三模式切换与灯箱交互

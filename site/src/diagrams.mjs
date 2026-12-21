@@ -22,8 +22,8 @@ export const STAGE_SVG_PLATES = {
     <line x1="40" y1="548" x2="1160" y2="548"/>
   </g>
   <text x="48" y="46" font-family="var(--font-serif)" font-size="22" font-weight="600" fill="var(--ink-1)">Anthropic AI Agent 工程全书 · 六阶段演进架构全景</text>
-  <text x="48" y="66" font-family="var(--font-mono)" font-size="12" fill="var(--ink-3)">PLATE 00   26 OFFICIAL ARTICLES   FROM SINGLE LOOP TO FRONTIER SCALE</text>
-  <text x="1152" y="54" text-anchor="end" font-family="var(--font-mono)" font-size="12" fill="var(--accent)">01 → 26</text>
+  <text x="48" y="66" font-family="var(--font-mono)" font-size="12" fill="var(--ink-3)">PLATE 00   27 OFFICIAL ARTICLES   FROM SINGLE LOOP TO FRONTIER SCALE</text>
+  <text x="1152" y="54" text-anchor="end" font-family="var(--font-mono)" font-size="12" fill="var(--accent)">01 → 27</text>
 
   <!-- Row 1: Stage 01, 02, 03 -->
   <g transform="translate(48, 108)">
@@ -130,7 +130,7 @@ export const STAGE_SVG_PLATES = {
     <line x1="0" y1="40" x2="340" y2="40" stroke="var(--border-hairline)"/>
     <text x="16" y="25" font-family="var(--font-mono)" font-size="12" font-weight="600" fill="var(--accent)">STAGE 06</text>
     <text x="92" y="25" font-family="var(--font-serif)" font-size="15" font-weight="600" fill="var(--ink-1)">评测与超大规模实战</text>
-    <text x="324" y="25" text-anchor="end" font-family="var(--font-mono)" font-size="11" fill="var(--ink-3)">21–26</text>
+    <text x="324" y="25" text-anchor="end" font-family="var(--font-mono)" font-size="11" fill="var(--ink-3)">21–27</text>
     <rect x="20" y="58" width="90" height="36" rx="3" fill="var(--bg-surface)" stroke="var(--ink-2)" stroke-width="1.2"/>
     <text x="65" y="80" text-anchor="middle" font-family="var(--font-sans)" font-size="12" fill="var(--ink-1)">评测与去噪</text>
     <rect x="122" y="58" width="96" height="36" rx="3" fill="var(--bg-surface)" stroke="var(--accent)" stroke-width="1.4"/>
@@ -543,7 +543,7 @@ export const STAGE_SVG_PLATES = {
     </marker>
   </defs>
   <rect width="1120" height="420" fill="var(--bg-surface)"/>
-  <text x="36" y="42" font-family="var(--font-mono)" font-size="12" fill="var(--accent)">STAGE 06 · EVALS &amp; FRONTIER-SCALE ENGINEERING (ARTICLES 21–26)</text>
+  <text x="36" y="42" font-family="var(--font-mono)" font-size="12" fill="var(--accent)">STAGE 06 · EVALS &amp; FRONTIER-SCALE ENGINEERING (ARTICLES 21–27)</text>
   <text x="36" y="68" font-family="var(--font-serif)" font-size="20" font-weight="600" fill="var(--ink-1)">可复现评测闭环 + 并行 Agent 在编译、迁移与版本控制中的真实极限</text>
   <line x1="36" y1="84" x2="1084" y2="84" stroke="var(--border-hairline)"/>
 

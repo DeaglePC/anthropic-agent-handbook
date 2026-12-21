@@ -1,9 +1,9 @@
 {
   "handbookTitle": "Anthropic AI Agent 工程全书",
-  "handbookSubtitle": "26 篇官方实战长文双语精译与系统学习路线",
+  "handbookSubtitle": "27 篇官方实战长文双语精译与系统学习路线",
   "repositoryUrl": "https://github.com/DeaglePC/anthropic-agent-handbook",
   "siteUrl": "https://deaglepc.github.io/anthropic-agent-handbook/",
-  "updatedAt": "2026-12-18T06:45:51Z",
+  "updatedAt": "2026-12-21T02:03:39Z",
   "overviewDiagram": "assets/diagrams/00-roadmap-overview.png",
   "overviewCaptionZh": "Anthropic AI Agent 工程全书六阶段全景地图：从最小可执行循环出发，经上下文与记忆治理、工具与 MCP 压缩、长跑 Harness 框架、多层安全隔离，直达自动化评测与超大规模工程实战。",
   "excludedSlugs": [
@@ -100,8 +100,8 @@
       "code": "06",
       "titleZh": "评测与超大规模工程实战",
       "titleEn": "Evals & Frontier-Scale Engineering",
-      "summaryZh": "用可复现的评测驱动迭代，排除基础设施噪声干扰，并在 16 个并行 Agent 写 C 编译器、API 迁 Rust 与自研版本控制中看清极限。",
-      "practiceNoteZh": "没有评测的 Agent 优化都在盲人摸象；先把第 21 篇评测闭环跑起来，再参考后三篇看清并行 Agent 协作的真实上限。",
+      "summaryZh": "用可复现的评测驱动迭代，排除基础设施噪声干扰，并在极简 SWE-bench Agent、16 个并行 Agent 写 C 编译器、API 迁 Rust 与自研版本控制中看清极限。",
+      "practiceNoteZh": "没有评测的 Agent 优化都在盲人摸象；先把第 21 篇评测闭环与第 27 篇极简工具防错跑起来，再参考 24–26 篇看清并行 Agent 协作的真实上限。",
       "diagram": "assets/diagrams/06-evals-scale-compiler-scion.png",
       "diagramCaptionZh": "阶段 6 工程图：确定性代码评分 + 模型裁判 + 轨迹回放评测闭环，以及并行 Agent 在编译器研发、API 迁移与万次日合并版本控制中的协同规模。"
     }
@@ -704,6 +704,30 @@
       "stageDiagram": "assets/diagrams/06-evals-scale-compiler-scion.png",
       "diagramCaptionZh": "阶段 6 工程图：日合并量跃升至 30,000+ 次后，版本控制从传统 Git 向自研 Scion 演进的吞吐架构。",
       "wordCountEn": 3824
+    },
+    {
+      "id": "27",
+      "slug": "swe-bench-sonnet",
+      "stage": 6,
+      "stageTitle": "评测与超大规模工程实战",
+      "titleEn": "Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet",
+      "titleZh": "用 Claude 3.5 Sonnet 刷新 SWE-bench Verified 纪录：极简 Agent 脚手架与工具防错设计",
+      "publishedOn": "2025-01-06",
+      "team": "Anthropic Engineering",
+      "canonicalUrl": "https://www.anthropic.com/research/swe-bench-sonnet",
+      "isNewlyAdded": true,
+      "readingTimeMin": 13,
+      "wordCountEn": 2869,
+      "summaryZh": "Anthropic 揭秘新版 Claude 3.5 Sonnet 在 SWE-bench Verified 拿下 49% 新纪录背后的极简 Agent 脚手架：仅靠一份简洁提示词与 bash、str_replace_editor 两个通用工具，通过面向模型的工具描述打磨与防错接口设计释放模型自主推理能力。",
+      "keyTakeawaysZh": [
+        "把控制权交还给模型：极简脚手架只提供建议步骤、Bash 工具与文件编辑工具，不硬编码状态机或死板流转规则，持续采样直到模型自行决定结束或触及 200k 上下文上限。",
+        "像打磨人类 UI 一样打磨模型工具接口（ACI）：对 bash 和 str_replace_editor 的工具描述做大量防踩坑迭代，并用「强制绝对路径」与「old_str 唯一精确匹配才替换」实现工具防错。",
+        "真实执行轨迹表明，新版 Claude 3.5 Sonnet 具备更强的自纠错与多路试错能力，能沿着「探索仓库 → 复现报错 → 改源码 → 复验」闭环自主推进，复杂任务甚至可连续跑上百轮。",
+        "直面代理式评测的四大现实挑战：长链路高 Token 成本、环境配置与补丁重复应用导致的评分噪声、隐藏单测下的补丁式修复偏差，以及缺少视觉工具对 Matplotlib 类任务的制约。"
+      ],
+      "practiceNoteZh": "自研 Coding Agent 时，别一上来就堆砌十几个细粒度文件工具或重型状态机框架；先把 bash + 唯一精确匹配字符串替换（强制绝对路径）这两个核心工具的描述和报错反馈打磨到位，往往比换框架提分更立竿见影。",
+      "stageDiagram": "assets/diagrams/27-swe-bench-sonnet.png",
+      "diagramCaptionZh": "第 27 篇专属原理图：1 份提示词 + bash / str_replace_editor 双工具极简脚手架、Thought → Action → Observation 12 步排障闭环、SWE-bench Verified 49% 成绩对比与四大评测挑战。"
     }
   ]
 }
